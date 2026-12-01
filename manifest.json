@@ -1,0 +1,8238 @@
+{
+ "about": "Every test case: its source, the Lightroom settings it carries, and the exports there are of it.",
+ "chart": {
+  "red": "share across, 0.1 at the left edge to 0.9 at the right",
+  "green": "share down, the same",
+  "blue": "a checker; Lightroom's blank is white"
+ },
+ "cases": [
+  {
+   "name": "DSCF2209",
+   "kind": "photo",
+   "source": "sources/DSCF2209.RAF",
+   "sidecar": "sources/DSCF2209.xmp",
+   "width": 6240,
+   "height": 4160,
+   "lightroom_orientation": "BC",
+   "focal": [
+    27.0,
+    41
+   ],
+   "settings": {
+    "CropBottom": 0.961941,
+    "CropRight": 0.923617,
+    "CropTop": 0.02028,
+    "PerspectiveHorizontal": -56.0,
+    "PerspectiveScale": 114.0,
+    "PerspectiveVertical": 16.0,
+    "UprightFourSegmentsCount": 0.0
+   },
+   "lightroom": "exports/DSCF2209.lightroom.jpg",
+   "greycard": "exports/DSCF2209.greycard.jpg",
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "DSCF4960",
+   "kind": "photo",
+   "source": "sources/DSCF4960.RAF",
+   "sidecar": "sources/DSCF4960.xmp",
+   "width": 6240,
+   "height": 4160,
+   "lightroom_orientation": "BC",
+   "focal": [
+    16.0,
+    24
+   ],
+   "settings": {
+    "CropBottom": 0.977599,
+    "CropLeft": 0.07801,
+    "CropRight": 0.856236,
+    "CropTop": 0.049951,
+    "PerspectiveUpright": 5.0,
+    "UprightFourSegmentsCount": 4.0
+   },
+   "lightroom": "exports/DSCF4960.lightroom.jpg",
+   "greycard": "exports/DSCF4960.greycard.jpg",
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "DSCF7263",
+   "kind": "photo",
+   "source": "sources/DSCF7263.RAF",
+   "sidecar": "sources/DSCF7263.xmp",
+   "width": 7728,
+   "height": 5152,
+   "lightroom_orientation": "CD",
+   "focal": [
+    18.0,
+    27
+   ],
+   "settings": {
+    "CropBottom": 0.967512,
+    "CropLeft": 0.185894,
+    "CropRight": 0.803458,
+    "CropTop": 0.041166,
+    "PerspectiveUpright": 5.0,
+    "UprightFourSegmentsCount": 4.0
+   },
+   "lightroom": "exports/DSCF7263.lightroom.jpg",
+   "greycard": "exports/DSCF7263.greycard.jpg",
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "DSCF7272",
+   "kind": "photo",
+   "source": "sources/DSCF7272.RAF",
+   "sidecar": "sources/DSCF7272.xmp",
+   "width": 7728,
+   "height": 5152,
+   "lightroom_orientation": "AB",
+   "focal": [
+    18.0,
+    27
+   ],
+   "settings": {
+    "CropBottom": 0.872578,
+    "CropRight": 0.914771,
+    "CropTop": 0.141567,
+    "PerspectiveUpright": 5.0,
+    "UprightFourSegmentsCount": 3.0
+   },
+   "lightroom": "exports/DSCF7272.lightroom.jpg",
+   "greycard": "exports/DSCF7272.greycard.jpg",
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "DSCF7278",
+   "kind": "photo",
+   "source": "sources/DSCF7278.RAF",
+   "sidecar": "sources/DSCF7278.xmp",
+   "width": 7728,
+   "height": 5152,
+   "lightroom_orientation": "AB",
+   "focal": [
+    18.0,
+    27
+   ],
+   "settings": {
+    "CropAngle": -4.76,
+    "CropBottom": 0.898495,
+    "CropLeft": 0.196395,
+    "CropRight": 0.843322,
+    "CropTop": 0.077289,
+    "PerspectiveUpright": 1.0,
+    "UprightFourSegmentsCount": 0.0
+   },
+   "lightroom": "exports/DSCF7278.lightroom.jpg",
+   "greycard": "exports/DSCF7278.greycard.jpg",
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a32__neutral",
+   "kind": "neutral",
+   "set": 1,
+   "source": "sources/a32__neutral.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {},
+   "crop": null,
+   "lightroom": "exports/a32__neutral.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a32__Vm100",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a32__Vm100.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveVertical": -100
+   },
+   "crop": null,
+   "lightroom": "exports/a32__Vm100.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a32__Vm080",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a32__Vm080.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveVertical": -80
+   },
+   "crop": null,
+   "lightroom": "exports/a32__Vm080.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a32__Vm060",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a32__Vm060.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveVertical": -60
+   },
+   "crop": null,
+   "lightroom": "exports/a32__Vm060.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a32__Vm040",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a32__Vm040.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveVertical": -40
+   },
+   "crop": null,
+   "lightroom": "exports/a32__Vm040.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a32__Vm020",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a32__Vm020.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveVertical": -20
+   },
+   "crop": null,
+   "lightroom": "exports/a32__Vm020.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a32__Vm010",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a32__Vm010.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveVertical": -10
+   },
+   "crop": null,
+   "lightroom": "exports/a32__Vm010.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a32__Vp010",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a32__Vp010.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveVertical": 10
+   },
+   "crop": null,
+   "lightroom": "exports/a32__Vp010.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a32__Vp020",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a32__Vp020.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveVertical": 20
+   },
+   "crop": null,
+   "lightroom": "exports/a32__Vp020.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a32__Vp040",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a32__Vp040.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveVertical": 40
+   },
+   "crop": null,
+   "lightroom": "exports/a32__Vp040.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a32__Vp060",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a32__Vp060.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveVertical": 60
+   },
+   "crop": null,
+   "lightroom": "exports/a32__Vp060.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a32__Vp080",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a32__Vp080.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveVertical": 80
+   },
+   "crop": null,
+   "lightroom": "exports/a32__Vp080.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a32__Vp100",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a32__Vp100.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveVertical": 100
+   },
+   "crop": null,
+   "lightroom": "exports/a32__Vp100.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a32__Hm100",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a32__Hm100.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveHorizontal": -100
+   },
+   "crop": null,
+   "lightroom": "exports/a32__Hm100.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a32__Hm080",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a32__Hm080.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveHorizontal": -80
+   },
+   "crop": null,
+   "lightroom": "exports/a32__Hm080.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a32__Hm060",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a32__Hm060.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveHorizontal": -60
+   },
+   "crop": null,
+   "lightroom": "exports/a32__Hm060.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a32__Hm040",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a32__Hm040.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveHorizontal": -40
+   },
+   "crop": null,
+   "lightroom": "exports/a32__Hm040.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a32__Hm020",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a32__Hm020.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveHorizontal": -20
+   },
+   "crop": null,
+   "lightroom": "exports/a32__Hm020.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a32__Hm010",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a32__Hm010.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveHorizontal": -10
+   },
+   "crop": null,
+   "lightroom": "exports/a32__Hm010.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a32__Hp010",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a32__Hp010.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveHorizontal": 10
+   },
+   "crop": null,
+   "lightroom": "exports/a32__Hp010.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a32__Hp020",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a32__Hp020.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveHorizontal": 20
+   },
+   "crop": null,
+   "lightroom": "exports/a32__Hp020.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a32__Hp040",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a32__Hp040.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveHorizontal": 40
+   },
+   "crop": null,
+   "lightroom": "exports/a32__Hp040.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a32__Hp060",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a32__Hp060.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveHorizontal": 60
+   },
+   "crop": null,
+   "lightroom": "exports/a32__Hp060.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a32__Hp080",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a32__Hp080.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveHorizontal": 80
+   },
+   "crop": null,
+   "lightroom": "exports/a32__Hp080.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a32__Hp100",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a32__Hp100.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveHorizontal": 100
+   },
+   "crop": null,
+   "lightroom": "exports/a32__Hp100.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a32__Rm10.0",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a32__Rm10.0.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveRotate": -10.0
+   },
+   "crop": null,
+   "lightroom": "exports/a32__Rm10.0.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a32__Rm05.0",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a32__Rm05.0.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveRotate": -5.0
+   },
+   "crop": null,
+   "lightroom": "exports/a32__Rm05.0.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a32__Rm02.0",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a32__Rm02.0.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveRotate": -2.0
+   },
+   "crop": null,
+   "lightroom": "exports/a32__Rm02.0.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a32__Rm01.0",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a32__Rm01.0.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveRotate": -1.0
+   },
+   "crop": null,
+   "lightroom": "exports/a32__Rm01.0.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a32__Rp01.0",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a32__Rp01.0.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveRotate": 1.0
+   },
+   "crop": null,
+   "lightroom": "exports/a32__Rp01.0.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a32__Rp02.0",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a32__Rp02.0.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveRotate": 2.0
+   },
+   "crop": null,
+   "lightroom": "exports/a32__Rp02.0.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a32__Rp05.0",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a32__Rp05.0.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveRotate": 5.0
+   },
+   "crop": null,
+   "lightroom": "exports/a32__Rp05.0.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a32__Rp10.0",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a32__Rp10.0.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveRotate": 10.0
+   },
+   "crop": null,
+   "lightroom": "exports/a32__Rp10.0.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a32__Am100",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a32__Am100.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveAspect": -100
+   },
+   "crop": null,
+   "lightroom": "exports/a32__Am100.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a32__Am075",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a32__Am075.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveAspect": -75
+   },
+   "crop": null,
+   "lightroom": "exports/a32__Am075.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a32__Am050",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a32__Am050.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveAspect": -50
+   },
+   "crop": null,
+   "lightroom": "exports/a32__Am050.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a32__Am025",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a32__Am025.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveAspect": -25
+   },
+   "crop": null,
+   "lightroom": "exports/a32__Am025.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a32__Ap025",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a32__Ap025.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveAspect": 25
+   },
+   "crop": null,
+   "lightroom": "exports/a32__Ap025.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a32__Ap050",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a32__Ap050.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveAspect": 50
+   },
+   "crop": null,
+   "lightroom": "exports/a32__Ap050.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a32__Ap075",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a32__Ap075.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveAspect": 75
+   },
+   "crop": null,
+   "lightroom": "exports/a32__Ap075.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a32__Ap100",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a32__Ap100.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveAspect": 100
+   },
+   "crop": null,
+   "lightroom": "exports/a32__Ap100.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a32__S050",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a32__S050.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveScale": 50
+   },
+   "crop": null,
+   "lightroom": "exports/a32__S050.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a32__S060",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a32__S060.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveScale": 60
+   },
+   "crop": null,
+   "lightroom": "exports/a32__S060.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a32__S075",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a32__S075.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveScale": 75
+   },
+   "crop": null,
+   "lightroom": "exports/a32__S075.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a32__S090",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a32__S090.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveScale": 90
+   },
+   "crop": null,
+   "lightroom": "exports/a32__S090.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a32__S110",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a32__S110.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveScale": 110
+   },
+   "crop": null,
+   "lightroom": "exports/a32__S110.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a32__S125",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a32__S125.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveScale": 125
+   },
+   "crop": null,
+   "lightroom": "exports/a32__S125.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a32__S150",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a32__S150.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveScale": 150
+   },
+   "crop": null,
+   "lightroom": "exports/a32__S150.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a32__Xm100",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a32__Xm100.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveX": -100
+   },
+   "crop": null,
+   "lightroom": "exports/a32__Xm100.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a32__Xm050",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a32__Xm050.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveX": -50
+   },
+   "crop": null,
+   "lightroom": "exports/a32__Xm050.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a32__Xm020",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a32__Xm020.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveX": -20
+   },
+   "crop": null,
+   "lightroom": "exports/a32__Xm020.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a32__Xp020",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a32__Xp020.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveX": 20
+   },
+   "crop": null,
+   "lightroom": "exports/a32__Xp020.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a32__Xp050",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a32__Xp050.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveX": 50
+   },
+   "crop": null,
+   "lightroom": "exports/a32__Xp050.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a32__Xp100",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a32__Xp100.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveX": 100
+   },
+   "crop": null,
+   "lightroom": "exports/a32__Xp100.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a32__Ym100",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a32__Ym100.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveY": -100
+   },
+   "crop": null,
+   "lightroom": "exports/a32__Ym100.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a32__Ym050",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a32__Ym050.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveY": -50
+   },
+   "crop": null,
+   "lightroom": "exports/a32__Ym050.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a32__Ym020",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a32__Ym020.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveY": -20
+   },
+   "crop": null,
+   "lightroom": "exports/a32__Ym020.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a32__Yp020",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a32__Yp020.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveY": 20
+   },
+   "crop": null,
+   "lightroom": "exports/a32__Yp020.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a32__Yp050",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a32__Yp050.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveY": 50
+   },
+   "crop": null,
+   "lightroom": "exports/a32__Yp050.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a32__Yp100",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a32__Yp100.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveY": 100
+   },
+   "crop": null,
+   "lightroom": "exports/a32__Yp100.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a32__Vp050_Hp050",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a32__Vp050_Hp050.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveVertical": 50,
+    "PerspectiveHorizontal": 50
+   },
+   "crop": null,
+   "lightroom": "exports/a32__Vp050_Hp050.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a32__Vp050_Hm050",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a32__Vp050_Hm050.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveVertical": 50,
+    "PerspectiveHorizontal": -50
+   },
+   "crop": null,
+   "lightroom": "exports/a32__Vp050_Hm050.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a32__Vm030_Hp070",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a32__Vm030_Hp070.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveVertical": -30,
+    "PerspectiveHorizontal": 70
+   },
+   "crop": null,
+   "lightroom": "exports/a32__Vm030_Hp070.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a32__Vp016_Hm056_S114",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a32__Vp016_Hm056_S114.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveVertical": 16,
+    "PerspectiveHorizontal": -56,
+    "PerspectiveScale": 114
+   },
+   "crop": null,
+   "lightroom": "exports/a32__Vp016_Hm056_S114.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a32__Vp040_Rp05.0",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a32__Vp040_Rp05.0.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveVertical": 40,
+    "PerspectiveRotate": 5.0
+   },
+   "crop": null,
+   "lightroom": "exports/a32__Vp040_Rp05.0.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a32__Hp040_Rm05.0",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a32__Hp040_Rm05.0.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveHorizontal": 40,
+    "PerspectiveRotate": -5.0
+   },
+   "crop": null,
+   "lightroom": "exports/a32__Hp040_Rm05.0.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a32__Vp040_Ap050",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a32__Vp040_Ap050.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveVertical": 40,
+    "PerspectiveAspect": 50
+   },
+   "crop": null,
+   "lightroom": "exports/a32__Vp040_Ap050.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a32__Hp040_Am050",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a32__Hp040_Am050.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveHorizontal": 40,
+    "PerspectiveAspect": -50
+   },
+   "crop": null,
+   "lightroom": "exports/a32__Hp040_Am050.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a32__Vp040_S125",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a32__Vp040_S125.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveVertical": 40,
+    "PerspectiveScale": 125
+   },
+   "crop": null,
+   "lightroom": "exports/a32__Vp040_S125.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a32__Hm040_S075",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a32__Hm040_S075.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveHorizontal": -40,
+    "PerspectiveScale": 75
+   },
+   "crop": null,
+   "lightroom": "exports/a32__Hm040_S075.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a32__Vp040_Xp050",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a32__Vp040_Xp050.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveVertical": 40,
+    "PerspectiveX": 50
+   },
+   "crop": null,
+   "lightroom": "exports/a32__Vp040_Xp050.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a32__Vp040_Yp050",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a32__Vp040_Yp050.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveVertical": 40,
+    "PerspectiveY": 50
+   },
+   "crop": null,
+   "lightroom": "exports/a32__Vp040_Yp050.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a32__Hp040_Xm050",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a32__Hp040_Xm050.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveHorizontal": 40,
+    "PerspectiveX": -50
+   },
+   "crop": null,
+   "lightroom": "exports/a32__Hp040_Xm050.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a32__Hp040_Ym050",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a32__Hp040_Ym050.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveHorizontal": 40,
+    "PerspectiveY": -50
+   },
+   "crop": null,
+   "lightroom": "exports/a32__Hp040_Ym050.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a32__Rp05.0_Ap050",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a32__Rp05.0_Ap050.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveRotate": 5.0,
+    "PerspectiveAspect": 50
+   },
+   "crop": null,
+   "lightroom": "exports/a32__Rp05.0_Ap050.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a32__Rp05.0_S125",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a32__Rp05.0_S125.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveRotate": 5.0,
+    "PerspectiveScale": 125
+   },
+   "crop": null,
+   "lightroom": "exports/a32__Rp05.0_S125.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a32__Rp05.0_Xp050_Ym050",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a32__Rp05.0_Xp050_Ym050.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveRotate": 5.0,
+    "PerspectiveX": 50,
+    "PerspectiveY": -50
+   },
+   "crop": null,
+   "lightroom": "exports/a32__Rp05.0_Xp050_Ym050.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a32__Ap050_S125",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a32__Ap050_S125.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveAspect": 50,
+    "PerspectiveScale": 125
+   },
+   "crop": null,
+   "lightroom": "exports/a32__Ap050_S125.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a32__Am050_Xp050",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a32__Am050_Xp050.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveAspect": -50,
+    "PerspectiveX": 50
+   },
+   "crop": null,
+   "lightroom": "exports/a32__Am050_Xp050.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a32__S125_Xp050_Yp050",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a32__S125_Xp050_Yp050.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveScale": 125,
+    "PerspectiveX": 50,
+    "PerspectiveY": 50
+   },
+   "crop": null,
+   "lightroom": "exports/a32__S125_Xp050_Yp050.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a32__Xp050_Ym050",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a32__Xp050_Ym050.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveX": 50,
+    "PerspectiveY": -50
+   },
+   "crop": null,
+   "lightroom": "exports/a32__Xp050_Ym050.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a32__Vp030_Hm020_Rp03.0_Ap025_S110_Xp020_Ym010",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a32__Vp030_Hm020_Rp03.0_Ap025_S110_Xp020_Ym010.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveVertical": 30,
+    "PerspectiveHorizontal": -20,
+    "PerspectiveRotate": 3.0,
+    "PerspectiveAspect": 25,
+    "PerspectiveScale": 110,
+    "PerspectiveX": 20,
+    "PerspectiveY": -10
+   },
+   "crop": null,
+   "lightroom": "exports/a32__Vp030_Hm020_Rp03.0_Ap025_S110_Xp020_Ym010.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a32__Vm045_Hp035_Rm04.0_Am040_S085_Xm030_Yp025",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a32__Vm045_Hp035_Rm04.0_Am040_S085_Xm030_Yp025.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveVertical": -45,
+    "PerspectiveHorizontal": 35,
+    "PerspectiveRotate": -4.0,
+    "PerspectiveAspect": -40,
+    "PerspectiveScale": 85,
+    "PerspectiveX": -30,
+    "PerspectiveY": 25
+   },
+   "crop": null,
+   "lightroom": "exports/a32__Vm045_Hp035_Rm04.0_Am040_S085_Xm030_Yp025.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a32__crop0_neutral",
+   "kind": "sliders and crop",
+   "set": 1,
+   "source": "sources/a32__crop0_neutral.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {},
+   "crop": [
+    0.2,
+    0.15,
+    0.8,
+    0.75,
+    0.0
+   ],
+   "lightroom": "exports/a32__crop0_neutral.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a32__crop1_Vp040",
+   "kind": "sliders and crop",
+   "set": 1,
+   "source": "sources/a32__crop1_Vp040.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveVertical": 40
+   },
+   "crop": [
+    0.2,
+    0.15,
+    0.8,
+    0.75,
+    0.0
+   ],
+   "lightroom": "exports/a32__crop1_Vp040.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a32__crop2_Hm040_S120",
+   "kind": "sliders and crop",
+   "set": 1,
+   "source": "sources/a32__crop2_Hm040_S120.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveHorizontal": -40,
+    "PerspectiveScale": 120
+   },
+   "crop": [
+    0.245327,
+    0.2,
+    0.895327,
+    0.85,
+    0.0
+   ],
+   "lightroom": "exports/a32__crop2_Hm040_S120.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": "its crop was moved a little in Lightroom after import: the catalog has this one, the file's own metadata the one first written (0.25 to 0.9 across)"
+  },
+  {
+   "name": "a32__crop3_Vp030_Xp020",
+   "kind": "sliders and crop",
+   "set": 1,
+   "source": "sources/a32__crop3_Vp030_Xp020.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveVertical": 30,
+    "PerspectiveX": 20
+   },
+   "crop": [
+    0.3,
+    0.2,
+    0.75,
+    0.7,
+    3.0
+   ],
+   "lightroom": "exports/a32__crop3_Vp030_Xp020.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a32__guided_neutral",
+   "kind": "guides embedded",
+   "set": 1,
+   "source": "sources/a32__guided_neutral.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {},
+   "crop": null,
+   "guides": [
+    [
+     0.25,
+     0.15,
+     0.22,
+     0.85
+    ],
+    [
+     0.75,
+     0.15,
+     0.78,
+     0.85
+    ],
+    [
+     0.15,
+     0.25,
+     0.85,
+     0.23
+    ],
+    [
+     0.15,
+     0.75,
+     0.85,
+     0.78
+    ]
+   ],
+   "lightroom": "exports/a32__guided_neutral.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a32__guided_Vp030",
+   "kind": "guides embedded",
+   "set": 1,
+   "source": "sources/a32__guided_Vp030.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveVertical": 30
+   },
+   "crop": null,
+   "guides": [
+    [
+     0.25,
+     0.15,
+     0.22,
+     0.85
+    ],
+    [
+     0.75,
+     0.15,
+     0.78,
+     0.85
+    ],
+    [
+     0.15,
+     0.25,
+     0.85,
+     0.23
+    ],
+    [
+     0.15,
+     0.75,
+     0.85,
+     0.78
+    ]
+   ],
+   "lightroom": "exports/a32__guided_Vp030.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a32__guided_S120_Xp020",
+   "kind": "guides embedded",
+   "set": 1,
+   "source": "sources/a32__guided_S120_Xp020.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveScale": 120,
+    "PerspectiveX": 20
+   },
+   "crop": null,
+   "guides": [
+    [
+     0.25,
+     0.15,
+     0.22,
+     0.85
+    ],
+    [
+     0.75,
+     0.15,
+     0.78,
+     0.85
+    ],
+    [
+     0.15,
+     0.25,
+     0.85,
+     0.23
+    ],
+    [
+     0.15,
+     0.75,
+     0.85,
+     0.78
+    ]
+   ],
+   "lightroom": "exports/a32__guided_S120_Xp020.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a32__trace_4",
+   "kind": "guides traced",
+   "set": 1,
+   "source": "sources/a32__trace_4.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {},
+   "crop": null,
+   "trace": [
+    [
+     0.25,
+     0.15,
+     0.22,
+     0.85
+    ],
+    [
+     0.75,
+     0.15,
+     0.78,
+     0.85
+    ],
+    [
+     0.15,
+     0.25,
+     0.85,
+     0.23
+    ],
+    [
+     0.15,
+     0.75,
+     0.85,
+     0.78
+    ]
+   ],
+   "then": null,
+   "lightroom": "exports/a32__trace_4.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null,
+   "guides_kept": 4
+  },
+  {
+   "name": "a32__trace_2v",
+   "kind": "guides traced",
+   "set": 1,
+   "source": "sources/a32__trace_2v.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {},
+   "crop": null,
+   "trace": [
+    [
+     0.3,
+     0.1,
+     0.22,
+     0.9
+    ],
+    [
+     0.72,
+     0.12,
+     0.8,
+     0.88
+    ]
+   ],
+   "then": null,
+   "lightroom": "exports/a32__trace_2v.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null,
+   "guides_kept": 2
+  },
+  {
+   "name": "a32__trace_2h",
+   "kind": "guides traced",
+   "set": 1,
+   "source": "sources/a32__trace_2h.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {},
+   "crop": null,
+   "trace": [
+    [
+     0.1,
+     0.3,
+     0.9,
+     0.24
+    ],
+    [
+     0.12,
+     0.7,
+     0.88,
+     0.8
+    ]
+   ],
+   "then": null,
+   "lightroom": "exports/a32__trace_2h.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null,
+   "guides_kept": 2
+  },
+  {
+   "name": "a32__trace_1v1h",
+   "kind": "guides traced",
+   "set": 1,
+   "source": "sources/a32__trace_1v1h.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {},
+   "crop": null,
+   "trace": [
+    [
+     0.3,
+     0.1,
+     0.22,
+     0.9
+    ],
+    [
+     0.1,
+     0.3,
+     0.9,
+     0.34
+    ]
+   ],
+   "then": null,
+   "lightroom": "exports/a32__trace_1v1h.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null,
+   "guides_kept": 2
+  },
+  {
+   "name": "a32__trace_2v1h",
+   "kind": "guides traced",
+   "set": 1,
+   "source": "sources/a32__trace_2v1h.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {},
+   "crop": null,
+   "trace": [
+    [
+     0.3,
+     0.1,
+     0.22,
+     0.9
+    ],
+    [
+     0.72,
+     0.12,
+     0.8,
+     0.88
+    ],
+    [
+     0.1,
+     0.5,
+     0.9,
+     0.46
+    ]
+   ],
+   "then": null,
+   "lightroom": "exports/a32__trace_2v1h.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null,
+   "guides_kept": 3
+  },
+  {
+   "name": "a32__trace_2h1v",
+   "kind": "guides traced",
+   "set": 1,
+   "source": "sources/a32__trace_2h1v.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {},
+   "crop": null,
+   "trace": [
+    [
+     0.1,
+     0.3,
+     0.9,
+     0.24
+    ],
+    [
+     0.12,
+     0.7,
+     0.88,
+     0.8
+    ],
+    [
+     0.5,
+     0.1,
+     0.46,
+     0.9
+    ]
+   ],
+   "then": null,
+   "lightroom": "exports/a32__trace_2h1v.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null,
+   "guides_kept": 3
+  },
+  {
+   "name": "a32__trace_4strong",
+   "kind": "guides traced",
+   "set": 1,
+   "source": "sources/a32__trace_4strong.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {},
+   "crop": null,
+   "trace": [
+    [
+     0.35,
+     0.1,
+     0.15,
+     0.9
+    ],
+    [
+     0.65,
+     0.1,
+     0.9,
+     0.9
+    ],
+    [
+     0.1,
+     0.3,
+     0.9,
+     0.15
+    ],
+    [
+     0.1,
+     0.65,
+     0.9,
+     0.9
+    ]
+   ],
+   "then": null,
+   "lightroom": "exports/a32__trace_4strong.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null,
+   "guides_kept": 4
+  },
+  {
+   "name": "a32__trace_4corner",
+   "kind": "guides traced",
+   "set": 1,
+   "source": "sources/a32__trace_4corner.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {},
+   "crop": null,
+   "trace": [
+    [
+     0.12,
+     0.08,
+     0.1,
+     0.4
+    ],
+    [
+     0.4,
+     0.08,
+     0.42,
+     0.4
+    ],
+    [
+     0.08,
+     0.12,
+     0.42,
+     0.1
+    ],
+    [
+     0.08,
+     0.38,
+     0.42,
+     0.41
+    ]
+   ],
+   "then": null,
+   "lightroom": "exports/a32__trace_4corner.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null,
+   "guides_kept": 4
+  },
+  {
+   "name": "a32__trace_4mild",
+   "kind": "guides traced",
+   "set": 1,
+   "source": "sources/a32__trace_4mild.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {},
+   "crop": null,
+   "trace": [
+    [
+     0.25,
+     0.15,
+     0.252,
+     0.85
+    ],
+    [
+     0.75,
+     0.15,
+     0.748,
+     0.85
+    ],
+    [
+     0.15,
+     0.25,
+     0.85,
+     0.252
+    ],
+    [
+     0.15,
+     0.75,
+     0.85,
+     0.748
+    ]
+   ],
+   "then": null,
+   "lightroom": "exports/a32__trace_4mild.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null,
+   "guides_kept": 4
+  },
+  {
+   "name": "a32__trace_2vlean",
+   "kind": "guides traced",
+   "set": 1,
+   "source": "sources/a32__trace_2vlean.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {},
+   "crop": null,
+   "trace": [
+    [
+     0.3,
+     0.1,
+     0.36,
+     0.9
+    ],
+    [
+     0.7,
+     0.1,
+     0.76,
+     0.9
+    ]
+   ],
+   "then": null,
+   "lightroom": "exports/a32__trace_2vlean.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null,
+   "guides_kept": 2
+  },
+  {
+   "name": "a32__trace_2vedge",
+   "kind": "guides traced",
+   "set": 1,
+   "source": "sources/a32__trace_2vedge.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {},
+   "crop": null,
+   "trace": [
+    [
+     0.05,
+     0.0,
+     0.02,
+     1.0
+    ],
+    [
+     0.95,
+     0.0,
+     0.99,
+     1.0
+    ]
+   ],
+   "then": null,
+   "lightroom": "exports/a32__trace_2vedge.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null,
+   "guides_kept": 2
+  },
+  {
+   "name": "a32__trace_2vclose",
+   "kind": "guides traced",
+   "set": 1,
+   "source": "sources/a32__trace_2vclose.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {},
+   "crop": null,
+   "trace": [
+    [
+     0.48,
+     0.2,
+     0.47,
+     0.8
+    ],
+    [
+     0.54,
+     0.2,
+     0.56,
+     0.8
+    ]
+   ],
+   "then": null,
+   "lightroom": "exports/a32__trace_2vclose.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null,
+   "guides_kept": 2
+  },
+  {
+   "name": "a32__trace_2steep",
+   "kind": "guides traced",
+   "set": 1,
+   "source": "sources/a32__trace_2steep.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {},
+   "crop": null,
+   "trace": [
+    [
+     0.2,
+     0.15,
+     0.55,
+     0.85
+    ],
+    [
+     0.55,
+     0.15,
+     0.8,
+     0.85
+    ]
+   ],
+   "then": null,
+   "lightroom": "exports/a32__trace_2steep.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null,
+   "guides_kept": 2
+  },
+  {
+   "name": "a32__trace_4_crop",
+   "kind": "guides traced",
+   "set": 1,
+   "source": "sources/a32__trace_4_crop.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {},
+   "crop": [
+    0.21503,
+    0.189187,
+    0.821152,
+    0.872978,
+    0.0
+   ],
+   "trace": [
+    [
+     0.25,
+     0.15,
+     0.22,
+     0.85
+    ],
+    [
+     0.75,
+     0.15,
+     0.78,
+     0.85
+    ],
+    [
+     0.15,
+     0.25,
+     0.85,
+     0.23
+    ],
+    [
+     0.15,
+     0.75,
+     0.85,
+     0.78
+    ]
+   ],
+   "then": "then crop off-centre",
+   "lightroom": "exports/a32__trace_4_crop.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null,
+   "guides_kept": 4
+  },
+  {
+   "name": "a32__trace_2v1h_crop",
+   "kind": "guides traced",
+   "set": 1,
+   "source": "sources/a32__trace_2v1h_crop.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {},
+   "crop": [
+    0.090253,
+    0.071852,
+    0.805812,
+    0.749562,
+    0.0
+   ],
+   "trace": [
+    [
+     0.3,
+     0.1,
+     0.22,
+     0.9
+    ],
+    [
+     0.72,
+     0.12,
+     0.8,
+     0.88
+    ],
+    [
+     0.1,
+     0.5,
+     0.9,
+     0.46
+    ]
+   ],
+   "then": "then crop off-centre",
+   "lightroom": "exports/a32__trace_2v1h_crop.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null,
+   "guides_kept": 3
+  },
+  {
+   "name": "a32__trace_4strong_cropturn",
+   "kind": "guides traced",
+   "set": 1,
+   "source": "sources/a32__trace_4strong_cropturn.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {},
+   "crop": [
+    0.445364,
+    0.235635,
+    0.641596,
+    0.905828,
+    0.0
+   ],
+   "trace": [
+    [
+     0.35,
+     0.1,
+     0.15,
+     0.9
+    ],
+    [
+     0.65,
+     0.1,
+     0.9,
+     0.9
+    ],
+    [
+     0.1,
+     0.3,
+     0.9,
+     0.15
+    ],
+    [
+     0.1,
+     0.65,
+     0.9,
+     0.9
+    ]
+   ],
+   "then": "then crop off-centre and turn the crop a few degrees",
+   "lightroom": "exports/a32__trace_4strong_cropturn.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": "the crop is there but was not turned",
+   "guides_kept": 4
+  },
+  {
+   "name": "a32__trace_4_Vp030",
+   "kind": "guides traced",
+   "set": 1,
+   "source": "sources/a32__trace_4_Vp030.tif",
+   "chart": "a32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveVertical": 30
+   },
+   "crop": null,
+   "trace": [
+    [
+     0.25,
+     0.15,
+     0.22,
+     0.85
+    ],
+    [
+     0.75,
+     0.15,
+     0.78,
+     0.85
+    ],
+    [
+     0.15,
+     0.25,
+     0.85,
+     0.23
+    ],
+    [
+     0.15,
+     0.75,
+     0.85,
+     0.78
+    ]
+   ],
+   "then": null,
+   "lightroom": "exports/a32__trace_4_Vp030.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null,
+   "guides_kept": 4
+  },
+  {
+   "name": "a43__neutral",
+   "kind": "neutral",
+   "set": 1,
+   "source": "sources/a43__neutral.tif",
+   "chart": "a43",
+   "width": 1800,
+   "height": 1350,
+   "orientation": 1,
+   "focal": null,
+   "settings": {},
+   "crop": null,
+   "lightroom": "exports/a43__neutral.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a43__Vp050",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a43__Vp050.tif",
+   "chart": "a43",
+   "width": 1800,
+   "height": 1350,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveVertical": 50
+   },
+   "crop": null,
+   "lightroom": "exports/a43__Vp050.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a43__Vm050",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a43__Vm050.tif",
+   "chart": "a43",
+   "width": 1800,
+   "height": 1350,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveVertical": -50
+   },
+   "crop": null,
+   "lightroom": "exports/a43__Vm050.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a43__Vp100",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a43__Vp100.tif",
+   "chart": "a43",
+   "width": 1800,
+   "height": 1350,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveVertical": 100
+   },
+   "crop": null,
+   "lightroom": "exports/a43__Vp100.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a43__Hp050",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a43__Hp050.tif",
+   "chart": "a43",
+   "width": 1800,
+   "height": 1350,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveHorizontal": 50
+   },
+   "crop": null,
+   "lightroom": "exports/a43__Hp050.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a43__Hm050",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a43__Hm050.tif",
+   "chart": "a43",
+   "width": 1800,
+   "height": 1350,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveHorizontal": -50
+   },
+   "crop": null,
+   "lightroom": "exports/a43__Hm050.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a43__Rp05.0",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a43__Rp05.0.tif",
+   "chart": "a43",
+   "width": 1800,
+   "height": 1350,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveRotate": 5.0
+   },
+   "crop": null,
+   "lightroom": "exports/a43__Rp05.0.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a43__Ap050",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a43__Ap050.tif",
+   "chart": "a43",
+   "width": 1800,
+   "height": 1350,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveAspect": 50
+   },
+   "crop": null,
+   "lightroom": "exports/a43__Ap050.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a43__S120",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a43__S120.tif",
+   "chart": "a43",
+   "width": 1800,
+   "height": 1350,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveScale": 120
+   },
+   "crop": null,
+   "lightroom": "exports/a43__S120.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a43__Xp050",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a43__Xp050.tif",
+   "chart": "a43",
+   "width": 1800,
+   "height": 1350,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveX": 50
+   },
+   "crop": null,
+   "lightroom": "exports/a43__Xp050.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a43__Yp050",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a43__Yp050.tif",
+   "chart": "a43",
+   "width": 1800,
+   "height": 1350,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveY": 50
+   },
+   "crop": null,
+   "lightroom": "exports/a43__Yp050.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a43__trace_4",
+   "kind": "guides traced",
+   "set": 1,
+   "source": "sources/a43__trace_4.tif",
+   "chart": "a43",
+   "width": 1800,
+   "height": 1350,
+   "orientation": 1,
+   "focal": null,
+   "settings": {},
+   "crop": null,
+   "trace": [
+    [
+     0.25,
+     0.15,
+     0.22,
+     0.85
+    ],
+    [
+     0.75,
+     0.15,
+     0.78,
+     0.85
+    ],
+    [
+     0.15,
+     0.25,
+     0.85,
+     0.23
+    ],
+    [
+     0.15,
+     0.75,
+     0.85,
+     0.78
+    ]
+   ],
+   "then": null,
+   "lightroom": "exports/a43__trace_4.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null,
+   "guides_kept": 4
+  },
+  {
+   "name": "a11__neutral",
+   "kind": "neutral",
+   "set": 1,
+   "source": "sources/a11__neutral.tif",
+   "chart": "a11",
+   "width": 1400,
+   "height": 1400,
+   "orientation": 1,
+   "focal": null,
+   "settings": {},
+   "crop": null,
+   "lightroom": "exports/a11__neutral.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a11__Vp050",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a11__Vp050.tif",
+   "chart": "a11",
+   "width": 1400,
+   "height": 1400,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveVertical": 50
+   },
+   "crop": null,
+   "lightroom": "exports/a11__Vp050.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a11__Vm050",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a11__Vm050.tif",
+   "chart": "a11",
+   "width": 1400,
+   "height": 1400,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveVertical": -50
+   },
+   "crop": null,
+   "lightroom": "exports/a11__Vm050.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a11__Vp100",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a11__Vp100.tif",
+   "chart": "a11",
+   "width": 1400,
+   "height": 1400,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveVertical": 100
+   },
+   "crop": null,
+   "lightroom": "exports/a11__Vp100.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a11__Hp050",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a11__Hp050.tif",
+   "chart": "a11",
+   "width": 1400,
+   "height": 1400,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveHorizontal": 50
+   },
+   "crop": null,
+   "lightroom": "exports/a11__Hp050.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a11__Hm050",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a11__Hm050.tif",
+   "chart": "a11",
+   "width": 1400,
+   "height": 1400,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveHorizontal": -50
+   },
+   "crop": null,
+   "lightroom": "exports/a11__Hm050.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a11__Rp05.0",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a11__Rp05.0.tif",
+   "chart": "a11",
+   "width": 1400,
+   "height": 1400,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveRotate": 5.0
+   },
+   "crop": null,
+   "lightroom": "exports/a11__Rp05.0.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a11__Ap050",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a11__Ap050.tif",
+   "chart": "a11",
+   "width": 1400,
+   "height": 1400,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveAspect": 50
+   },
+   "crop": null,
+   "lightroom": "exports/a11__Ap050.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a11__S120",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a11__S120.tif",
+   "chart": "a11",
+   "width": 1400,
+   "height": 1400,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveScale": 120
+   },
+   "crop": null,
+   "lightroom": "exports/a11__S120.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a11__Xp050",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a11__Xp050.tif",
+   "chart": "a11",
+   "width": 1400,
+   "height": 1400,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveX": 50
+   },
+   "crop": null,
+   "lightroom": "exports/a11__Xp050.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a11__Yp050",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/a11__Yp050.tif",
+   "chart": "a11",
+   "width": 1400,
+   "height": 1400,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveY": 50
+   },
+   "crop": null,
+   "lightroom": "exports/a11__Yp050.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "a11__trace_4",
+   "kind": "guides traced",
+   "set": 1,
+   "source": "sources/a11__trace_4.tif",
+   "chart": "a11",
+   "width": 1400,
+   "height": 1400,
+   "orientation": 1,
+   "focal": null,
+   "settings": {},
+   "crop": null,
+   "trace": [
+    [
+     0.25,
+     0.15,
+     0.22,
+     0.85
+    ],
+    [
+     0.75,
+     0.15,
+     0.78,
+     0.85
+    ],
+    [
+     0.15,
+     0.25,
+     0.85,
+     0.23
+    ],
+    [
+     0.15,
+     0.75,
+     0.85,
+     0.78
+    ]
+   ],
+   "then": null,
+   "lightroom": "exports/a11__trace_4.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null,
+   "guides_kept": 4
+  },
+  {
+   "name": "t32__neutral",
+   "kind": "neutral",
+   "set": 1,
+   "source": "sources/t32__neutral.tif",
+   "chart": "t32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 6,
+   "focal": null,
+   "settings": {},
+   "crop": null,
+   "lightroom": "exports/t32__neutral.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "t32__Vp050",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/t32__Vp050.tif",
+   "chart": "t32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 6,
+   "focal": null,
+   "settings": {
+    "PerspectiveVertical": 50
+   },
+   "crop": null,
+   "lightroom": "exports/t32__Vp050.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "t32__Vm050",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/t32__Vm050.tif",
+   "chart": "t32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 6,
+   "focal": null,
+   "settings": {
+    "PerspectiveVertical": -50
+   },
+   "crop": null,
+   "lightroom": "exports/t32__Vm050.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "t32__Vp100",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/t32__Vp100.tif",
+   "chart": "t32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 6,
+   "focal": null,
+   "settings": {
+    "PerspectiveVertical": 100
+   },
+   "crop": null,
+   "lightroom": "exports/t32__Vp100.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "t32__Hp050",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/t32__Hp050.tif",
+   "chart": "t32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 6,
+   "focal": null,
+   "settings": {
+    "PerspectiveHorizontal": 50
+   },
+   "crop": null,
+   "lightroom": "exports/t32__Hp050.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "t32__Hm050",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/t32__Hm050.tif",
+   "chart": "t32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 6,
+   "focal": null,
+   "settings": {
+    "PerspectiveHorizontal": -50
+   },
+   "crop": null,
+   "lightroom": "exports/t32__Hm050.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "t32__Rp05.0",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/t32__Rp05.0.tif",
+   "chart": "t32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 6,
+   "focal": null,
+   "settings": {
+    "PerspectiveRotate": 5.0
+   },
+   "crop": null,
+   "lightroom": "exports/t32__Rp05.0.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "t32__Ap050",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/t32__Ap050.tif",
+   "chart": "t32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 6,
+   "focal": null,
+   "settings": {
+    "PerspectiveAspect": 50
+   },
+   "crop": null,
+   "lightroom": "exports/t32__Ap050.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "t32__S120",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/t32__S120.tif",
+   "chart": "t32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 6,
+   "focal": null,
+   "settings": {
+    "PerspectiveScale": 120
+   },
+   "crop": null,
+   "lightroom": "exports/t32__S120.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "t32__Xp050",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/t32__Xp050.tif",
+   "chart": "t32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 6,
+   "focal": null,
+   "settings": {
+    "PerspectiveX": 50
+   },
+   "crop": null,
+   "lightroom": "exports/t32__Xp050.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "t32__Yp050",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/t32__Yp050.tif",
+   "chart": "t32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 6,
+   "focal": null,
+   "settings": {
+    "PerspectiveY": 50
+   },
+   "crop": null,
+   "lightroom": "exports/t32__Yp050.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "t32__Vp016_Hm056_S114",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/t32__Vp016_Hm056_S114.tif",
+   "chart": "t32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 6,
+   "focal": null,
+   "settings": {
+    "PerspectiveVertical": 16,
+    "PerspectiveHorizontal": -56,
+    "PerspectiveScale": 114
+   },
+   "crop": null,
+   "lightroom": "exports/t32__Vp016_Hm056_S114.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "t32__trace_4",
+   "kind": "guides traced",
+   "set": 1,
+   "source": "sources/t32__trace_4.tif",
+   "chart": "t32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 6,
+   "focal": null,
+   "settings": {},
+   "crop": null,
+   "trace": [
+    [
+     0.25,
+     0.15,
+     0.22,
+     0.85
+    ],
+    [
+     0.75,
+     0.15,
+     0.78,
+     0.85
+    ],
+    [
+     0.15,
+     0.25,
+     0.85,
+     0.23
+    ],
+    [
+     0.15,
+     0.75,
+     0.85,
+     0.78
+    ]
+   ],
+   "then": null,
+   "lightroom": "exports/t32__trace_4.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null,
+   "guides_kept": 4
+  },
+  {
+   "name": "t32__trace_2v1h",
+   "kind": "guides traced",
+   "set": 1,
+   "source": "sources/t32__trace_2v1h.tif",
+   "chart": "t32",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 6,
+   "focal": null,
+   "settings": {},
+   "crop": null,
+   "trace": [
+    [
+     0.3,
+     0.1,
+     0.22,
+     0.9
+    ],
+    [
+     0.72,
+     0.12,
+     0.8,
+     0.88
+    ],
+    [
+     0.1,
+     0.5,
+     0.9,
+     0.46
+    ]
+   ],
+   "then": null,
+   "lightroom": "exports/t32__trace_2v1h.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null,
+   "guides_kept": 3
+  },
+  {
+   "name": "f24__neutral",
+   "kind": "neutral",
+   "set": 1,
+   "source": "sources/f24__neutral.tif",
+   "chart": "f24",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": [
+    16.0,
+    24
+   ],
+   "settings": {},
+   "crop": null,
+   "lightroom": "exports/f24__neutral.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f24__Vp050",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/f24__Vp050.tif",
+   "chart": "f24",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": [
+    16.0,
+    24
+   ],
+   "settings": {
+    "PerspectiveVertical": 50
+   },
+   "crop": null,
+   "lightroom": "exports/f24__Vp050.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f24__Vm050",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/f24__Vm050.tif",
+   "chart": "f24",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": [
+    16.0,
+    24
+   ],
+   "settings": {
+    "PerspectiveVertical": -50
+   },
+   "crop": null,
+   "lightroom": "exports/f24__Vm050.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f24__Vp100",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/f24__Vp100.tif",
+   "chart": "f24",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": [
+    16.0,
+    24
+   ],
+   "settings": {
+    "PerspectiveVertical": 100
+   },
+   "crop": null,
+   "lightroom": "exports/f24__Vp100.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f24__Hp050",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/f24__Hp050.tif",
+   "chart": "f24",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": [
+    16.0,
+    24
+   ],
+   "settings": {
+    "PerspectiveHorizontal": 50
+   },
+   "crop": null,
+   "lightroom": "exports/f24__Hp050.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f24__Hm050",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/f24__Hm050.tif",
+   "chart": "f24",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": [
+    16.0,
+    24
+   ],
+   "settings": {
+    "PerspectiveHorizontal": -50
+   },
+   "crop": null,
+   "lightroom": "exports/f24__Hm050.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f24__Rp05.0",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/f24__Rp05.0.tif",
+   "chart": "f24",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": [
+    16.0,
+    24
+   ],
+   "settings": {
+    "PerspectiveRotate": 5.0
+   },
+   "crop": null,
+   "lightroom": "exports/f24__Rp05.0.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f24__Ap050",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/f24__Ap050.tif",
+   "chart": "f24",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": [
+    16.0,
+    24
+   ],
+   "settings": {
+    "PerspectiveAspect": 50
+   },
+   "crop": null,
+   "lightroom": "exports/f24__Ap050.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f24__S120",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/f24__S120.tif",
+   "chart": "f24",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": [
+    16.0,
+    24
+   ],
+   "settings": {
+    "PerspectiveScale": 120
+   },
+   "crop": null,
+   "lightroom": "exports/f24__S120.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f24__Xp050",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/f24__Xp050.tif",
+   "chart": "f24",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": [
+    16.0,
+    24
+   ],
+   "settings": {
+    "PerspectiveX": 50
+   },
+   "crop": null,
+   "lightroom": "exports/f24__Xp050.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f24__Yp050",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/f24__Yp050.tif",
+   "chart": "f24",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": [
+    16.0,
+    24
+   ],
+   "settings": {
+    "PerspectiveY": 50
+   },
+   "crop": null,
+   "lightroom": "exports/f24__Yp050.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f24__trace_4",
+   "kind": "guides traced",
+   "set": 1,
+   "source": "sources/f24__trace_4.tif",
+   "chart": "f24",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": [
+    16.0,
+    24
+   ],
+   "settings": {},
+   "crop": null,
+   "trace": [
+    [
+     0.25,
+     0.15,
+     0.22,
+     0.85
+    ],
+    [
+     0.75,
+     0.15,
+     0.78,
+     0.85
+    ],
+    [
+     0.15,
+     0.25,
+     0.85,
+     0.23
+    ],
+    [
+     0.15,
+     0.75,
+     0.85,
+     0.78
+    ]
+   ],
+   "then": null,
+   "lightroom": "exports/f24__trace_4.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null,
+   "guides_kept": 4
+  },
+  {
+   "name": "f85__neutral",
+   "kind": "neutral",
+   "set": 1,
+   "source": "sources/f85__neutral.tif",
+   "chart": "f85",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": [
+    56.0,
+    85
+   ],
+   "settings": {},
+   "crop": null,
+   "lightroom": "exports/f85__neutral.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f85__Vp050",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/f85__Vp050.tif",
+   "chart": "f85",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": [
+    56.0,
+    85
+   ],
+   "settings": {
+    "PerspectiveVertical": 50
+   },
+   "crop": null,
+   "lightroom": "exports/f85__Vp050.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f85__Vm050",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/f85__Vm050.tif",
+   "chart": "f85",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": [
+    56.0,
+    85
+   ],
+   "settings": {
+    "PerspectiveVertical": -50
+   },
+   "crop": null,
+   "lightroom": "exports/f85__Vm050.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f85__Vp100",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/f85__Vp100.tif",
+   "chart": "f85",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": [
+    56.0,
+    85
+   ],
+   "settings": {
+    "PerspectiveVertical": 100
+   },
+   "crop": null,
+   "lightroom": "exports/f85__Vp100.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f85__Hp050",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/f85__Hp050.tif",
+   "chart": "f85",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": [
+    56.0,
+    85
+   ],
+   "settings": {
+    "PerspectiveHorizontal": 50
+   },
+   "crop": null,
+   "lightroom": "exports/f85__Hp050.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f85__Hm050",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/f85__Hm050.tif",
+   "chart": "f85",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": [
+    56.0,
+    85
+   ],
+   "settings": {
+    "PerspectiveHorizontal": -50
+   },
+   "crop": null,
+   "lightroom": "exports/f85__Hm050.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f85__Rp05.0",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/f85__Rp05.0.tif",
+   "chart": "f85",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": [
+    56.0,
+    85
+   ],
+   "settings": {
+    "PerspectiveRotate": 5.0
+   },
+   "crop": null,
+   "lightroom": "exports/f85__Rp05.0.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f85__Ap050",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/f85__Ap050.tif",
+   "chart": "f85",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": [
+    56.0,
+    85
+   ],
+   "settings": {
+    "PerspectiveAspect": 50
+   },
+   "crop": null,
+   "lightroom": "exports/f85__Ap050.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f85__S120",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/f85__S120.tif",
+   "chart": "f85",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": [
+    56.0,
+    85
+   ],
+   "settings": {
+    "PerspectiveScale": 120
+   },
+   "crop": null,
+   "lightroom": "exports/f85__S120.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f85__Xp050",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/f85__Xp050.tif",
+   "chart": "f85",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": [
+    56.0,
+    85
+   ],
+   "settings": {
+    "PerspectiveX": 50
+   },
+   "crop": null,
+   "lightroom": "exports/f85__Xp050.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f85__Yp050",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/f85__Yp050.tif",
+   "chart": "f85",
+   "width": 1800,
+   "height": 1200,
+   "orientation": 1,
+   "focal": [
+    56.0,
+    85
+   ],
+   "settings": {
+    "PerspectiveY": 50
+   },
+   "crop": null,
+   "lightroom": "exports/f85__Yp050.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "s32__neutral",
+   "kind": "neutral",
+   "set": 1,
+   "source": "sources/s32__neutral.tif",
+   "chart": "s32",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": null,
+   "settings": {},
+   "crop": null,
+   "lightroom": "exports/s32__neutral.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "s32__Vp050",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/s32__Vp050.tif",
+   "chart": "s32",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveVertical": 50
+   },
+   "crop": null,
+   "lightroom": "exports/s32__Vp050.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "s32__Vm050",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/s32__Vm050.tif",
+   "chart": "s32",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveVertical": -50
+   },
+   "crop": null,
+   "lightroom": "exports/s32__Vm050.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "s32__Vp100",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/s32__Vp100.tif",
+   "chart": "s32",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveVertical": 100
+   },
+   "crop": null,
+   "lightroom": "exports/s32__Vp100.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "s32__Hp050",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/s32__Hp050.tif",
+   "chart": "s32",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveHorizontal": 50
+   },
+   "crop": null,
+   "lightroom": "exports/s32__Hp050.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "s32__Hm050",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/s32__Hm050.tif",
+   "chart": "s32",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveHorizontal": -50
+   },
+   "crop": null,
+   "lightroom": "exports/s32__Hm050.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "s32__Rp05.0",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/s32__Rp05.0.tif",
+   "chart": "s32",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveRotate": 5.0
+   },
+   "crop": null,
+   "lightroom": "exports/s32__Rp05.0.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "s32__Ap050",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/s32__Ap050.tif",
+   "chart": "s32",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveAspect": 50
+   },
+   "crop": null,
+   "lightroom": "exports/s32__Ap050.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "s32__S120",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/s32__S120.tif",
+   "chart": "s32",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveScale": 120
+   },
+   "crop": null,
+   "lightroom": "exports/s32__S120.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "s32__Xp050",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/s32__Xp050.tif",
+   "chart": "s32",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveX": 50
+   },
+   "crop": null,
+   "lightroom": "exports/s32__Xp050.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "s32__Yp050",
+   "kind": "sliders",
+   "set": 1,
+   "source": "sources/s32__Yp050.tif",
+   "chart": "s32",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveY": 50
+   },
+   "crop": null,
+   "lightroom": "exports/s32__Yp050.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "p23__neutral",
+   "kind": "neutral",
+   "set": 1,
+   "source": "sources/p23__neutral.tif",
+   "chart": "p23",
+   "width": 1200,
+   "height": 1800,
+   "orientation": 1,
+   "focal": null,
+   "settings": {},
+   "crop": null,
+   "lightroom": "exports/p23__neutral.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "p23__trace_4",
+   "kind": "guides traced",
+   "set": 1,
+   "source": "sources/p23__trace_4.tif",
+   "chart": "p23",
+   "width": 1200,
+   "height": 1800,
+   "orientation": 1,
+   "focal": null,
+   "settings": {},
+   "crop": null,
+   "trace": [
+    [
+     0.25,
+     0.15,
+     0.22,
+     0.85
+    ],
+    [
+     0.75,
+     0.15,
+     0.78,
+     0.85
+    ],
+    [
+     0.15,
+     0.25,
+     0.85,
+     0.23
+    ],
+    [
+     0.15,
+     0.75,
+     0.85,
+     0.78
+    ]
+   ],
+   "then": null,
+   "lightroom": "exports/p23__trace_4.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null,
+   "guides_kept": 4
+  },
+  {
+   "name": "p23__trace_2v1h",
+   "kind": "guides traced",
+   "set": 1,
+   "source": "sources/p23__trace_2v1h.tif",
+   "chart": "p23",
+   "width": 1200,
+   "height": 1800,
+   "orientation": 1,
+   "focal": null,
+   "settings": {},
+   "crop": null,
+   "trace": [
+    [
+     0.3,
+     0.1,
+     0.22,
+     0.9
+    ],
+    [
+     0.72,
+     0.12,
+     0.8,
+     0.88
+    ],
+    [
+     0.1,
+     0.5,
+     0.9,
+     0.46
+    ]
+   ],
+   "then": null,
+   "lightroom": "exports/p23__trace_2v1h.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null,
+   "guides_kept": 3
+  },
+  {
+   "name": "f010__neutral",
+   "kind": "neutral",
+   "set": 2,
+   "source": "sources/f010__neutral.tif",
+   "chart": "f010",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    6.666666666666667,
+    10
+   ],
+   "settings": {},
+   "crop": null,
+   "lightroom": "exports/f010__neutral.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f010__Vp020",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f010__Vp020.tif",
+   "chart": "f010",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    6.666666666666667,
+    10
+   ],
+   "settings": {
+    "PerspectiveVertical": 20
+   },
+   "crop": null,
+   "lightroom": "exports/f010__Vp020.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f010__Vp040",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f010__Vp040.tif",
+   "chart": "f010",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    6.666666666666667,
+    10
+   ],
+   "settings": {
+    "PerspectiveVertical": 40
+   },
+   "crop": null,
+   "lightroom": "exports/f010__Vp040.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f010__Vp060",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f010__Vp060.tif",
+   "chart": "f010",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    6.666666666666667,
+    10
+   ],
+   "settings": {
+    "PerspectiveVertical": 60
+   },
+   "crop": null,
+   "lightroom": "exports/f010__Vp060.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f010__Vp080",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f010__Vp080.tif",
+   "chart": "f010",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    6.666666666666667,
+    10
+   ],
+   "settings": {
+    "PerspectiveVertical": 80
+   },
+   "crop": null,
+   "lightroom": "exports/f010__Vp080.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f010__Vp100",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f010__Vp100.tif",
+   "chart": "f010",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    6.666666666666667,
+    10
+   ],
+   "settings": {
+    "PerspectiveVertical": 100
+   },
+   "crop": null,
+   "lightroom": "exports/f010__Vp100.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f010__Hp050",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f010__Hp050.tif",
+   "chart": "f010",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    6.666666666666667,
+    10
+   ],
+   "settings": {
+    "PerspectiveHorizontal": 50
+   },
+   "crop": null,
+   "lightroom": "exports/f010__Hp050.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f010__Hp100",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f010__Hp100.tif",
+   "chart": "f010",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    6.666666666666667,
+    10
+   ],
+   "settings": {
+    "PerspectiveHorizontal": 100
+   },
+   "crop": null,
+   "lightroom": "exports/f010__Hp100.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f010__Vp060_Hp060",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f010__Vp060_Hp060.tif",
+   "chart": "f010",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    6.666666666666667,
+    10
+   ],
+   "settings": {
+    "PerspectiveVertical": 60,
+    "PerspectiveHorizontal": 60
+   },
+   "crop": null,
+   "lightroom": "exports/f010__Vp060_Hp060.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f014__neutral",
+   "kind": "neutral",
+   "set": 2,
+   "source": "sources/f014__neutral.tif",
+   "chart": "f014",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    9.333333333333334,
+    14
+   ],
+   "settings": {},
+   "crop": null,
+   "lightroom": "exports/f014__neutral.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f014__Vp020",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f014__Vp020.tif",
+   "chart": "f014",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    9.333333333333334,
+    14
+   ],
+   "settings": {
+    "PerspectiveVertical": 20
+   },
+   "crop": null,
+   "lightroom": "exports/f014__Vp020.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f014__Vp040",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f014__Vp040.tif",
+   "chart": "f014",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    9.333333333333334,
+    14
+   ],
+   "settings": {
+    "PerspectiveVertical": 40
+   },
+   "crop": null,
+   "lightroom": "exports/f014__Vp040.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f014__Vp060",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f014__Vp060.tif",
+   "chart": "f014",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    9.333333333333334,
+    14
+   ],
+   "settings": {
+    "PerspectiveVertical": 60
+   },
+   "crop": null,
+   "lightroom": "exports/f014__Vp060.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f014__Vp080",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f014__Vp080.tif",
+   "chart": "f014",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    9.333333333333334,
+    14
+   ],
+   "settings": {
+    "PerspectiveVertical": 80
+   },
+   "crop": null,
+   "lightroom": "exports/f014__Vp080.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f014__Vp100",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f014__Vp100.tif",
+   "chart": "f014",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    9.333333333333334,
+    14
+   ],
+   "settings": {
+    "PerspectiveVertical": 100
+   },
+   "crop": null,
+   "lightroom": "exports/f014__Vp100.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f014__Hp050",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f014__Hp050.tif",
+   "chart": "f014",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    9.333333333333334,
+    14
+   ],
+   "settings": {
+    "PerspectiveHorizontal": 50
+   },
+   "crop": null,
+   "lightroom": "exports/f014__Hp050.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f014__Hp100",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f014__Hp100.tif",
+   "chart": "f014",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    9.333333333333334,
+    14
+   ],
+   "settings": {
+    "PerspectiveHorizontal": 100
+   },
+   "crop": null,
+   "lightroom": "exports/f014__Hp100.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f014__Vp060_Hp060",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f014__Vp060_Hp060.tif",
+   "chart": "f014",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    9.333333333333334,
+    14
+   ],
+   "settings": {
+    "PerspectiveVertical": 60,
+    "PerspectiveHorizontal": 60
+   },
+   "crop": null,
+   "lightroom": "exports/f014__Vp060_Hp060.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f018__neutral",
+   "kind": "neutral",
+   "set": 2,
+   "source": "sources/f018__neutral.tif",
+   "chart": "f018",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    12.0,
+    18
+   ],
+   "settings": {},
+   "crop": null,
+   "lightroom": "exports/f018__neutral.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f018__Vp020",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f018__Vp020.tif",
+   "chart": "f018",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    12.0,
+    18
+   ],
+   "settings": {
+    "PerspectiveVertical": 20
+   },
+   "crop": null,
+   "lightroom": "exports/f018__Vp020.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f018__Vp040",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f018__Vp040.tif",
+   "chart": "f018",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    12.0,
+    18
+   ],
+   "settings": {
+    "PerspectiveVertical": 40
+   },
+   "crop": null,
+   "lightroom": "exports/f018__Vp040.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f018__Vp060",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f018__Vp060.tif",
+   "chart": "f018",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    12.0,
+    18
+   ],
+   "settings": {
+    "PerspectiveVertical": 60
+   },
+   "crop": null,
+   "lightroom": "exports/f018__Vp060.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f018__Vp080",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f018__Vp080.tif",
+   "chart": "f018",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    12.0,
+    18
+   ],
+   "settings": {
+    "PerspectiveVertical": 80
+   },
+   "crop": null,
+   "lightroom": "exports/f018__Vp080.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f018__Vp100",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f018__Vp100.tif",
+   "chart": "f018",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    12.0,
+    18
+   ],
+   "settings": {
+    "PerspectiveVertical": 100
+   },
+   "crop": null,
+   "lightroom": "exports/f018__Vp100.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f018__Hp050",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f018__Hp050.tif",
+   "chart": "f018",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    12.0,
+    18
+   ],
+   "settings": {
+    "PerspectiveHorizontal": 50
+   },
+   "crop": null,
+   "lightroom": "exports/f018__Hp050.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f018__Hp100",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f018__Hp100.tif",
+   "chart": "f018",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    12.0,
+    18
+   ],
+   "settings": {
+    "PerspectiveHorizontal": 100
+   },
+   "crop": null,
+   "lightroom": "exports/f018__Hp100.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f018__Vp060_Hp060",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f018__Vp060_Hp060.tif",
+   "chart": "f018",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    12.0,
+    18
+   ],
+   "settings": {
+    "PerspectiveVertical": 60,
+    "PerspectiveHorizontal": 60
+   },
+   "crop": null,
+   "lightroom": "exports/f018__Vp060_Hp060.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f021__neutral",
+   "kind": "neutral",
+   "set": 2,
+   "source": "sources/f021__neutral.tif",
+   "chart": "f021",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    14.0,
+    21
+   ],
+   "settings": {},
+   "crop": null,
+   "lightroom": "exports/f021__neutral.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f021__Vp020",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f021__Vp020.tif",
+   "chart": "f021",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    14.0,
+    21
+   ],
+   "settings": {
+    "PerspectiveVertical": 20
+   },
+   "crop": null,
+   "lightroom": "exports/f021__Vp020.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f021__Vp040",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f021__Vp040.tif",
+   "chart": "f021",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    14.0,
+    21
+   ],
+   "settings": {
+    "PerspectiveVertical": 40
+   },
+   "crop": null,
+   "lightroom": "exports/f021__Vp040.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f021__Vp060",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f021__Vp060.tif",
+   "chart": "f021",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    14.0,
+    21
+   ],
+   "settings": {
+    "PerspectiveVertical": 60
+   },
+   "crop": null,
+   "lightroom": "exports/f021__Vp060.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f021__Vp080",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f021__Vp080.tif",
+   "chart": "f021",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    14.0,
+    21
+   ],
+   "settings": {
+    "PerspectiveVertical": 80
+   },
+   "crop": null,
+   "lightroom": "exports/f021__Vp080.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f021__Vp100",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f021__Vp100.tif",
+   "chart": "f021",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    14.0,
+    21
+   ],
+   "settings": {
+    "PerspectiveVertical": 100
+   },
+   "crop": null,
+   "lightroom": "exports/f021__Vp100.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f021__Hp050",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f021__Hp050.tif",
+   "chart": "f021",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    14.0,
+    21
+   ],
+   "settings": {
+    "PerspectiveHorizontal": 50
+   },
+   "crop": null,
+   "lightroom": "exports/f021__Hp050.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f021__Hp100",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f021__Hp100.tif",
+   "chart": "f021",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    14.0,
+    21
+   ],
+   "settings": {
+    "PerspectiveHorizontal": 100
+   },
+   "crop": null,
+   "lightroom": "exports/f021__Hp100.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f021__Vp060_Hp060",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f021__Vp060_Hp060.tif",
+   "chart": "f021",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    14.0,
+    21
+   ],
+   "settings": {
+    "PerspectiveVertical": 60,
+    "PerspectiveHorizontal": 60
+   },
+   "crop": null,
+   "lightroom": "exports/f021__Vp060_Hp060.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f024__neutral",
+   "kind": "neutral",
+   "set": 2,
+   "source": "sources/f024__neutral.tif",
+   "chart": "f024",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    16.0,
+    24
+   ],
+   "settings": {},
+   "crop": null,
+   "lightroom": "exports/f024__neutral.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f024__Vp020",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f024__Vp020.tif",
+   "chart": "f024",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    16.0,
+    24
+   ],
+   "settings": {
+    "PerspectiveVertical": 20
+   },
+   "crop": null,
+   "lightroom": "exports/f024__Vp020.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f024__Vp040",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f024__Vp040.tif",
+   "chart": "f024",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    16.0,
+    24
+   ],
+   "settings": {
+    "PerspectiveVertical": 40
+   },
+   "crop": null,
+   "lightroom": "exports/f024__Vp040.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f024__Vp060",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f024__Vp060.tif",
+   "chart": "f024",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    16.0,
+    24
+   ],
+   "settings": {
+    "PerspectiveVertical": 60
+   },
+   "crop": null,
+   "lightroom": "exports/f024__Vp060.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f024__Vp080",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f024__Vp080.tif",
+   "chart": "f024",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    16.0,
+    24
+   ],
+   "settings": {
+    "PerspectiveVertical": 80
+   },
+   "crop": null,
+   "lightroom": "exports/f024__Vp080.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f024__Vp100",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f024__Vp100.tif",
+   "chart": "f024",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    16.0,
+    24
+   ],
+   "settings": {
+    "PerspectiveVertical": 100
+   },
+   "crop": null,
+   "lightroom": "exports/f024__Vp100.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f024__Hp050",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f024__Hp050.tif",
+   "chart": "f024",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    16.0,
+    24
+   ],
+   "settings": {
+    "PerspectiveHorizontal": 50
+   },
+   "crop": null,
+   "lightroom": "exports/f024__Hp050.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f024__Hp100",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f024__Hp100.tif",
+   "chart": "f024",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    16.0,
+    24
+   ],
+   "settings": {
+    "PerspectiveHorizontal": 100
+   },
+   "crop": null,
+   "lightroom": "exports/f024__Hp100.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f024__Vp060_Hp060",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f024__Vp060_Hp060.tif",
+   "chart": "f024",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    16.0,
+    24
+   ],
+   "settings": {
+    "PerspectiveVertical": 60,
+    "PerspectiveHorizontal": 60
+   },
+   "crop": null,
+   "lightroom": "exports/f024__Vp060_Hp060.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f028__neutral",
+   "kind": "neutral",
+   "set": 2,
+   "source": "sources/f028__neutral.tif",
+   "chart": "f028",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    18.666666666666668,
+    28
+   ],
+   "settings": {},
+   "crop": null,
+   "lightroom": "exports/f028__neutral.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f028__Vp020",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f028__Vp020.tif",
+   "chart": "f028",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    18.666666666666668,
+    28
+   ],
+   "settings": {
+    "PerspectiveVertical": 20
+   },
+   "crop": null,
+   "lightroom": "exports/f028__Vp020.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f028__Vp040",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f028__Vp040.tif",
+   "chart": "f028",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    18.666666666666668,
+    28
+   ],
+   "settings": {
+    "PerspectiveVertical": 40
+   },
+   "crop": null,
+   "lightroom": "exports/f028__Vp040.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f028__Vp060",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f028__Vp060.tif",
+   "chart": "f028",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    18.666666666666668,
+    28
+   ],
+   "settings": {
+    "PerspectiveVertical": 60
+   },
+   "crop": null,
+   "lightroom": "exports/f028__Vp060.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f028__Vp080",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f028__Vp080.tif",
+   "chart": "f028",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    18.666666666666668,
+    28
+   ],
+   "settings": {
+    "PerspectiveVertical": 80
+   },
+   "crop": null,
+   "lightroom": "exports/f028__Vp080.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f028__Vp100",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f028__Vp100.tif",
+   "chart": "f028",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    18.666666666666668,
+    28
+   ],
+   "settings": {
+    "PerspectiveVertical": 100
+   },
+   "crop": null,
+   "lightroom": "exports/f028__Vp100.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f028__Hp050",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f028__Hp050.tif",
+   "chart": "f028",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    18.666666666666668,
+    28
+   ],
+   "settings": {
+    "PerspectiveHorizontal": 50
+   },
+   "crop": null,
+   "lightroom": "exports/f028__Hp050.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f028__Hp100",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f028__Hp100.tif",
+   "chart": "f028",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    18.666666666666668,
+    28
+   ],
+   "settings": {
+    "PerspectiveHorizontal": 100
+   },
+   "crop": null,
+   "lightroom": "exports/f028__Hp100.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f028__Vp060_Hp060",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f028__Vp060_Hp060.tif",
+   "chart": "f028",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    18.666666666666668,
+    28
+   ],
+   "settings": {
+    "PerspectiveVertical": 60,
+    "PerspectiveHorizontal": 60
+   },
+   "crop": null,
+   "lightroom": "exports/f028__Vp060_Hp060.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f035__neutral",
+   "kind": "neutral",
+   "set": 2,
+   "source": "sources/f035__neutral.tif",
+   "chart": "f035",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    23.333333333333332,
+    35
+   ],
+   "settings": {},
+   "crop": null,
+   "lightroom": "exports/f035__neutral.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f035__Vp020",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f035__Vp020.tif",
+   "chart": "f035",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    23.333333333333332,
+    35
+   ],
+   "settings": {
+    "PerspectiveVertical": 20
+   },
+   "crop": null,
+   "lightroom": "exports/f035__Vp020.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f035__Vp040",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f035__Vp040.tif",
+   "chart": "f035",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    23.333333333333332,
+    35
+   ],
+   "settings": {
+    "PerspectiveVertical": 40
+   },
+   "crop": null,
+   "lightroom": "exports/f035__Vp040.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f035__Vp060",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f035__Vp060.tif",
+   "chart": "f035",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    23.333333333333332,
+    35
+   ],
+   "settings": {
+    "PerspectiveVertical": 60
+   },
+   "crop": null,
+   "lightroom": "exports/f035__Vp060.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f035__Vp080",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f035__Vp080.tif",
+   "chart": "f035",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    23.333333333333332,
+    35
+   ],
+   "settings": {
+    "PerspectiveVertical": 80
+   },
+   "crop": null,
+   "lightroom": "exports/f035__Vp080.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f035__Vp100",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f035__Vp100.tif",
+   "chart": "f035",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    23.333333333333332,
+    35
+   ],
+   "settings": {
+    "PerspectiveVertical": 100
+   },
+   "crop": null,
+   "lightroom": "exports/f035__Vp100.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f035__Hp050",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f035__Hp050.tif",
+   "chart": "f035",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    23.333333333333332,
+    35
+   ],
+   "settings": {
+    "PerspectiveHorizontal": 50
+   },
+   "crop": null,
+   "lightroom": "exports/f035__Hp050.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f035__Hp100",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f035__Hp100.tif",
+   "chart": "f035",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    23.333333333333332,
+    35
+   ],
+   "settings": {
+    "PerspectiveHorizontal": 100
+   },
+   "crop": null,
+   "lightroom": "exports/f035__Hp100.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f035__Vp060_Hp060",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f035__Vp060_Hp060.tif",
+   "chart": "f035",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    23.333333333333332,
+    35
+   ],
+   "settings": {
+    "PerspectiveVertical": 60,
+    "PerspectiveHorizontal": 60
+   },
+   "crop": null,
+   "lightroom": "exports/f035__Vp060_Hp060.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f042__neutral",
+   "kind": "neutral",
+   "set": 2,
+   "source": "sources/f042__neutral.tif",
+   "chart": "f042",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    28.0,
+    42
+   ],
+   "settings": {},
+   "crop": null,
+   "lightroom": "exports/f042__neutral.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f042__Vp020",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f042__Vp020.tif",
+   "chart": "f042",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    28.0,
+    42
+   ],
+   "settings": {
+    "PerspectiveVertical": 20
+   },
+   "crop": null,
+   "lightroom": "exports/f042__Vp020.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f042__Vp040",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f042__Vp040.tif",
+   "chart": "f042",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    28.0,
+    42
+   ],
+   "settings": {
+    "PerspectiveVertical": 40
+   },
+   "crop": null,
+   "lightroom": "exports/f042__Vp040.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f042__Vp060",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f042__Vp060.tif",
+   "chart": "f042",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    28.0,
+    42
+   ],
+   "settings": {
+    "PerspectiveVertical": 60
+   },
+   "crop": null,
+   "lightroom": "exports/f042__Vp060.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f042__Vp080",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f042__Vp080.tif",
+   "chart": "f042",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    28.0,
+    42
+   ],
+   "settings": {
+    "PerspectiveVertical": 80
+   },
+   "crop": null,
+   "lightroom": "exports/f042__Vp080.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f042__Vp100",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f042__Vp100.tif",
+   "chart": "f042",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    28.0,
+    42
+   ],
+   "settings": {
+    "PerspectiveVertical": 100
+   },
+   "crop": null,
+   "lightroom": "exports/f042__Vp100.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f042__Hp050",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f042__Hp050.tif",
+   "chart": "f042",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    28.0,
+    42
+   ],
+   "settings": {
+    "PerspectiveHorizontal": 50
+   },
+   "crop": null,
+   "lightroom": "exports/f042__Hp050.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f042__Hp100",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f042__Hp100.tif",
+   "chart": "f042",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    28.0,
+    42
+   ],
+   "settings": {
+    "PerspectiveHorizontal": 100
+   },
+   "crop": null,
+   "lightroom": "exports/f042__Hp100.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f042__Vp060_Hp060",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f042__Vp060_Hp060.tif",
+   "chart": "f042",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    28.0,
+    42
+   ],
+   "settings": {
+    "PerspectiveVertical": 60,
+    "PerspectiveHorizontal": 60
+   },
+   "crop": null,
+   "lightroom": "exports/f042__Vp060_Hp060.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f050__neutral",
+   "kind": "neutral",
+   "set": 2,
+   "source": "sources/f050__neutral.tif",
+   "chart": "f050",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    33.333333333333336,
+    50
+   ],
+   "settings": {},
+   "crop": null,
+   "lightroom": "exports/f050__neutral.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f050__Vp020",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f050__Vp020.tif",
+   "chart": "f050",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    33.333333333333336,
+    50
+   ],
+   "settings": {
+    "PerspectiveVertical": 20
+   },
+   "crop": null,
+   "lightroom": "exports/f050__Vp020.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f050__Vp040",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f050__Vp040.tif",
+   "chart": "f050",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    33.333333333333336,
+    50
+   ],
+   "settings": {
+    "PerspectiveVertical": 40
+   },
+   "crop": null,
+   "lightroom": "exports/f050__Vp040.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f050__Vp060",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f050__Vp060.tif",
+   "chart": "f050",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    33.333333333333336,
+    50
+   ],
+   "settings": {
+    "PerspectiveVertical": 60
+   },
+   "crop": null,
+   "lightroom": "exports/f050__Vp060.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f050__Vp080",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f050__Vp080.tif",
+   "chart": "f050",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    33.333333333333336,
+    50
+   ],
+   "settings": {
+    "PerspectiveVertical": 80
+   },
+   "crop": null,
+   "lightroom": "exports/f050__Vp080.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f050__Vp100",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f050__Vp100.tif",
+   "chart": "f050",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    33.333333333333336,
+    50
+   ],
+   "settings": {
+    "PerspectiveVertical": 100
+   },
+   "crop": null,
+   "lightroom": "exports/f050__Vp100.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f050__Hp050",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f050__Hp050.tif",
+   "chart": "f050",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    33.333333333333336,
+    50
+   ],
+   "settings": {
+    "PerspectiveHorizontal": 50
+   },
+   "crop": null,
+   "lightroom": "exports/f050__Hp050.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f050__Hp100",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f050__Hp100.tif",
+   "chart": "f050",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    33.333333333333336,
+    50
+   ],
+   "settings": {
+    "PerspectiveHorizontal": 100
+   },
+   "crop": null,
+   "lightroom": "exports/f050__Hp100.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f050__Vp060_Hp060",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f050__Vp060_Hp060.tif",
+   "chart": "f050",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    33.333333333333336,
+    50
+   ],
+   "settings": {
+    "PerspectiveVertical": 60,
+    "PerspectiveHorizontal": 60
+   },
+   "crop": null,
+   "lightroom": "exports/f050__Vp060_Hp060.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f060__neutral",
+   "kind": "neutral",
+   "set": 2,
+   "source": "sources/f060__neutral.tif",
+   "chart": "f060",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    40.0,
+    60
+   ],
+   "settings": {},
+   "crop": null,
+   "lightroom": "exports/f060__neutral.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f060__Vp020",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f060__Vp020.tif",
+   "chart": "f060",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    40.0,
+    60
+   ],
+   "settings": {
+    "PerspectiveVertical": 20
+   },
+   "crop": null,
+   "lightroom": "exports/f060__Vp020.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f060__Vp040",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f060__Vp040.tif",
+   "chart": "f060",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    40.0,
+    60
+   ],
+   "settings": {
+    "PerspectiveVertical": 40
+   },
+   "crop": null,
+   "lightroom": "exports/f060__Vp040.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f060__Vp060",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f060__Vp060.tif",
+   "chart": "f060",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    40.0,
+    60
+   ],
+   "settings": {
+    "PerspectiveVertical": 60
+   },
+   "crop": null,
+   "lightroom": "exports/f060__Vp060.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f060__Vp080",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f060__Vp080.tif",
+   "chart": "f060",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    40.0,
+    60
+   ],
+   "settings": {
+    "PerspectiveVertical": 80
+   },
+   "crop": null,
+   "lightroom": "exports/f060__Vp080.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f060__Vp100",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f060__Vp100.tif",
+   "chart": "f060",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    40.0,
+    60
+   ],
+   "settings": {
+    "PerspectiveVertical": 100
+   },
+   "crop": null,
+   "lightroom": "exports/f060__Vp100.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f060__Hp050",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f060__Hp050.tif",
+   "chart": "f060",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    40.0,
+    60
+   ],
+   "settings": {
+    "PerspectiveHorizontal": 50
+   },
+   "crop": null,
+   "lightroom": "exports/f060__Hp050.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f060__Hp100",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f060__Hp100.tif",
+   "chart": "f060",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    40.0,
+    60
+   ],
+   "settings": {
+    "PerspectiveHorizontal": 100
+   },
+   "crop": null,
+   "lightroom": "exports/f060__Hp100.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f060__Vp060_Hp060",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f060__Vp060_Hp060.tif",
+   "chart": "f060",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    40.0,
+    60
+   ],
+   "settings": {
+    "PerspectiveVertical": 60,
+    "PerspectiveHorizontal": 60
+   },
+   "crop": null,
+   "lightroom": "exports/f060__Vp060_Hp060.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f070__neutral",
+   "kind": "neutral",
+   "set": 2,
+   "source": "sources/f070__neutral.tif",
+   "chart": "f070",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    46.666666666666664,
+    70
+   ],
+   "settings": {},
+   "crop": null,
+   "lightroom": "exports/f070__neutral.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f070__Vp020",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f070__Vp020.tif",
+   "chart": "f070",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    46.666666666666664,
+    70
+   ],
+   "settings": {
+    "PerspectiveVertical": 20
+   },
+   "crop": null,
+   "lightroom": "exports/f070__Vp020.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f070__Vp040",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f070__Vp040.tif",
+   "chart": "f070",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    46.666666666666664,
+    70
+   ],
+   "settings": {
+    "PerspectiveVertical": 40
+   },
+   "crop": null,
+   "lightroom": "exports/f070__Vp040.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f070__Vp060",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f070__Vp060.tif",
+   "chart": "f070",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    46.666666666666664,
+    70
+   ],
+   "settings": {
+    "PerspectiveVertical": 60
+   },
+   "crop": null,
+   "lightroom": "exports/f070__Vp060.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f070__Vp080",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f070__Vp080.tif",
+   "chart": "f070",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    46.666666666666664,
+    70
+   ],
+   "settings": {
+    "PerspectiveVertical": 80
+   },
+   "crop": null,
+   "lightroom": "exports/f070__Vp080.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f070__Vp100",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f070__Vp100.tif",
+   "chart": "f070",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    46.666666666666664,
+    70
+   ],
+   "settings": {
+    "PerspectiveVertical": 100
+   },
+   "crop": null,
+   "lightroom": "exports/f070__Vp100.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f070__Hp050",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f070__Hp050.tif",
+   "chart": "f070",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    46.666666666666664,
+    70
+   ],
+   "settings": {
+    "PerspectiveHorizontal": 50
+   },
+   "crop": null,
+   "lightroom": "exports/f070__Hp050.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f070__Hp100",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f070__Hp100.tif",
+   "chart": "f070",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    46.666666666666664,
+    70
+   ],
+   "settings": {
+    "PerspectiveHorizontal": 100
+   },
+   "crop": null,
+   "lightroom": "exports/f070__Hp100.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f070__Vp060_Hp060",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f070__Vp060_Hp060.tif",
+   "chart": "f070",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    46.666666666666664,
+    70
+   ],
+   "settings": {
+    "PerspectiveVertical": 60,
+    "PerspectiveHorizontal": 60
+   },
+   "crop": null,
+   "lightroom": "exports/f070__Vp060_Hp060.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f085__neutral",
+   "kind": "neutral",
+   "set": 2,
+   "source": "sources/f085__neutral.tif",
+   "chart": "f085",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    56.666666666666664,
+    85
+   ],
+   "settings": {},
+   "crop": null,
+   "lightroom": "exports/f085__neutral.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f085__Vp020",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f085__Vp020.tif",
+   "chart": "f085",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    56.666666666666664,
+    85
+   ],
+   "settings": {
+    "PerspectiveVertical": 20
+   },
+   "crop": null,
+   "lightroom": "exports/f085__Vp020.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f085__Vp040",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f085__Vp040.tif",
+   "chart": "f085",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    56.666666666666664,
+    85
+   ],
+   "settings": {
+    "PerspectiveVertical": 40
+   },
+   "crop": null,
+   "lightroom": "exports/f085__Vp040.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f085__Vp060",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f085__Vp060.tif",
+   "chart": "f085",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    56.666666666666664,
+    85
+   ],
+   "settings": {
+    "PerspectiveVertical": 60
+   },
+   "crop": null,
+   "lightroom": "exports/f085__Vp060.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f085__Vp080",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f085__Vp080.tif",
+   "chart": "f085",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    56.666666666666664,
+    85
+   ],
+   "settings": {
+    "PerspectiveVertical": 80
+   },
+   "crop": null,
+   "lightroom": "exports/f085__Vp080.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f085__Vp100",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f085__Vp100.tif",
+   "chart": "f085",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    56.666666666666664,
+    85
+   ],
+   "settings": {
+    "PerspectiveVertical": 100
+   },
+   "crop": null,
+   "lightroom": "exports/f085__Vp100.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f085__Hp050",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f085__Hp050.tif",
+   "chart": "f085",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    56.666666666666664,
+    85
+   ],
+   "settings": {
+    "PerspectiveHorizontal": 50
+   },
+   "crop": null,
+   "lightroom": "exports/f085__Hp050.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f085__Hp100",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f085__Hp100.tif",
+   "chart": "f085",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    56.666666666666664,
+    85
+   ],
+   "settings": {
+    "PerspectiveHorizontal": 100
+   },
+   "crop": null,
+   "lightroom": "exports/f085__Hp100.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f085__Vp060_Hp060",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f085__Vp060_Hp060.tif",
+   "chart": "f085",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    56.666666666666664,
+    85
+   ],
+   "settings": {
+    "PerspectiveVertical": 60,
+    "PerspectiveHorizontal": 60
+   },
+   "crop": null,
+   "lightroom": "exports/f085__Vp060_Hp060.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f105__neutral",
+   "kind": "neutral",
+   "set": 2,
+   "source": "sources/f105__neutral.tif",
+   "chart": "f105",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    70.0,
+    105
+   ],
+   "settings": {},
+   "crop": null,
+   "lightroom": "exports/f105__neutral.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f105__Vp020",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f105__Vp020.tif",
+   "chart": "f105",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    70.0,
+    105
+   ],
+   "settings": {
+    "PerspectiveVertical": 20
+   },
+   "crop": null,
+   "lightroom": "exports/f105__Vp020.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f105__Vp040",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f105__Vp040.tif",
+   "chart": "f105",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    70.0,
+    105
+   ],
+   "settings": {
+    "PerspectiveVertical": 40
+   },
+   "crop": null,
+   "lightroom": "exports/f105__Vp040.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f105__Vp060",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f105__Vp060.tif",
+   "chart": "f105",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    70.0,
+    105
+   ],
+   "settings": {
+    "PerspectiveVertical": 60
+   },
+   "crop": null,
+   "lightroom": "exports/f105__Vp060.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f105__Vp080",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f105__Vp080.tif",
+   "chart": "f105",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    70.0,
+    105
+   ],
+   "settings": {
+    "PerspectiveVertical": 80
+   },
+   "crop": null,
+   "lightroom": "exports/f105__Vp080.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f105__Vp100",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f105__Vp100.tif",
+   "chart": "f105",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    70.0,
+    105
+   ],
+   "settings": {
+    "PerspectiveVertical": 100
+   },
+   "crop": null,
+   "lightroom": "exports/f105__Vp100.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f105__Hp050",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f105__Hp050.tif",
+   "chart": "f105",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    70.0,
+    105
+   ],
+   "settings": {
+    "PerspectiveHorizontal": 50
+   },
+   "crop": null,
+   "lightroom": "exports/f105__Hp050.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f105__Hp100",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f105__Hp100.tif",
+   "chart": "f105",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    70.0,
+    105
+   ],
+   "settings": {
+    "PerspectiveHorizontal": 100
+   },
+   "crop": null,
+   "lightroom": "exports/f105__Hp100.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f105__Vp060_Hp060",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f105__Vp060_Hp060.tif",
+   "chart": "f105",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    70.0,
+    105
+   ],
+   "settings": {
+    "PerspectiveVertical": 60,
+    "PerspectiveHorizontal": 60
+   },
+   "crop": null,
+   "lightroom": "exports/f105__Vp060_Hp060.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f135__neutral",
+   "kind": "neutral",
+   "set": 2,
+   "source": "sources/f135__neutral.tif",
+   "chart": "f135",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    90.0,
+    135
+   ],
+   "settings": {},
+   "crop": null,
+   "lightroom": "exports/f135__neutral.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f135__Vp020",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f135__Vp020.tif",
+   "chart": "f135",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    90.0,
+    135
+   ],
+   "settings": {
+    "PerspectiveVertical": 20
+   },
+   "crop": null,
+   "lightroom": "exports/f135__Vp020.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f135__Vp040",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f135__Vp040.tif",
+   "chart": "f135",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    90.0,
+    135
+   ],
+   "settings": {
+    "PerspectiveVertical": 40
+   },
+   "crop": null,
+   "lightroom": "exports/f135__Vp040.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f135__Vp060",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f135__Vp060.tif",
+   "chart": "f135",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    90.0,
+    135
+   ],
+   "settings": {
+    "PerspectiveVertical": 60
+   },
+   "crop": null,
+   "lightroom": "exports/f135__Vp060.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f135__Vp080",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f135__Vp080.tif",
+   "chart": "f135",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    90.0,
+    135
+   ],
+   "settings": {
+    "PerspectiveVertical": 80
+   },
+   "crop": null,
+   "lightroom": "exports/f135__Vp080.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f135__Vp100",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f135__Vp100.tif",
+   "chart": "f135",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    90.0,
+    135
+   ],
+   "settings": {
+    "PerspectiveVertical": 100
+   },
+   "crop": null,
+   "lightroom": "exports/f135__Vp100.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f135__Hp050",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f135__Hp050.tif",
+   "chart": "f135",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    90.0,
+    135
+   ],
+   "settings": {
+    "PerspectiveHorizontal": 50
+   },
+   "crop": null,
+   "lightroom": "exports/f135__Hp050.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f135__Hp100",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f135__Hp100.tif",
+   "chart": "f135",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    90.0,
+    135
+   ],
+   "settings": {
+    "PerspectiveHorizontal": 100
+   },
+   "crop": null,
+   "lightroom": "exports/f135__Hp100.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f135__Vp060_Hp060",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f135__Vp060_Hp060.tif",
+   "chart": "f135",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    90.0,
+    135
+   ],
+   "settings": {
+    "PerspectiveVertical": 60,
+    "PerspectiveHorizontal": 60
+   },
+   "crop": null,
+   "lightroom": "exports/f135__Vp060_Hp060.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f200__neutral",
+   "kind": "neutral",
+   "set": 2,
+   "source": "sources/f200__neutral.tif",
+   "chart": "f200",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    133.33333333333334,
+    200
+   ],
+   "settings": {},
+   "crop": null,
+   "lightroom": "exports/f200__neutral.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f200__Vp020",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f200__Vp020.tif",
+   "chart": "f200",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    133.33333333333334,
+    200
+   ],
+   "settings": {
+    "PerspectiveVertical": 20
+   },
+   "crop": null,
+   "lightroom": "exports/f200__Vp020.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f200__Vp040",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f200__Vp040.tif",
+   "chart": "f200",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    133.33333333333334,
+    200
+   ],
+   "settings": {
+    "PerspectiveVertical": 40
+   },
+   "crop": null,
+   "lightroom": "exports/f200__Vp040.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f200__Vp060",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f200__Vp060.tif",
+   "chart": "f200",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    133.33333333333334,
+    200
+   ],
+   "settings": {
+    "PerspectiveVertical": 60
+   },
+   "crop": null,
+   "lightroom": "exports/f200__Vp060.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f200__Vp080",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f200__Vp080.tif",
+   "chart": "f200",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    133.33333333333334,
+    200
+   ],
+   "settings": {
+    "PerspectiveVertical": 80
+   },
+   "crop": null,
+   "lightroom": "exports/f200__Vp080.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f200__Vp100",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f200__Vp100.tif",
+   "chart": "f200",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    133.33333333333334,
+    200
+   ],
+   "settings": {
+    "PerspectiveVertical": 100
+   },
+   "crop": null,
+   "lightroom": "exports/f200__Vp100.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f200__Hp050",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f200__Hp050.tif",
+   "chart": "f200",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    133.33333333333334,
+    200
+   ],
+   "settings": {
+    "PerspectiveHorizontal": 50
+   },
+   "crop": null,
+   "lightroom": "exports/f200__Hp050.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f200__Hp100",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f200__Hp100.tif",
+   "chart": "f200",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    133.33333333333334,
+    200
+   ],
+   "settings": {
+    "PerspectiveHorizontal": 100
+   },
+   "crop": null,
+   "lightroom": "exports/f200__Hp100.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f200__Vp060_Hp060",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f200__Vp060_Hp060.tif",
+   "chart": "f200",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    133.33333333333334,
+    200
+   ],
+   "settings": {
+    "PerspectiveVertical": 60,
+    "PerspectiveHorizontal": 60
+   },
+   "crop": null,
+   "lightroom": "exports/f200__Vp060_Hp060.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f400__neutral",
+   "kind": "neutral",
+   "set": 2,
+   "source": "sources/f400__neutral.tif",
+   "chart": "f400",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    266.6666666666667,
+    400
+   ],
+   "settings": {},
+   "crop": null,
+   "lightroom": "exports/f400__neutral.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f400__Vp020",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f400__Vp020.tif",
+   "chart": "f400",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    266.6666666666667,
+    400
+   ],
+   "settings": {
+    "PerspectiveVertical": 20
+   },
+   "crop": null,
+   "lightroom": "exports/f400__Vp020.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f400__Vp040",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f400__Vp040.tif",
+   "chart": "f400",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    266.6666666666667,
+    400
+   ],
+   "settings": {
+    "PerspectiveVertical": 40
+   },
+   "crop": null,
+   "lightroom": "exports/f400__Vp040.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f400__Vp060",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f400__Vp060.tif",
+   "chart": "f400",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    266.6666666666667,
+    400
+   ],
+   "settings": {
+    "PerspectiveVertical": 60
+   },
+   "crop": null,
+   "lightroom": "exports/f400__Vp060.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f400__Vp080",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f400__Vp080.tif",
+   "chart": "f400",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    266.6666666666667,
+    400
+   ],
+   "settings": {
+    "PerspectiveVertical": 80
+   },
+   "crop": null,
+   "lightroom": "exports/f400__Vp080.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f400__Vp100",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f400__Vp100.tif",
+   "chart": "f400",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    266.6666666666667,
+    400
+   ],
+   "settings": {
+    "PerspectiveVertical": 100
+   },
+   "crop": null,
+   "lightroom": "exports/f400__Vp100.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f400__Hp050",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f400__Hp050.tif",
+   "chart": "f400",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    266.6666666666667,
+    400
+   ],
+   "settings": {
+    "PerspectiveHorizontal": 50
+   },
+   "crop": null,
+   "lightroom": "exports/f400__Hp050.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f400__Hp100",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f400__Hp100.tif",
+   "chart": "f400",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    266.6666666666667,
+    400
+   ],
+   "settings": {
+    "PerspectiveHorizontal": 100
+   },
+   "crop": null,
+   "lightroom": "exports/f400__Hp100.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f400__Vp060_Hp060",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f400__Vp060_Hp060.tif",
+   "chart": "f400",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    266.6666666666667,
+    400
+   ],
+   "settings": {
+    "PerspectiveVertical": 60,
+    "PerspectiveHorizontal": 60
+   },
+   "crop": null,
+   "lightroom": "exports/f400__Vp060_Hp060.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f800__neutral",
+   "kind": "neutral",
+   "set": 2,
+   "source": "sources/f800__neutral.tif",
+   "chart": "f800",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    533.3333333333334,
+    800
+   ],
+   "settings": {},
+   "crop": null,
+   "lightroom": "exports/f800__neutral.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f800__Vp020",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f800__Vp020.tif",
+   "chart": "f800",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    533.3333333333334,
+    800
+   ],
+   "settings": {
+    "PerspectiveVertical": 20
+   },
+   "crop": null,
+   "lightroom": "exports/f800__Vp020.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f800__Vp040",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f800__Vp040.tif",
+   "chart": "f800",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    533.3333333333334,
+    800
+   ],
+   "settings": {
+    "PerspectiveVertical": 40
+   },
+   "crop": null,
+   "lightroom": "exports/f800__Vp040.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f800__Vp060",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f800__Vp060.tif",
+   "chart": "f800",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    533.3333333333334,
+    800
+   ],
+   "settings": {
+    "PerspectiveVertical": 60
+   },
+   "crop": null,
+   "lightroom": "exports/f800__Vp060.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f800__Vp080",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f800__Vp080.tif",
+   "chart": "f800",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    533.3333333333334,
+    800
+   ],
+   "settings": {
+    "PerspectiveVertical": 80
+   },
+   "crop": null,
+   "lightroom": "exports/f800__Vp080.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f800__Vp100",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f800__Vp100.tif",
+   "chart": "f800",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    533.3333333333334,
+    800
+   ],
+   "settings": {
+    "PerspectiveVertical": 100
+   },
+   "crop": null,
+   "lightroom": "exports/f800__Vp100.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f800__Hp050",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f800__Hp050.tif",
+   "chart": "f800",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    533.3333333333334,
+    800
+   ],
+   "settings": {
+    "PerspectiveHorizontal": 50
+   },
+   "crop": null,
+   "lightroom": "exports/f800__Hp050.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f800__Hp100",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f800__Hp100.tif",
+   "chart": "f800",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    533.3333333333334,
+    800
+   ],
+   "settings": {
+    "PerspectiveHorizontal": 100
+   },
+   "crop": null,
+   "lightroom": "exports/f800__Hp100.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "f800__Vp060_Hp060",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/f800__Vp060_Hp060.tif",
+   "chart": "f800",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    533.3333333333334,
+    800
+   ],
+   "settings": {
+    "PerspectiveVertical": 60,
+    "PerspectiveHorizontal": 60
+   },
+   "crop": null,
+   "lightroom": "exports/f800__Vp060_Hp060.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "lens050__Vp060",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/lens050__Vp060.tif",
+   "chart": "lens050",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    50.0,
+    null
+   ],
+   "settings": {
+    "PerspectiveVertical": 60
+   },
+   "crop": null,
+   "lightroom": "exports/lens050__Vp060.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "lens050__Vp100",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/lens050__Vp100.tif",
+   "chart": "lens050",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    50.0,
+    null
+   ],
+   "settings": {
+    "PerspectiveVertical": 100
+   },
+   "crop": null,
+   "lightroom": "exports/lens050__Vp100.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "equiv050__Vp060",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/equiv050__Vp060.tif",
+   "chart": "equiv050",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    null,
+    50
+   ],
+   "settings": {
+    "PerspectiveVertical": 60
+   },
+   "crop": null,
+   "lightroom": "exports/equiv050__Vp060.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "equiv050__Vp100",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/equiv050__Vp100.tif",
+   "chart": "equiv050",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    null,
+    50
+   ],
+   "settings": {
+    "PerspectiveVertical": 100
+   },
+   "crop": null,
+   "lightroom": "exports/equiv050__Vp100.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "lens020equiv100__Vp060",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/lens020equiv100__Vp060.tif",
+   "chart": "lens020equiv100",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    20.0,
+    100
+   ],
+   "settings": {
+    "PerspectiveVertical": 60
+   },
+   "crop": null,
+   "lightroom": "exports/lens020equiv100__Vp060.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "lens020equiv100__Vp100",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/lens020equiv100__Vp100.tif",
+   "chart": "lens020equiv100",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    20.0,
+    100
+   ],
+   "settings": {
+    "PerspectiveVertical": 100
+   },
+   "crop": null,
+   "lightroom": "exports/lens020equiv100__Vp100.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "lens100equiv020__Vp060",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/lens100equiv020__Vp060.tif",
+   "chart": "lens100equiv020",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    100.0,
+    20
+   ],
+   "settings": {
+    "PerspectiveVertical": 60
+   },
+   "crop": null,
+   "lightroom": "exports/lens100equiv020__Vp060.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "lens100equiv020__Vp100",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/lens100equiv020__Vp100.tif",
+   "chart": "lens100equiv020",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    100.0,
+    20
+   ],
+   "settings": {
+    "PerspectiveVertical": 100
+   },
+   "crop": null,
+   "lightroom": "exports/lens100equiv020__Vp100.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "none__Vp005",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/none__Vp005.tif",
+   "chart": "none",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveVertical": 5
+   },
+   "crop": null,
+   "lightroom": "exports/none__Vp005.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "none__Vp015",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/none__Vp015.tif",
+   "chart": "none",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveVertical": 15
+   },
+   "crop": null,
+   "lightroom": "exports/none__Vp015.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "none__Vp025",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/none__Vp025.tif",
+   "chart": "none",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveVertical": 25
+   },
+   "crop": null,
+   "lightroom": "exports/none__Vp025.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "none__Vp030",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/none__Vp030.tif",
+   "chart": "none",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveVertical": 30
+   },
+   "crop": null,
+   "lightroom": "exports/none__Vp030.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "none__Vp035",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/none__Vp035.tif",
+   "chart": "none",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveVertical": 35
+   },
+   "crop": null,
+   "lightroom": "exports/none__Vp035.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "none__Vp045",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/none__Vp045.tif",
+   "chart": "none",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveVertical": 45
+   },
+   "crop": null,
+   "lightroom": "exports/none__Vp045.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "none__Vp055",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/none__Vp055.tif",
+   "chart": "none",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveVertical": 55
+   },
+   "crop": null,
+   "lightroom": "exports/none__Vp055.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "none__Vp065",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/none__Vp065.tif",
+   "chart": "none",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveVertical": 65
+   },
+   "crop": null,
+   "lightroom": "exports/none__Vp065.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "none__Vp070",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/none__Vp070.tif",
+   "chart": "none",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveVertical": 70
+   },
+   "crop": null,
+   "lightroom": "exports/none__Vp070.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "none__Vp075",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/none__Vp075.tif",
+   "chart": "none",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveVertical": 75
+   },
+   "crop": null,
+   "lightroom": "exports/none__Vp075.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "none__Vp085",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/none__Vp085.tif",
+   "chart": "none",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveVertical": 85
+   },
+   "crop": null,
+   "lightroom": "exports/none__Vp085.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "none__Vp090",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/none__Vp090.tif",
+   "chart": "none",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveVertical": 90
+   },
+   "crop": null,
+   "lightroom": "exports/none__Vp090.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "none__Vp095",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/none__Vp095.tif",
+   "chart": "none",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveVertical": 95
+   },
+   "crop": null,
+   "lightroom": "exports/none__Vp095.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "p23s__neutral",
+   "kind": "neutral",
+   "set": 2,
+   "source": "sources/p23s__neutral.tif",
+   "chart": "p23s",
+   "width": 600,
+   "height": 900,
+   "orientation": 1,
+   "focal": null,
+   "settings": {},
+   "crop": null,
+   "lightroom": "exports/p23s__neutral.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "p23s__Vp050",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/p23s__Vp050.tif",
+   "chart": "p23s",
+   "width": 600,
+   "height": 900,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveVertical": 50
+   },
+   "crop": null,
+   "lightroom": "exports/p23s__Vp050.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "p23s__Hp050",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/p23s__Hp050.tif",
+   "chart": "p23s",
+   "width": 600,
+   "height": 900,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveHorizontal": 50
+   },
+   "crop": null,
+   "lightroom": "exports/p23s__Hp050.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "p23s__Xp050",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/p23s__Xp050.tif",
+   "chart": "p23s",
+   "width": 600,
+   "height": 900,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveX": 50
+   },
+   "crop": null,
+   "lightroom": "exports/p23s__Xp050.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "p23s__Yp050",
+   "kind": "sliders",
+   "set": 2,
+   "source": "sources/p23s__Yp050.tif",
+   "chart": "p23s",
+   "width": 600,
+   "height": 900,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveY": 50
+   },
+   "crop": null,
+   "lightroom": "exports/p23s__Yp050.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "hand__guided_A",
+   "kind": "guides drawn",
+   "set": 2,
+   "source": "sources/hand__guided_A.tif",
+   "chart": "hand",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": null,
+   "settings": {},
+   "crop": null,
+   "lightroom": "exports/hand__guided_A.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "hand__guided_B_Vp030",
+   "kind": "guides drawn",
+   "set": 2,
+   "source": "sources/hand__guided_B_Vp030.tif",
+   "chart": "hand",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveVertical": 30
+   },
+   "crop": null,
+   "lightroom": "exports/hand__guided_B_Vp030.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  },
+  {
+   "name": "hand__guided_C_Rp03_S120_Xp020",
+   "kind": "guides drawn",
+   "set": 2,
+   "source": "sources/hand__guided_C_Rp03_S120_Xp020.tif",
+   "chart": "hand",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": null,
+   "settings": {
+    "PerspectiveRotate": 3.0,
+    "PerspectiveScale": 120,
+    "PerspectiveX": 20
+   },
+   "crop": null,
+   "lightroom": "exports/hand__guided_C_Rp03_S120_Xp020.lightroom.jpg",
+   "greycard": null,
+   "pending": null,
+   "flag": null
+  }
+ ]
+}
