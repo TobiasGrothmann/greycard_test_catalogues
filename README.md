@@ -7,12 +7,12 @@ Test data for [greycard #309](https://github.com/jessolmstead/greycard/issues/30
 | [`sources/`](sources) | every source file: 5 raws (Fuji X-T4, X-E5) with their XMP sidecars, and 364 synthetic charts |
 | [`test_catalogue/`](test_catalogue) | one Lightroom Classic catalog holding all of them, with their settings |
 | [`exports/`](exports) | what Lightroom makes of each, as a JPEG: `<name>.lightroom.jpg`; beside it `<name>.greycard.jpg` where there is one |
-| [`manifest.json`](manifest.json) | every case: its source, the settings it carries, its exports, and what is still to do |
+| [`manifest.json`](manifest.json) | every case: its source, the settings it carries, its exports, and a note where a case is not what its name says |
 | [`preview/`](preview) | the small images on this page |
 
 ## Real photos: Lightroom vs greycard
 
-Same catalog, same crop. greycard 0.13.1 carries the crop but not the transform, so the crop lands on the uncorrected picture. Click a picture for the full size.
+Same catalog, same crop. greycard 0.13.1 carries the crop but not the transform, so the crop lands on the uncorrected picture. Click a picture for a larger one (Lightroom's are 2000 px on the long side, greycard's full size).
 
 | Raw | Transform in Lightroom | Lightroom | greycard 0.13.1 |
 |---|---|---|---|
@@ -40,7 +40,7 @@ Each chart carries its Lightroom settings in its own metadata, and its name says
 | 26 neutral | nothing set, one for each kind of chart |
 | 3 guides drawn | a Guided Upright drawn by hand in Lightroom; the catalog holds the guides and the transform Lightroom solved |
 | 3 guides embedded | guides written into the file only; Lightroom keeps them but does not solve them |
-| 24 guides traced | Guided Uprights drawn by hand along black lines on the chart, for the edge cases (two or three guides, strong, close together, other shapes). `manifest.json` flags the ones Lightroom did not take |
+| 24 guides traced | Guided Uprights drawn by hand along black lines on the chart, for the edge cases (two or three guides, strong, close together, other shapes); three of them cropped after the guides |
 
 The first part of a name is the kind of chart:
 
@@ -55,7 +55,7 @@ The first part of a name is the kind of chart:
 | `none` | no focal length, at slider values between the others |
 | `hand` | the Guided Uprights drawn by hand |
 
-The charts are 16-bit TIFFs, losslessly compressed (deflate); the exports are JPEGs, to keep this small. A JPEG shows what Lightroom did but reads back only to a few pixels; for exact numbers export the catalog again as 16-bit TIFF. `manifest.json` flags the few cases where Lightroom did not do what was asked.
+The charts are 16-bit TIFFs, losslessly compressed (deflate); the exports are JPEGs, to keep this small. A JPEG shows what Lightroom did but reads back only to a few pixels; for exact numbers export the catalog again as 16-bit TIFF. `manifest.json` notes the two cases that are not quite what their name says.
 
 ## Try it
 
