@@ -4,8 +4,8 @@ Test data for [greycard #309](https://github.com/jessolmstead/greycard/issues/30
 
 | | |
 |---|---|
-| [`sources/`](sources) | every source file: 5 raws (Fuji X-T4, X-E5) with their XMP sidecars, and 364 synthetic charts |
-| [`test_catalogue/`](test_catalogue) | one Lightroom Classic catalog holding all of them, with their settings |
+| [`sources/`](sources) | every source file: 5 raws (Fuji X-T4, X-E5), 16 copies of 4 Canon raws and 12 copies of 3 more X-E5 raws, all with their XMP sidecars; 409 synthetic TIFF charts and 20 DNG charts |
+| [`test_catalogue/`](test_catalogue) | one Lightroom Classic catalog holding them with their settings (not yet the [focal-length set](#where-lightroom-gets-the-focal-length)) |
 | [`exports/`](exports) | what Lightroom makes of each, as a JPEG: `<name>.lightroom.jpg`; beside it `<name>.greycard.jpg` where there is one |
 | [`manifest.json`](manifest.json) | every case: its source, the settings it carries, its exports, and a note where a case is not what its name says |
 | [`preview/`](preview) | the small images on this page |
@@ -35,9 +35,9 @@ Each chart carries its Lightroom settings in its own metadata, and its name says
 
 | Cases | What they are |
 |---|---|
-| 304 sliders | one or more Transform sliders set |
+| 355 sliders | one or more Transform sliders set |
 | 4 sliders and crop | the same with a crop |
-| 26 neutral | nothing set, one for each kind of chart |
+| 40 neutral | nothing set, one for each kind of chart |
 | 3 guides drawn | a Guided Upright drawn by hand in Lightroom; the catalog holds the guides and the transform Lightroom solved |
 | 3 guides embedded | guides written into the file only; Lightroom keeps them but does not solve them |
 | 24 guides traced | Guided Uprights drawn by hand along black lines on the chart, for the edge cases (two or three guides, strong, close together, other shapes); three of them cropped after the guides |
@@ -52,10 +52,44 @@ The first part of a name is the kind of chart:
 | `p23` `p23s` | upright in its pixels, 1200×1800 and 600×900 |
 | `f24` `f85`, `f010` to `f800` | 3:2 with that focal length (35 mm equivalent) in its EXIF |
 | `lens…` `equiv…` | only the lens's focal length, only the equivalent, or two that disagree |
+| `lens024` `lens085` `lens200` | only the lens's focal length, 24, 85 or 200 mm |
+| `lens000` | focal length 0 |
+| `equiv000lens050` | lens 50 mm and an equivalent of 0 |
+| `apsc050` `ff050` | lens 50 mm and the sensor's size (focal-plane resolution) for APS-C, 23.6×15.6 mm, or full frame, 36×24 mm |
+| `eos80d050` | lens 50 mm in a file that says it is from a Canon EOS 80D |
+| `eos80dapsc050` | the same, with the APS-C sensor size |
+| `dng…` | the 3:2 chart as a linear DNG, a raw to Lightroom: `dng024` `dng085` with that equivalent, `dnglens050` lens 50 mm only, `dngeos80d050` lens 50 mm from a "Canon EOS 80D", `dngnone` no focal length |
 | `none` | no focal length, at slider values between the others |
 | `hand` | the Guided Uprights drawn by hand |
 
-The charts are 16-bit TIFFs, losslessly compressed (deflate); the exports are JPEGs, to keep this small. A JPEG shows what Lightroom did but reads back only to a few pixels; for exact numbers export the catalog again as 16-bit TIFF. `manifest.json` notes the two cases that are not quite what their name says.
+The charts are 16-bit TIFFs, losslessly compressed (deflate), or uncompressed 16-bit DNGs; the exports are JPEGs, to keep this small. A JPEG shows what Lightroom did but reads back only to a few pixels; for exact numbers export the catalog again as 16-bit TIFF. `manifest.json` notes the two cases that are not quite what their name says.
+
+## Where Lightroom gets the focal length
+
+Vertical and Horizontal depend on the focal length. The charts above show that Lightroom goes by the 35 mm equivalent in the EXIF, and that a chart with no focal length, or with only the lens's, behaves as 35 mm. Still open: what Lightroom does when a file has the lens's focal length but no equivalent, yet the equivalent could be worked out from the sensor's size, from a camera Lightroom knows, or from a raw's maker notes. Canon raws are the real case: they never write the equivalent.
+
+Set 3 (`"set": 3` in the manifest) asks that, each case at neutral, Vertical +40, +80, Horizontal +60 (and Vertical and Horizontal +60 on the TIFFs):
+
+- 45 TIFF charts, 900×600, nine kinds (the table above): sensor size, camera, both, lens only at 24, 85 and 200 mm, and focal lengths of 0.
+- 20 DNG charts: the same chart as a raw. `dng024` and `dng085` are the controls and should follow the TIFFs' law. The DNGs are an experiment: they were checked with exiftool only.
+- 16 Canon raws: four CC0 raws from [raw.pixls.us](https://raw.pixls.us), each copied once per setting, the settings in an `.xmp` beside it. The raws are as downloaded; none has a 35 mm equivalent.
+- 12 Fuji raws: three X-E5 frames of one subject at three focal lengths, copied the same way. These do carry the 35 mm equivalent: they test the law on real raws across focal lengths. Their serial numbers are taken out; nothing else is changed.
+
+| Prefix | Camera | Sensor | Lens |
+|---|---|---|---|
+| `canon_t3_018` | EOS Rebel T3 | APS-C | 18 mm |
+| `canon_350d_160` | EOS 350D | APS-C | 160 mm |
+| `canon_5d2_028` | EOS 5D Mark II | full frame | 28 mm |
+| `canon_r_085` | EOS R | full frame | 85 mm |
+| `fuji_016` | X-E5 | APS-C | 16 mm (24 mm equivalent) |
+| `fuji_037` | X-E5 | APS-C | 36.5 mm (55 mm equivalent) |
+| `fuji_055` | X-E5 | APS-C | 55 mm (83 mm equivalent) |
+
+The manifest gives each case's EXIF and what it asks; for the Canon raws the download and licence, for the Fuji raws what was taken out.
+
+Still wanted: a Fujifilm raw from a manual lens that records no focal length, and one longer than 85 mm equivalent.
+
+Exports are made as the existing ones were: JPEG, sRGB, named `<name>.lightroom.jpg`; charts at full size, raws 2000 px on the long side.
 
 ## Try it
 

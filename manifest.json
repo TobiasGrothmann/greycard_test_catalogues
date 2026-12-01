@@ -8233,6 +8233,2937 @@
    "greycard": null,
    "pending": null,
    "flag": null
+  },
+  {
+   "name": "apsc050__neutral",
+   "kind": "neutral",
+   "set": 3,
+   "source": "sources/apsc050__neutral.tif",
+   "chart": "apsc050",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    50.0,
+    null
+   ],
+   "settings": {},
+   "crop": null,
+   "lightroom": null,
+   "greycard": null,
+   "pending": "import into the test catalogue (Add), check the settings arrived, export from Lightroom as the README says",
+   "flag": null,
+   "asks": "lens 50 mm and focal-plane resolution for a 23.6 x 15.6 mm sensor (equivalent 75 mm if Lightroom works it out)",
+   "exif": {
+    "ExifIFD:FocalLength": 50,
+    "ExifIFD:FocalPlaneXResolution": 968.6440678,
+    "ExifIFD:FocalPlaneYResolution": 976.9230769,
+    "ExifIFD:FocalPlaneResolutionUnit": 2
+   }
+  },
+  {
+   "name": "apsc050__Vp040",
+   "kind": "sliders",
+   "set": 3,
+   "source": "sources/apsc050__Vp040.tif",
+   "chart": "apsc050",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    50.0,
+    null
+   ],
+   "settings": {
+    "PerspectiveVertical": 40
+   },
+   "crop": null,
+   "lightroom": null,
+   "greycard": null,
+   "pending": "import into the test catalogue (Add), check the settings arrived, export from Lightroom as the README says",
+   "flag": null,
+   "asks": "lens 50 mm and focal-plane resolution for a 23.6 x 15.6 mm sensor (equivalent 75 mm if Lightroom works it out)",
+   "exif": {
+    "ExifIFD:FocalLength": 50,
+    "ExifIFD:FocalPlaneXResolution": 968.6440678,
+    "ExifIFD:FocalPlaneYResolution": 976.9230769,
+    "ExifIFD:FocalPlaneResolutionUnit": 2
+   }
+  },
+  {
+   "name": "apsc050__Vp080",
+   "kind": "sliders",
+   "set": 3,
+   "source": "sources/apsc050__Vp080.tif",
+   "chart": "apsc050",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    50.0,
+    null
+   ],
+   "settings": {
+    "PerspectiveVertical": 80
+   },
+   "crop": null,
+   "lightroom": null,
+   "greycard": null,
+   "pending": "import into the test catalogue (Add), check the settings arrived, export from Lightroom as the README says",
+   "flag": null,
+   "asks": "lens 50 mm and focal-plane resolution for a 23.6 x 15.6 mm sensor (equivalent 75 mm if Lightroom works it out)",
+   "exif": {
+    "ExifIFD:FocalLength": 50,
+    "ExifIFD:FocalPlaneXResolution": 968.6440678,
+    "ExifIFD:FocalPlaneYResolution": 976.9230769,
+    "ExifIFD:FocalPlaneResolutionUnit": 2
+   }
+  },
+  {
+   "name": "apsc050__Hp060",
+   "kind": "sliders",
+   "set": 3,
+   "source": "sources/apsc050__Hp060.tif",
+   "chart": "apsc050",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    50.0,
+    null
+   ],
+   "settings": {
+    "PerspectiveHorizontal": 60
+   },
+   "crop": null,
+   "lightroom": null,
+   "greycard": null,
+   "pending": "import into the test catalogue (Add), check the settings arrived, export from Lightroom as the README says",
+   "flag": null,
+   "asks": "lens 50 mm and focal-plane resolution for a 23.6 x 15.6 mm sensor (equivalent 75 mm if Lightroom works it out)",
+   "exif": {
+    "ExifIFD:FocalLength": 50,
+    "ExifIFD:FocalPlaneXResolution": 968.6440678,
+    "ExifIFD:FocalPlaneYResolution": 976.9230769,
+    "ExifIFD:FocalPlaneResolutionUnit": 2
+   }
+  },
+  {
+   "name": "apsc050__Vp060_Hp060",
+   "kind": "sliders",
+   "set": 3,
+   "source": "sources/apsc050__Vp060_Hp060.tif",
+   "chart": "apsc050",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    50.0,
+    null
+   ],
+   "settings": {
+    "PerspectiveVertical": 60,
+    "PerspectiveHorizontal": 60
+   },
+   "crop": null,
+   "lightroom": null,
+   "greycard": null,
+   "pending": "import into the test catalogue (Add), check the settings arrived, export from Lightroom as the README says",
+   "flag": null,
+   "asks": "lens 50 mm and focal-plane resolution for a 23.6 x 15.6 mm sensor (equivalent 75 mm if Lightroom works it out)",
+   "exif": {
+    "ExifIFD:FocalLength": 50,
+    "ExifIFD:FocalPlaneXResolution": 968.6440678,
+    "ExifIFD:FocalPlaneYResolution": 976.9230769,
+    "ExifIFD:FocalPlaneResolutionUnit": 2
+   }
+  },
+  {
+   "name": "ff050__neutral",
+   "kind": "neutral",
+   "set": 3,
+   "source": "sources/ff050__neutral.tif",
+   "chart": "ff050",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    50.0,
+    null
+   ],
+   "settings": {},
+   "crop": null,
+   "lightroom": null,
+   "greycard": null,
+   "pending": "import into the test catalogue (Add), check the settings arrived, export from Lightroom as the README says",
+   "flag": null,
+   "asks": "lens 50 mm and focal-plane resolution for a 36 x 24 mm sensor (equivalent 50 mm if Lightroom works it out)",
+   "exif": {
+    "ExifIFD:FocalLength": 50,
+    "ExifIFD:FocalPlaneXResolution": 635.0,
+    "ExifIFD:FocalPlaneYResolution": 635.0,
+    "ExifIFD:FocalPlaneResolutionUnit": 2
+   }
+  },
+  {
+   "name": "ff050__Vp040",
+   "kind": "sliders",
+   "set": 3,
+   "source": "sources/ff050__Vp040.tif",
+   "chart": "ff050",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    50.0,
+    null
+   ],
+   "settings": {
+    "PerspectiveVertical": 40
+   },
+   "crop": null,
+   "lightroom": null,
+   "greycard": null,
+   "pending": "import into the test catalogue (Add), check the settings arrived, export from Lightroom as the README says",
+   "flag": null,
+   "asks": "lens 50 mm and focal-plane resolution for a 36 x 24 mm sensor (equivalent 50 mm if Lightroom works it out)",
+   "exif": {
+    "ExifIFD:FocalLength": 50,
+    "ExifIFD:FocalPlaneXResolution": 635.0,
+    "ExifIFD:FocalPlaneYResolution": 635.0,
+    "ExifIFD:FocalPlaneResolutionUnit": 2
+   }
+  },
+  {
+   "name": "ff050__Vp080",
+   "kind": "sliders",
+   "set": 3,
+   "source": "sources/ff050__Vp080.tif",
+   "chart": "ff050",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    50.0,
+    null
+   ],
+   "settings": {
+    "PerspectiveVertical": 80
+   },
+   "crop": null,
+   "lightroom": null,
+   "greycard": null,
+   "pending": "import into the test catalogue (Add), check the settings arrived, export from Lightroom as the README says",
+   "flag": null,
+   "asks": "lens 50 mm and focal-plane resolution for a 36 x 24 mm sensor (equivalent 50 mm if Lightroom works it out)",
+   "exif": {
+    "ExifIFD:FocalLength": 50,
+    "ExifIFD:FocalPlaneXResolution": 635.0,
+    "ExifIFD:FocalPlaneYResolution": 635.0,
+    "ExifIFD:FocalPlaneResolutionUnit": 2
+   }
+  },
+  {
+   "name": "ff050__Hp060",
+   "kind": "sliders",
+   "set": 3,
+   "source": "sources/ff050__Hp060.tif",
+   "chart": "ff050",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    50.0,
+    null
+   ],
+   "settings": {
+    "PerspectiveHorizontal": 60
+   },
+   "crop": null,
+   "lightroom": null,
+   "greycard": null,
+   "pending": "import into the test catalogue (Add), check the settings arrived, export from Lightroom as the README says",
+   "flag": null,
+   "asks": "lens 50 mm and focal-plane resolution for a 36 x 24 mm sensor (equivalent 50 mm if Lightroom works it out)",
+   "exif": {
+    "ExifIFD:FocalLength": 50,
+    "ExifIFD:FocalPlaneXResolution": 635.0,
+    "ExifIFD:FocalPlaneYResolution": 635.0,
+    "ExifIFD:FocalPlaneResolutionUnit": 2
+   }
+  },
+  {
+   "name": "ff050__Vp060_Hp060",
+   "kind": "sliders",
+   "set": 3,
+   "source": "sources/ff050__Vp060_Hp060.tif",
+   "chart": "ff050",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    50.0,
+    null
+   ],
+   "settings": {
+    "PerspectiveVertical": 60,
+    "PerspectiveHorizontal": 60
+   },
+   "crop": null,
+   "lightroom": null,
+   "greycard": null,
+   "pending": "import into the test catalogue (Add), check the settings arrived, export from Lightroom as the README says",
+   "flag": null,
+   "asks": "lens 50 mm and focal-plane resolution for a 36 x 24 mm sensor (equivalent 50 mm if Lightroom works it out)",
+   "exif": {
+    "ExifIFD:FocalLength": 50,
+    "ExifIFD:FocalPlaneXResolution": 635.0,
+    "ExifIFD:FocalPlaneYResolution": 635.0,
+    "ExifIFD:FocalPlaneResolutionUnit": 2
+   }
+  },
+  {
+   "name": "eos80d050__neutral",
+   "kind": "neutral",
+   "set": 3,
+   "source": "sources/eos80d050__neutral.tif",
+   "chart": "eos80d050",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    50.0,
+    null
+   ],
+   "settings": {},
+   "crop": null,
+   "lightroom": null,
+   "greycard": null,
+   "pending": "import into the test catalogue (Add), check the settings arrived, export from Lightroom as the README says",
+   "flag": null,
+   "asks": "lens 50 mm, Make Canon, Model Canon EOS 80D (an APS-C camera, equivalent 80 mm if Lightroom knows it), no sensor tags",
+   "exif": {
+    "IFD0:Make": "Canon",
+    "IFD0:Model": "Canon EOS 80D",
+    "ExifIFD:FocalLength": 50
+   }
+  },
+  {
+   "name": "eos80d050__Vp040",
+   "kind": "sliders",
+   "set": 3,
+   "source": "sources/eos80d050__Vp040.tif",
+   "chart": "eos80d050",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    50.0,
+    null
+   ],
+   "settings": {
+    "PerspectiveVertical": 40
+   },
+   "crop": null,
+   "lightroom": null,
+   "greycard": null,
+   "pending": "import into the test catalogue (Add), check the settings arrived, export from Lightroom as the README says",
+   "flag": null,
+   "asks": "lens 50 mm, Make Canon, Model Canon EOS 80D (an APS-C camera, equivalent 80 mm if Lightroom knows it), no sensor tags",
+   "exif": {
+    "IFD0:Make": "Canon",
+    "IFD0:Model": "Canon EOS 80D",
+    "ExifIFD:FocalLength": 50
+   }
+  },
+  {
+   "name": "eos80d050__Vp080",
+   "kind": "sliders",
+   "set": 3,
+   "source": "sources/eos80d050__Vp080.tif",
+   "chart": "eos80d050",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    50.0,
+    null
+   ],
+   "settings": {
+    "PerspectiveVertical": 80
+   },
+   "crop": null,
+   "lightroom": null,
+   "greycard": null,
+   "pending": "import into the test catalogue (Add), check the settings arrived, export from Lightroom as the README says",
+   "flag": null,
+   "asks": "lens 50 mm, Make Canon, Model Canon EOS 80D (an APS-C camera, equivalent 80 mm if Lightroom knows it), no sensor tags",
+   "exif": {
+    "IFD0:Make": "Canon",
+    "IFD0:Model": "Canon EOS 80D",
+    "ExifIFD:FocalLength": 50
+   }
+  },
+  {
+   "name": "eos80d050__Hp060",
+   "kind": "sliders",
+   "set": 3,
+   "source": "sources/eos80d050__Hp060.tif",
+   "chart": "eos80d050",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    50.0,
+    null
+   ],
+   "settings": {
+    "PerspectiveHorizontal": 60
+   },
+   "crop": null,
+   "lightroom": null,
+   "greycard": null,
+   "pending": "import into the test catalogue (Add), check the settings arrived, export from Lightroom as the README says",
+   "flag": null,
+   "asks": "lens 50 mm, Make Canon, Model Canon EOS 80D (an APS-C camera, equivalent 80 mm if Lightroom knows it), no sensor tags",
+   "exif": {
+    "IFD0:Make": "Canon",
+    "IFD0:Model": "Canon EOS 80D",
+    "ExifIFD:FocalLength": 50
+   }
+  },
+  {
+   "name": "eos80d050__Vp060_Hp060",
+   "kind": "sliders",
+   "set": 3,
+   "source": "sources/eos80d050__Vp060_Hp060.tif",
+   "chart": "eos80d050",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    50.0,
+    null
+   ],
+   "settings": {
+    "PerspectiveVertical": 60,
+    "PerspectiveHorizontal": 60
+   },
+   "crop": null,
+   "lightroom": null,
+   "greycard": null,
+   "pending": "import into the test catalogue (Add), check the settings arrived, export from Lightroom as the README says",
+   "flag": null,
+   "asks": "lens 50 mm, Make Canon, Model Canon EOS 80D (an APS-C camera, equivalent 80 mm if Lightroom knows it), no sensor tags",
+   "exif": {
+    "IFD0:Make": "Canon",
+    "IFD0:Model": "Canon EOS 80D",
+    "ExifIFD:FocalLength": 50
+   }
+  },
+  {
+   "name": "eos80dapsc050__neutral",
+   "kind": "neutral",
+   "set": 3,
+   "source": "sources/eos80dapsc050__neutral.tif",
+   "chart": "eos80dapsc050",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    50.0,
+    null
+   ],
+   "settings": {},
+   "crop": null,
+   "lightroom": null,
+   "greycard": null,
+   "pending": "import into the test catalogue (Add), check the settings arrived, export from Lightroom as the README says",
+   "flag": null,
+   "asks": "lens 50 mm, Canon EOS 80D and the APS-C focal-plane tags",
+   "exif": {
+    "IFD0:Make": "Canon",
+    "IFD0:Model": "Canon EOS 80D",
+    "ExifIFD:FocalLength": 50,
+    "ExifIFD:FocalPlaneXResolution": 968.6440678,
+    "ExifIFD:FocalPlaneYResolution": 976.9230769,
+    "ExifIFD:FocalPlaneResolutionUnit": 2
+   }
+  },
+  {
+   "name": "eos80dapsc050__Vp040",
+   "kind": "sliders",
+   "set": 3,
+   "source": "sources/eos80dapsc050__Vp040.tif",
+   "chart": "eos80dapsc050",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    50.0,
+    null
+   ],
+   "settings": {
+    "PerspectiveVertical": 40
+   },
+   "crop": null,
+   "lightroom": null,
+   "greycard": null,
+   "pending": "import into the test catalogue (Add), check the settings arrived, export from Lightroom as the README says",
+   "flag": null,
+   "asks": "lens 50 mm, Canon EOS 80D and the APS-C focal-plane tags",
+   "exif": {
+    "IFD0:Make": "Canon",
+    "IFD0:Model": "Canon EOS 80D",
+    "ExifIFD:FocalLength": 50,
+    "ExifIFD:FocalPlaneXResolution": 968.6440678,
+    "ExifIFD:FocalPlaneYResolution": 976.9230769,
+    "ExifIFD:FocalPlaneResolutionUnit": 2
+   }
+  },
+  {
+   "name": "eos80dapsc050__Vp080",
+   "kind": "sliders",
+   "set": 3,
+   "source": "sources/eos80dapsc050__Vp080.tif",
+   "chart": "eos80dapsc050",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    50.0,
+    null
+   ],
+   "settings": {
+    "PerspectiveVertical": 80
+   },
+   "crop": null,
+   "lightroom": null,
+   "greycard": null,
+   "pending": "import into the test catalogue (Add), check the settings arrived, export from Lightroom as the README says",
+   "flag": null,
+   "asks": "lens 50 mm, Canon EOS 80D and the APS-C focal-plane tags",
+   "exif": {
+    "IFD0:Make": "Canon",
+    "IFD0:Model": "Canon EOS 80D",
+    "ExifIFD:FocalLength": 50,
+    "ExifIFD:FocalPlaneXResolution": 968.6440678,
+    "ExifIFD:FocalPlaneYResolution": 976.9230769,
+    "ExifIFD:FocalPlaneResolutionUnit": 2
+   }
+  },
+  {
+   "name": "eos80dapsc050__Hp060",
+   "kind": "sliders",
+   "set": 3,
+   "source": "sources/eos80dapsc050__Hp060.tif",
+   "chart": "eos80dapsc050",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    50.0,
+    null
+   ],
+   "settings": {
+    "PerspectiveHorizontal": 60
+   },
+   "crop": null,
+   "lightroom": null,
+   "greycard": null,
+   "pending": "import into the test catalogue (Add), check the settings arrived, export from Lightroom as the README says",
+   "flag": null,
+   "asks": "lens 50 mm, Canon EOS 80D and the APS-C focal-plane tags",
+   "exif": {
+    "IFD0:Make": "Canon",
+    "IFD0:Model": "Canon EOS 80D",
+    "ExifIFD:FocalLength": 50,
+    "ExifIFD:FocalPlaneXResolution": 968.6440678,
+    "ExifIFD:FocalPlaneYResolution": 976.9230769,
+    "ExifIFD:FocalPlaneResolutionUnit": 2
+   }
+  },
+  {
+   "name": "eos80dapsc050__Vp060_Hp060",
+   "kind": "sliders",
+   "set": 3,
+   "source": "sources/eos80dapsc050__Vp060_Hp060.tif",
+   "chart": "eos80dapsc050",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    50.0,
+    null
+   ],
+   "settings": {
+    "PerspectiveVertical": 60,
+    "PerspectiveHorizontal": 60
+   },
+   "crop": null,
+   "lightroom": null,
+   "greycard": null,
+   "pending": "import into the test catalogue (Add), check the settings arrived, export from Lightroom as the README says",
+   "flag": null,
+   "asks": "lens 50 mm, Canon EOS 80D and the APS-C focal-plane tags",
+   "exif": {
+    "IFD0:Make": "Canon",
+    "IFD0:Model": "Canon EOS 80D",
+    "ExifIFD:FocalLength": 50,
+    "ExifIFD:FocalPlaneXResolution": 968.6440678,
+    "ExifIFD:FocalPlaneYResolution": 976.9230769,
+    "ExifIFD:FocalPlaneResolutionUnit": 2
+   }
+  },
+  {
+   "name": "lens024__neutral",
+   "kind": "neutral",
+   "set": 3,
+   "source": "sources/lens024__neutral.tif",
+   "chart": "lens024",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    24.0,
+    null
+   ],
+   "settings": {},
+   "crop": null,
+   "lightroom": null,
+   "greycard": null,
+   "pending": "import into the test catalogue (Add), check the settings arrived, export from Lightroom as the README says",
+   "flag": null,
+   "asks": "lens 24 mm only",
+   "exif": {
+    "ExifIFD:FocalLength": 24
+   }
+  },
+  {
+   "name": "lens024__Vp040",
+   "kind": "sliders",
+   "set": 3,
+   "source": "sources/lens024__Vp040.tif",
+   "chart": "lens024",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    24.0,
+    null
+   ],
+   "settings": {
+    "PerspectiveVertical": 40
+   },
+   "crop": null,
+   "lightroom": null,
+   "greycard": null,
+   "pending": "import into the test catalogue (Add), check the settings arrived, export from Lightroom as the README says",
+   "flag": null,
+   "asks": "lens 24 mm only",
+   "exif": {
+    "ExifIFD:FocalLength": 24
+   }
+  },
+  {
+   "name": "lens024__Vp080",
+   "kind": "sliders",
+   "set": 3,
+   "source": "sources/lens024__Vp080.tif",
+   "chart": "lens024",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    24.0,
+    null
+   ],
+   "settings": {
+    "PerspectiveVertical": 80
+   },
+   "crop": null,
+   "lightroom": null,
+   "greycard": null,
+   "pending": "import into the test catalogue (Add), check the settings arrived, export from Lightroom as the README says",
+   "flag": null,
+   "asks": "lens 24 mm only",
+   "exif": {
+    "ExifIFD:FocalLength": 24
+   }
+  },
+  {
+   "name": "lens024__Hp060",
+   "kind": "sliders",
+   "set": 3,
+   "source": "sources/lens024__Hp060.tif",
+   "chart": "lens024",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    24.0,
+    null
+   ],
+   "settings": {
+    "PerspectiveHorizontal": 60
+   },
+   "crop": null,
+   "lightroom": null,
+   "greycard": null,
+   "pending": "import into the test catalogue (Add), check the settings arrived, export from Lightroom as the README says",
+   "flag": null,
+   "asks": "lens 24 mm only",
+   "exif": {
+    "ExifIFD:FocalLength": 24
+   }
+  },
+  {
+   "name": "lens024__Vp060_Hp060",
+   "kind": "sliders",
+   "set": 3,
+   "source": "sources/lens024__Vp060_Hp060.tif",
+   "chart": "lens024",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    24.0,
+    null
+   ],
+   "settings": {
+    "PerspectiveVertical": 60,
+    "PerspectiveHorizontal": 60
+   },
+   "crop": null,
+   "lightroom": null,
+   "greycard": null,
+   "pending": "import into the test catalogue (Add), check the settings arrived, export from Lightroom as the README says",
+   "flag": null,
+   "asks": "lens 24 mm only",
+   "exif": {
+    "ExifIFD:FocalLength": 24
+   }
+  },
+  {
+   "name": "lens085__neutral",
+   "kind": "neutral",
+   "set": 3,
+   "source": "sources/lens085__neutral.tif",
+   "chart": "lens085",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    85.0,
+    null
+   ],
+   "settings": {},
+   "crop": null,
+   "lightroom": null,
+   "greycard": null,
+   "pending": "import into the test catalogue (Add), check the settings arrived, export from Lightroom as the README says",
+   "flag": null,
+   "asks": "lens 85 mm only",
+   "exif": {
+    "ExifIFD:FocalLength": 85
+   }
+  },
+  {
+   "name": "lens085__Vp040",
+   "kind": "sliders",
+   "set": 3,
+   "source": "sources/lens085__Vp040.tif",
+   "chart": "lens085",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    85.0,
+    null
+   ],
+   "settings": {
+    "PerspectiveVertical": 40
+   },
+   "crop": null,
+   "lightroom": null,
+   "greycard": null,
+   "pending": "import into the test catalogue (Add), check the settings arrived, export from Lightroom as the README says",
+   "flag": null,
+   "asks": "lens 85 mm only",
+   "exif": {
+    "ExifIFD:FocalLength": 85
+   }
+  },
+  {
+   "name": "lens085__Vp080",
+   "kind": "sliders",
+   "set": 3,
+   "source": "sources/lens085__Vp080.tif",
+   "chart": "lens085",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    85.0,
+    null
+   ],
+   "settings": {
+    "PerspectiveVertical": 80
+   },
+   "crop": null,
+   "lightroom": null,
+   "greycard": null,
+   "pending": "import into the test catalogue (Add), check the settings arrived, export from Lightroom as the README says",
+   "flag": null,
+   "asks": "lens 85 mm only",
+   "exif": {
+    "ExifIFD:FocalLength": 85
+   }
+  },
+  {
+   "name": "lens085__Hp060",
+   "kind": "sliders",
+   "set": 3,
+   "source": "sources/lens085__Hp060.tif",
+   "chart": "lens085",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    85.0,
+    null
+   ],
+   "settings": {
+    "PerspectiveHorizontal": 60
+   },
+   "crop": null,
+   "lightroom": null,
+   "greycard": null,
+   "pending": "import into the test catalogue (Add), check the settings arrived, export from Lightroom as the README says",
+   "flag": null,
+   "asks": "lens 85 mm only",
+   "exif": {
+    "ExifIFD:FocalLength": 85
+   }
+  },
+  {
+   "name": "lens085__Vp060_Hp060",
+   "kind": "sliders",
+   "set": 3,
+   "source": "sources/lens085__Vp060_Hp060.tif",
+   "chart": "lens085",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    85.0,
+    null
+   ],
+   "settings": {
+    "PerspectiveVertical": 60,
+    "PerspectiveHorizontal": 60
+   },
+   "crop": null,
+   "lightroom": null,
+   "greycard": null,
+   "pending": "import into the test catalogue (Add), check the settings arrived, export from Lightroom as the README says",
+   "flag": null,
+   "asks": "lens 85 mm only",
+   "exif": {
+    "ExifIFD:FocalLength": 85
+   }
+  },
+  {
+   "name": "lens200__neutral",
+   "kind": "neutral",
+   "set": 3,
+   "source": "sources/lens200__neutral.tif",
+   "chart": "lens200",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    200.0,
+    null
+   ],
+   "settings": {},
+   "crop": null,
+   "lightroom": null,
+   "greycard": null,
+   "pending": "import into the test catalogue (Add), check the settings arrived, export from Lightroom as the README says",
+   "flag": null,
+   "asks": "lens 200 mm only",
+   "exif": {
+    "ExifIFD:FocalLength": 200
+   }
+  },
+  {
+   "name": "lens200__Vp040",
+   "kind": "sliders",
+   "set": 3,
+   "source": "sources/lens200__Vp040.tif",
+   "chart": "lens200",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    200.0,
+    null
+   ],
+   "settings": {
+    "PerspectiveVertical": 40
+   },
+   "crop": null,
+   "lightroom": null,
+   "greycard": null,
+   "pending": "import into the test catalogue (Add), check the settings arrived, export from Lightroom as the README says",
+   "flag": null,
+   "asks": "lens 200 mm only",
+   "exif": {
+    "ExifIFD:FocalLength": 200
+   }
+  },
+  {
+   "name": "lens200__Vp080",
+   "kind": "sliders",
+   "set": 3,
+   "source": "sources/lens200__Vp080.tif",
+   "chart": "lens200",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    200.0,
+    null
+   ],
+   "settings": {
+    "PerspectiveVertical": 80
+   },
+   "crop": null,
+   "lightroom": null,
+   "greycard": null,
+   "pending": "import into the test catalogue (Add), check the settings arrived, export from Lightroom as the README says",
+   "flag": null,
+   "asks": "lens 200 mm only",
+   "exif": {
+    "ExifIFD:FocalLength": 200
+   }
+  },
+  {
+   "name": "lens200__Hp060",
+   "kind": "sliders",
+   "set": 3,
+   "source": "sources/lens200__Hp060.tif",
+   "chart": "lens200",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    200.0,
+    null
+   ],
+   "settings": {
+    "PerspectiveHorizontal": 60
+   },
+   "crop": null,
+   "lightroom": null,
+   "greycard": null,
+   "pending": "import into the test catalogue (Add), check the settings arrived, export from Lightroom as the README says",
+   "flag": null,
+   "asks": "lens 200 mm only",
+   "exif": {
+    "ExifIFD:FocalLength": 200
+   }
+  },
+  {
+   "name": "lens200__Vp060_Hp060",
+   "kind": "sliders",
+   "set": 3,
+   "source": "sources/lens200__Vp060_Hp060.tif",
+   "chart": "lens200",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    200.0,
+    null
+   ],
+   "settings": {
+    "PerspectiveVertical": 60,
+    "PerspectiveHorizontal": 60
+   },
+   "crop": null,
+   "lightroom": null,
+   "greycard": null,
+   "pending": "import into the test catalogue (Add), check the settings arrived, export from Lightroom as the README says",
+   "flag": null,
+   "asks": "lens 200 mm only",
+   "exif": {
+    "ExifIFD:FocalLength": 200
+   }
+  },
+  {
+   "name": "lens000__neutral",
+   "kind": "neutral",
+   "set": 3,
+   "source": "sources/lens000__neutral.tif",
+   "chart": "lens000",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    0.0,
+    null
+   ],
+   "settings": {},
+   "crop": null,
+   "lightroom": null,
+   "greycard": null,
+   "pending": "import into the test catalogue (Add), check the settings arrived, export from Lightroom as the README says",
+   "flag": null,
+   "asks": "FocalLength 0, nothing else",
+   "exif": {
+    "ExifIFD:FocalLength": 0
+   }
+  },
+  {
+   "name": "lens000__Vp040",
+   "kind": "sliders",
+   "set": 3,
+   "source": "sources/lens000__Vp040.tif",
+   "chart": "lens000",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    0.0,
+    null
+   ],
+   "settings": {
+    "PerspectiveVertical": 40
+   },
+   "crop": null,
+   "lightroom": null,
+   "greycard": null,
+   "pending": "import into the test catalogue (Add), check the settings arrived, export from Lightroom as the README says",
+   "flag": null,
+   "asks": "FocalLength 0, nothing else",
+   "exif": {
+    "ExifIFD:FocalLength": 0
+   }
+  },
+  {
+   "name": "lens000__Vp080",
+   "kind": "sliders",
+   "set": 3,
+   "source": "sources/lens000__Vp080.tif",
+   "chart": "lens000",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    0.0,
+    null
+   ],
+   "settings": {
+    "PerspectiveVertical": 80
+   },
+   "crop": null,
+   "lightroom": null,
+   "greycard": null,
+   "pending": "import into the test catalogue (Add), check the settings arrived, export from Lightroom as the README says",
+   "flag": null,
+   "asks": "FocalLength 0, nothing else",
+   "exif": {
+    "ExifIFD:FocalLength": 0
+   }
+  },
+  {
+   "name": "lens000__Hp060",
+   "kind": "sliders",
+   "set": 3,
+   "source": "sources/lens000__Hp060.tif",
+   "chart": "lens000",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    0.0,
+    null
+   ],
+   "settings": {
+    "PerspectiveHorizontal": 60
+   },
+   "crop": null,
+   "lightroom": null,
+   "greycard": null,
+   "pending": "import into the test catalogue (Add), check the settings arrived, export from Lightroom as the README says",
+   "flag": null,
+   "asks": "FocalLength 0, nothing else",
+   "exif": {
+    "ExifIFD:FocalLength": 0
+   }
+  },
+  {
+   "name": "lens000__Vp060_Hp060",
+   "kind": "sliders",
+   "set": 3,
+   "source": "sources/lens000__Vp060_Hp060.tif",
+   "chart": "lens000",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    0.0,
+    null
+   ],
+   "settings": {
+    "PerspectiveVertical": 60,
+    "PerspectiveHorizontal": 60
+   },
+   "crop": null,
+   "lightroom": null,
+   "greycard": null,
+   "pending": "import into the test catalogue (Add), check the settings arrived, export from Lightroom as the README says",
+   "flag": null,
+   "asks": "FocalLength 0, nothing else",
+   "exif": {
+    "ExifIFD:FocalLength": 0
+   }
+  },
+  {
+   "name": "equiv000lens050__neutral",
+   "kind": "neutral",
+   "set": 3,
+   "source": "sources/equiv000lens050__neutral.tif",
+   "chart": "equiv000lens050",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    50.0,
+    0
+   ],
+   "settings": {},
+   "crop": null,
+   "lightroom": null,
+   "greycard": null,
+   "pending": "import into the test catalogue (Add), check the settings arrived, export from Lightroom as the README says",
+   "flag": null,
+   "asks": "lens 50 mm and FocalLengthIn35mmFormat 0",
+   "exif": {
+    "ExifIFD:FocalLength": 50,
+    "ExifIFD:FocalLengthIn35mmFormat": 0
+   }
+  },
+  {
+   "name": "equiv000lens050__Vp040",
+   "kind": "sliders",
+   "set": 3,
+   "source": "sources/equiv000lens050__Vp040.tif",
+   "chart": "equiv000lens050",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    50.0,
+    0
+   ],
+   "settings": {
+    "PerspectiveVertical": 40
+   },
+   "crop": null,
+   "lightroom": null,
+   "greycard": null,
+   "pending": "import into the test catalogue (Add), check the settings arrived, export from Lightroom as the README says",
+   "flag": null,
+   "asks": "lens 50 mm and FocalLengthIn35mmFormat 0",
+   "exif": {
+    "ExifIFD:FocalLength": 50,
+    "ExifIFD:FocalLengthIn35mmFormat": 0
+   }
+  },
+  {
+   "name": "equiv000lens050__Vp080",
+   "kind": "sliders",
+   "set": 3,
+   "source": "sources/equiv000lens050__Vp080.tif",
+   "chart": "equiv000lens050",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    50.0,
+    0
+   ],
+   "settings": {
+    "PerspectiveVertical": 80
+   },
+   "crop": null,
+   "lightroom": null,
+   "greycard": null,
+   "pending": "import into the test catalogue (Add), check the settings arrived, export from Lightroom as the README says",
+   "flag": null,
+   "asks": "lens 50 mm and FocalLengthIn35mmFormat 0",
+   "exif": {
+    "ExifIFD:FocalLength": 50,
+    "ExifIFD:FocalLengthIn35mmFormat": 0
+   }
+  },
+  {
+   "name": "equiv000lens050__Hp060",
+   "kind": "sliders",
+   "set": 3,
+   "source": "sources/equiv000lens050__Hp060.tif",
+   "chart": "equiv000lens050",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    50.0,
+    0
+   ],
+   "settings": {
+    "PerspectiveHorizontal": 60
+   },
+   "crop": null,
+   "lightroom": null,
+   "greycard": null,
+   "pending": "import into the test catalogue (Add), check the settings arrived, export from Lightroom as the README says",
+   "flag": null,
+   "asks": "lens 50 mm and FocalLengthIn35mmFormat 0",
+   "exif": {
+    "ExifIFD:FocalLength": 50,
+    "ExifIFD:FocalLengthIn35mmFormat": 0
+   }
+  },
+  {
+   "name": "equiv000lens050__Vp060_Hp060",
+   "kind": "sliders",
+   "set": 3,
+   "source": "sources/equiv000lens050__Vp060_Hp060.tif",
+   "chart": "equiv000lens050",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    50.0,
+    0
+   ],
+   "settings": {
+    "PerspectiveVertical": 60,
+    "PerspectiveHorizontal": 60
+   },
+   "crop": null,
+   "lightroom": null,
+   "greycard": null,
+   "pending": "import into the test catalogue (Add), check the settings arrived, export from Lightroom as the README says",
+   "flag": null,
+   "asks": "lens 50 mm and FocalLengthIn35mmFormat 0",
+   "exif": {
+    "ExifIFD:FocalLength": 50,
+    "ExifIFD:FocalLengthIn35mmFormat": 0
+   }
+  },
+  {
+   "name": "dng024__neutral",
+   "kind": "neutral",
+   "set": 3,
+   "source": "sources/dng024__neutral.dng",
+   "chart": "dng024",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    16.0,
+    24
+   ],
+   "settings": {},
+   "crop": null,
+   "lightroom": null,
+   "greycard": null,
+   "pending": "import into the test catalogue (Add), check the settings arrived, export from Lightroom as the README says",
+   "flag": null,
+   "asks": "control: 35 mm equivalent 24 (lens 16), as f024",
+   "exif": {
+    "ExifIFD:FocalLength": 16,
+    "ExifIFD:FocalLengthIn35mmFormat": 24
+   },
+   "dng": {
+    "UniqueCameraModel": "greycard linear chart",
+    "pixels": "linear sRGB primaries (the chart's values with the sRGB curve taken off), ColorMatrix1 = XYZ to linear sRGB, D65",
+    "validated": "exiftool -validate: OK"
+   }
+  },
+  {
+   "name": "dng024__Vp040",
+   "kind": "sliders",
+   "set": 3,
+   "source": "sources/dng024__Vp040.dng",
+   "chart": "dng024",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    16.0,
+    24
+   ],
+   "settings": {
+    "PerspectiveVertical": 40
+   },
+   "crop": null,
+   "lightroom": null,
+   "greycard": null,
+   "pending": "import into the test catalogue (Add), check the settings arrived, export from Lightroom as the README says",
+   "flag": null,
+   "asks": "control: 35 mm equivalent 24 (lens 16), as f024",
+   "exif": {
+    "ExifIFD:FocalLength": 16,
+    "ExifIFD:FocalLengthIn35mmFormat": 24
+   },
+   "dng": {
+    "UniqueCameraModel": "greycard linear chart",
+    "pixels": "linear sRGB primaries (the chart's values with the sRGB curve taken off), ColorMatrix1 = XYZ to linear sRGB, D65",
+    "validated": "exiftool -validate: OK"
+   }
+  },
+  {
+   "name": "dng024__Vp080",
+   "kind": "sliders",
+   "set": 3,
+   "source": "sources/dng024__Vp080.dng",
+   "chart": "dng024",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    16.0,
+    24
+   ],
+   "settings": {
+    "PerspectiveVertical": 80
+   },
+   "crop": null,
+   "lightroom": null,
+   "greycard": null,
+   "pending": "import into the test catalogue (Add), check the settings arrived, export from Lightroom as the README says",
+   "flag": null,
+   "asks": "control: 35 mm equivalent 24 (lens 16), as f024",
+   "exif": {
+    "ExifIFD:FocalLength": 16,
+    "ExifIFD:FocalLengthIn35mmFormat": 24
+   },
+   "dng": {
+    "UniqueCameraModel": "greycard linear chart",
+    "pixels": "linear sRGB primaries (the chart's values with the sRGB curve taken off), ColorMatrix1 = XYZ to linear sRGB, D65",
+    "validated": "exiftool -validate: OK"
+   }
+  },
+  {
+   "name": "dng024__Hp060",
+   "kind": "sliders",
+   "set": 3,
+   "source": "sources/dng024__Hp060.dng",
+   "chart": "dng024",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    16.0,
+    24
+   ],
+   "settings": {
+    "PerspectiveHorizontal": 60
+   },
+   "crop": null,
+   "lightroom": null,
+   "greycard": null,
+   "pending": "import into the test catalogue (Add), check the settings arrived, export from Lightroom as the README says",
+   "flag": null,
+   "asks": "control: 35 mm equivalent 24 (lens 16), as f024",
+   "exif": {
+    "ExifIFD:FocalLength": 16,
+    "ExifIFD:FocalLengthIn35mmFormat": 24
+   },
+   "dng": {
+    "UniqueCameraModel": "greycard linear chart",
+    "pixels": "linear sRGB primaries (the chart's values with the sRGB curve taken off), ColorMatrix1 = XYZ to linear sRGB, D65",
+    "validated": "exiftool -validate: OK"
+   }
+  },
+  {
+   "name": "dng085__neutral",
+   "kind": "neutral",
+   "set": 3,
+   "source": "sources/dng085__neutral.dng",
+   "chart": "dng085",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    56.7,
+    85
+   ],
+   "settings": {},
+   "crop": null,
+   "lightroom": null,
+   "greycard": null,
+   "pending": "import into the test catalogue (Add), check the settings arrived, export from Lightroom as the README says",
+   "flag": null,
+   "asks": "control: 35 mm equivalent 85 (lens 56.7), as f085",
+   "exif": {
+    "ExifIFD:FocalLength": 56.7,
+    "ExifIFD:FocalLengthIn35mmFormat": 85
+   },
+   "dng": {
+    "UniqueCameraModel": "greycard linear chart",
+    "pixels": "linear sRGB primaries (the chart's values with the sRGB curve taken off), ColorMatrix1 = XYZ to linear sRGB, D65",
+    "validated": "exiftool -validate: OK"
+   }
+  },
+  {
+   "name": "dng085__Vp040",
+   "kind": "sliders",
+   "set": 3,
+   "source": "sources/dng085__Vp040.dng",
+   "chart": "dng085",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    56.7,
+    85
+   ],
+   "settings": {
+    "PerspectiveVertical": 40
+   },
+   "crop": null,
+   "lightroom": null,
+   "greycard": null,
+   "pending": "import into the test catalogue (Add), check the settings arrived, export from Lightroom as the README says",
+   "flag": null,
+   "asks": "control: 35 mm equivalent 85 (lens 56.7), as f085",
+   "exif": {
+    "ExifIFD:FocalLength": 56.7,
+    "ExifIFD:FocalLengthIn35mmFormat": 85
+   },
+   "dng": {
+    "UniqueCameraModel": "greycard linear chart",
+    "pixels": "linear sRGB primaries (the chart's values with the sRGB curve taken off), ColorMatrix1 = XYZ to linear sRGB, D65",
+    "validated": "exiftool -validate: OK"
+   }
+  },
+  {
+   "name": "dng085__Vp080",
+   "kind": "sliders",
+   "set": 3,
+   "source": "sources/dng085__Vp080.dng",
+   "chart": "dng085",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    56.7,
+    85
+   ],
+   "settings": {
+    "PerspectiveVertical": 80
+   },
+   "crop": null,
+   "lightroom": null,
+   "greycard": null,
+   "pending": "import into the test catalogue (Add), check the settings arrived, export from Lightroom as the README says",
+   "flag": null,
+   "asks": "control: 35 mm equivalent 85 (lens 56.7), as f085",
+   "exif": {
+    "ExifIFD:FocalLength": 56.7,
+    "ExifIFD:FocalLengthIn35mmFormat": 85
+   },
+   "dng": {
+    "UniqueCameraModel": "greycard linear chart",
+    "pixels": "linear sRGB primaries (the chart's values with the sRGB curve taken off), ColorMatrix1 = XYZ to linear sRGB, D65",
+    "validated": "exiftool -validate: OK"
+   }
+  },
+  {
+   "name": "dng085__Hp060",
+   "kind": "sliders",
+   "set": 3,
+   "source": "sources/dng085__Hp060.dng",
+   "chart": "dng085",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    56.7,
+    85
+   ],
+   "settings": {
+    "PerspectiveHorizontal": 60
+   },
+   "crop": null,
+   "lightroom": null,
+   "greycard": null,
+   "pending": "import into the test catalogue (Add), check the settings arrived, export from Lightroom as the README says",
+   "flag": null,
+   "asks": "control: 35 mm equivalent 85 (lens 56.7), as f085",
+   "exif": {
+    "ExifIFD:FocalLength": 56.7,
+    "ExifIFD:FocalLengthIn35mmFormat": 85
+   },
+   "dng": {
+    "UniqueCameraModel": "greycard linear chart",
+    "pixels": "linear sRGB primaries (the chart's values with the sRGB curve taken off), ColorMatrix1 = XYZ to linear sRGB, D65",
+    "validated": "exiftool -validate: OK"
+   }
+  },
+  {
+   "name": "dnglens050__neutral",
+   "kind": "neutral",
+   "set": 3,
+   "source": "sources/dnglens050__neutral.dng",
+   "chart": "dnglens050",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    50.0,
+    null
+   ],
+   "settings": {},
+   "crop": null,
+   "lightroom": null,
+   "greycard": null,
+   "pending": "import into the test catalogue (Add), check the settings arrived, export from Lightroom as the README says",
+   "flag": null,
+   "asks": "lens 50 mm only",
+   "exif": {
+    "ExifIFD:FocalLength": 50
+   },
+   "dng": {
+    "UniqueCameraModel": "greycard linear chart",
+    "pixels": "linear sRGB primaries (the chart's values with the sRGB curve taken off), ColorMatrix1 = XYZ to linear sRGB, D65",
+    "validated": "exiftool -validate: OK"
+   }
+  },
+  {
+   "name": "dnglens050__Vp040",
+   "kind": "sliders",
+   "set": 3,
+   "source": "sources/dnglens050__Vp040.dng",
+   "chart": "dnglens050",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    50.0,
+    null
+   ],
+   "settings": {
+    "PerspectiveVertical": 40
+   },
+   "crop": null,
+   "lightroom": null,
+   "greycard": null,
+   "pending": "import into the test catalogue (Add), check the settings arrived, export from Lightroom as the README says",
+   "flag": null,
+   "asks": "lens 50 mm only",
+   "exif": {
+    "ExifIFD:FocalLength": 50
+   },
+   "dng": {
+    "UniqueCameraModel": "greycard linear chart",
+    "pixels": "linear sRGB primaries (the chart's values with the sRGB curve taken off), ColorMatrix1 = XYZ to linear sRGB, D65",
+    "validated": "exiftool -validate: OK"
+   }
+  },
+  {
+   "name": "dnglens050__Vp080",
+   "kind": "sliders",
+   "set": 3,
+   "source": "sources/dnglens050__Vp080.dng",
+   "chart": "dnglens050",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    50.0,
+    null
+   ],
+   "settings": {
+    "PerspectiveVertical": 80
+   },
+   "crop": null,
+   "lightroom": null,
+   "greycard": null,
+   "pending": "import into the test catalogue (Add), check the settings arrived, export from Lightroom as the README says",
+   "flag": null,
+   "asks": "lens 50 mm only",
+   "exif": {
+    "ExifIFD:FocalLength": 50
+   },
+   "dng": {
+    "UniqueCameraModel": "greycard linear chart",
+    "pixels": "linear sRGB primaries (the chart's values with the sRGB curve taken off), ColorMatrix1 = XYZ to linear sRGB, D65",
+    "validated": "exiftool -validate: OK"
+   }
+  },
+  {
+   "name": "dnglens050__Hp060",
+   "kind": "sliders",
+   "set": 3,
+   "source": "sources/dnglens050__Hp060.dng",
+   "chart": "dnglens050",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    50.0,
+    null
+   ],
+   "settings": {
+    "PerspectiveHorizontal": 60
+   },
+   "crop": null,
+   "lightroom": null,
+   "greycard": null,
+   "pending": "import into the test catalogue (Add), check the settings arrived, export from Lightroom as the README says",
+   "flag": null,
+   "asks": "lens 50 mm only",
+   "exif": {
+    "ExifIFD:FocalLength": 50
+   },
+   "dng": {
+    "UniqueCameraModel": "greycard linear chart",
+    "pixels": "linear sRGB primaries (the chart's values with the sRGB curve taken off), ColorMatrix1 = XYZ to linear sRGB, D65",
+    "validated": "exiftool -validate: OK"
+   }
+  },
+  {
+   "name": "dngeos80d050__neutral",
+   "kind": "neutral",
+   "set": 3,
+   "source": "sources/dngeos80d050__neutral.dng",
+   "chart": "dngeos80d050",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    50.0,
+    null
+   ],
+   "settings": {},
+   "crop": null,
+   "lightroom": null,
+   "greycard": null,
+   "pending": "import into the test catalogue (Add), check the settings arrived, export from Lightroom as the README says",
+   "flag": null,
+   "asks": "lens 50 mm, Make/Model/UniqueCameraModel Canon EOS 80D",
+   "exif": {
+    "IFD0:Make": "Canon",
+    "IFD0:Model": "Canon EOS 80D",
+    "ExifIFD:FocalLength": 50
+   },
+   "dng": {
+    "UniqueCameraModel": "Canon EOS 80D",
+    "pixels": "linear sRGB primaries (the chart's values with the sRGB curve taken off), ColorMatrix1 = XYZ to linear sRGB, D65",
+    "validated": "exiftool -validate: OK"
+   }
+  },
+  {
+   "name": "dngeos80d050__Vp040",
+   "kind": "sliders",
+   "set": 3,
+   "source": "sources/dngeos80d050__Vp040.dng",
+   "chart": "dngeos80d050",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    50.0,
+    null
+   ],
+   "settings": {
+    "PerspectiveVertical": 40
+   },
+   "crop": null,
+   "lightroom": null,
+   "greycard": null,
+   "pending": "import into the test catalogue (Add), check the settings arrived, export from Lightroom as the README says",
+   "flag": null,
+   "asks": "lens 50 mm, Make/Model/UniqueCameraModel Canon EOS 80D",
+   "exif": {
+    "IFD0:Make": "Canon",
+    "IFD0:Model": "Canon EOS 80D",
+    "ExifIFD:FocalLength": 50
+   },
+   "dng": {
+    "UniqueCameraModel": "Canon EOS 80D",
+    "pixels": "linear sRGB primaries (the chart's values with the sRGB curve taken off), ColorMatrix1 = XYZ to linear sRGB, D65",
+    "validated": "exiftool -validate: OK"
+   }
+  },
+  {
+   "name": "dngeos80d050__Vp080",
+   "kind": "sliders",
+   "set": 3,
+   "source": "sources/dngeos80d050__Vp080.dng",
+   "chart": "dngeos80d050",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    50.0,
+    null
+   ],
+   "settings": {
+    "PerspectiveVertical": 80
+   },
+   "crop": null,
+   "lightroom": null,
+   "greycard": null,
+   "pending": "import into the test catalogue (Add), check the settings arrived, export from Lightroom as the README says",
+   "flag": null,
+   "asks": "lens 50 mm, Make/Model/UniqueCameraModel Canon EOS 80D",
+   "exif": {
+    "IFD0:Make": "Canon",
+    "IFD0:Model": "Canon EOS 80D",
+    "ExifIFD:FocalLength": 50
+   },
+   "dng": {
+    "UniqueCameraModel": "Canon EOS 80D",
+    "pixels": "linear sRGB primaries (the chart's values with the sRGB curve taken off), ColorMatrix1 = XYZ to linear sRGB, D65",
+    "validated": "exiftool -validate: OK"
+   }
+  },
+  {
+   "name": "dngeos80d050__Hp060",
+   "kind": "sliders",
+   "set": 3,
+   "source": "sources/dngeos80d050__Hp060.dng",
+   "chart": "dngeos80d050",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    50.0,
+    null
+   ],
+   "settings": {
+    "PerspectiveHorizontal": 60
+   },
+   "crop": null,
+   "lightroom": null,
+   "greycard": null,
+   "pending": "import into the test catalogue (Add), check the settings arrived, export from Lightroom as the README says",
+   "flag": null,
+   "asks": "lens 50 mm, Make/Model/UniqueCameraModel Canon EOS 80D",
+   "exif": {
+    "IFD0:Make": "Canon",
+    "IFD0:Model": "Canon EOS 80D",
+    "ExifIFD:FocalLength": 50
+   },
+   "dng": {
+    "UniqueCameraModel": "Canon EOS 80D",
+    "pixels": "linear sRGB primaries (the chart's values with the sRGB curve taken off), ColorMatrix1 = XYZ to linear sRGB, D65",
+    "validated": "exiftool -validate: OK"
+   }
+  },
+  {
+   "name": "dngnone__neutral",
+   "kind": "neutral",
+   "set": 3,
+   "source": "sources/dngnone__neutral.dng",
+   "chart": "dngnone",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    null,
+    null
+   ],
+   "settings": {},
+   "crop": null,
+   "lightroom": null,
+   "greycard": null,
+   "pending": "import into the test catalogue (Add), check the settings arrived, export from Lightroom as the README says",
+   "flag": null,
+   "asks": "no focal length at all, no EXIF",
+   "exif": {},
+   "dng": {
+    "UniqueCameraModel": "greycard linear chart",
+    "pixels": "linear sRGB primaries (the chart's values with the sRGB curve taken off), ColorMatrix1 = XYZ to linear sRGB, D65",
+    "validated": "exiftool -validate: OK"
+   }
+  },
+  {
+   "name": "dngnone__Vp040",
+   "kind": "sliders",
+   "set": 3,
+   "source": "sources/dngnone__Vp040.dng",
+   "chart": "dngnone",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    null,
+    null
+   ],
+   "settings": {
+    "PerspectiveVertical": 40
+   },
+   "crop": null,
+   "lightroom": null,
+   "greycard": null,
+   "pending": "import into the test catalogue (Add), check the settings arrived, export from Lightroom as the README says",
+   "flag": null,
+   "asks": "no focal length at all, no EXIF",
+   "exif": {},
+   "dng": {
+    "UniqueCameraModel": "greycard linear chart",
+    "pixels": "linear sRGB primaries (the chart's values with the sRGB curve taken off), ColorMatrix1 = XYZ to linear sRGB, D65",
+    "validated": "exiftool -validate: OK"
+   }
+  },
+  {
+   "name": "dngnone__Vp080",
+   "kind": "sliders",
+   "set": 3,
+   "source": "sources/dngnone__Vp080.dng",
+   "chart": "dngnone",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    null,
+    null
+   ],
+   "settings": {
+    "PerspectiveVertical": 80
+   },
+   "crop": null,
+   "lightroom": null,
+   "greycard": null,
+   "pending": "import into the test catalogue (Add), check the settings arrived, export from Lightroom as the README says",
+   "flag": null,
+   "asks": "no focal length at all, no EXIF",
+   "exif": {},
+   "dng": {
+    "UniqueCameraModel": "greycard linear chart",
+    "pixels": "linear sRGB primaries (the chart's values with the sRGB curve taken off), ColorMatrix1 = XYZ to linear sRGB, D65",
+    "validated": "exiftool -validate: OK"
+   }
+  },
+  {
+   "name": "dngnone__Hp060",
+   "kind": "sliders",
+   "set": 3,
+   "source": "sources/dngnone__Hp060.dng",
+   "chart": "dngnone",
+   "width": 900,
+   "height": 600,
+   "orientation": 1,
+   "focal": [
+    null,
+    null
+   ],
+   "settings": {
+    "PerspectiveHorizontal": 60
+   },
+   "crop": null,
+   "lightroom": null,
+   "greycard": null,
+   "pending": "import into the test catalogue (Add), check the settings arrived, export from Lightroom as the README says",
+   "flag": null,
+   "asks": "no focal length at all, no EXIF",
+   "exif": {},
+   "dng": {
+    "UniqueCameraModel": "greycard linear chart",
+    "pixels": "linear sRGB primaries (the chart's values with the sRGB curve taken off), ColorMatrix1 = XYZ to linear sRGB, D65",
+    "validated": "exiftool -validate: OK"
+   }
+  },
+  {
+   "name": "canon_t3_018__neutral",
+   "kind": "photo",
+   "source": "sources/canon_t3_018__neutral.CR2",
+   "sidecar": "sources/canon_t3_018__neutral.xmp",
+   "width": 4272,
+   "height": 2848,
+   "lightroom_orientation": "AB",
+   "focal": [
+    18.0,
+    null
+   ],
+   "settings": {},
+   "lightroom": null,
+   "greycard": null,
+   "pending": "import into the test catalogue (Add), check the settings arrived, export from Lightroom as the README says",
+   "flag": null,
+   "set": 3,
+   "sensor": "APS-C",
+   "exif": {
+    "IFD0:Make": "Canon",
+    "IFD0:Model": "Canon EOS REBEL T3",
+    "IFD0:Orientation": 1,
+    "ExifIFD:FocalLength": 18,
+    "ExifIFD:FocalPlaneXResolution": 4720.441989,
+    "ExifIFD:FocalPlaneYResolution": 4786.554622,
+    "ExifIFD:FocalPlaneResolutionUnit": 2,
+    "ExifIFD:LensModel": "EF-S18-55mm f/3.5-5.6 III",
+    "Canon:LensModel": "EF-S18-55mm f/3.5-5.6 III",
+    "Canon:LensType": 53,
+    "IFD0:Copyright": "",
+    "IFD0:Artist": "",
+    "ExifIFD:FocalLengthIn35mmFormat": null
+   },
+   "download": {
+    "url": "https://raw.pixls.us/getfile.php/3920/nice/Canon%20-%20EOS%20Rebel%20T3%20-%20RAW%20%283%3A2%29.CR2",
+    "licence": "CC0 1.0 (Creative Commons 0 - Public Domain), as listed on raw.pixls.us",
+    "sha256": "8106f288e22ca0510b2ebe36e58833afbf847db92e9e1ec6f651605bac0beb24",
+    "bytes": 15816830
+   }
+  },
+  {
+   "name": "canon_t3_018__Vp040",
+   "kind": "photo",
+   "source": "sources/canon_t3_018__Vp040.CR2",
+   "sidecar": "sources/canon_t3_018__Vp040.xmp",
+   "width": 4272,
+   "height": 2848,
+   "lightroom_orientation": "AB",
+   "focal": [
+    18.0,
+    null
+   ],
+   "settings": {
+    "PerspectiveVertical": 40
+   },
+   "lightroom": null,
+   "greycard": null,
+   "pending": "import into the test catalogue (Add), check the settings arrived, export from Lightroom as the README says",
+   "flag": null,
+   "set": 3,
+   "sensor": "APS-C",
+   "exif": {
+    "IFD0:Make": "Canon",
+    "IFD0:Model": "Canon EOS REBEL T3",
+    "IFD0:Orientation": 1,
+    "ExifIFD:FocalLength": 18,
+    "ExifIFD:FocalPlaneXResolution": 4720.441989,
+    "ExifIFD:FocalPlaneYResolution": 4786.554622,
+    "ExifIFD:FocalPlaneResolutionUnit": 2,
+    "ExifIFD:LensModel": "EF-S18-55mm f/3.5-5.6 III",
+    "Canon:LensModel": "EF-S18-55mm f/3.5-5.6 III",
+    "Canon:LensType": 53,
+    "IFD0:Copyright": "",
+    "IFD0:Artist": "",
+    "ExifIFD:FocalLengthIn35mmFormat": null
+   },
+   "download": {
+    "url": "https://raw.pixls.us/getfile.php/3920/nice/Canon%20-%20EOS%20Rebel%20T3%20-%20RAW%20%283%3A2%29.CR2",
+    "licence": "CC0 1.0 (Creative Commons 0 - Public Domain), as listed on raw.pixls.us",
+    "sha256": "8106f288e22ca0510b2ebe36e58833afbf847db92e9e1ec6f651605bac0beb24",
+    "bytes": 15816830
+   }
+  },
+  {
+   "name": "canon_t3_018__Vp080",
+   "kind": "photo",
+   "source": "sources/canon_t3_018__Vp080.CR2",
+   "sidecar": "sources/canon_t3_018__Vp080.xmp",
+   "width": 4272,
+   "height": 2848,
+   "lightroom_orientation": "AB",
+   "focal": [
+    18.0,
+    null
+   ],
+   "settings": {
+    "PerspectiveVertical": 80
+   },
+   "lightroom": null,
+   "greycard": null,
+   "pending": "import into the test catalogue (Add), check the settings arrived, export from Lightroom as the README says",
+   "flag": null,
+   "set": 3,
+   "sensor": "APS-C",
+   "exif": {
+    "IFD0:Make": "Canon",
+    "IFD0:Model": "Canon EOS REBEL T3",
+    "IFD0:Orientation": 1,
+    "ExifIFD:FocalLength": 18,
+    "ExifIFD:FocalPlaneXResolution": 4720.441989,
+    "ExifIFD:FocalPlaneYResolution": 4786.554622,
+    "ExifIFD:FocalPlaneResolutionUnit": 2,
+    "ExifIFD:LensModel": "EF-S18-55mm f/3.5-5.6 III",
+    "Canon:LensModel": "EF-S18-55mm f/3.5-5.6 III",
+    "Canon:LensType": 53,
+    "IFD0:Copyright": "",
+    "IFD0:Artist": "",
+    "ExifIFD:FocalLengthIn35mmFormat": null
+   },
+   "download": {
+    "url": "https://raw.pixls.us/getfile.php/3920/nice/Canon%20-%20EOS%20Rebel%20T3%20-%20RAW%20%283%3A2%29.CR2",
+    "licence": "CC0 1.0 (Creative Commons 0 - Public Domain), as listed on raw.pixls.us",
+    "sha256": "8106f288e22ca0510b2ebe36e58833afbf847db92e9e1ec6f651605bac0beb24",
+    "bytes": 15816830
+   }
+  },
+  {
+   "name": "canon_t3_018__Hp060",
+   "kind": "photo",
+   "source": "sources/canon_t3_018__Hp060.CR2",
+   "sidecar": "sources/canon_t3_018__Hp060.xmp",
+   "width": 4272,
+   "height": 2848,
+   "lightroom_orientation": "AB",
+   "focal": [
+    18.0,
+    null
+   ],
+   "settings": {
+    "PerspectiveHorizontal": 60
+   },
+   "lightroom": null,
+   "greycard": null,
+   "pending": "import into the test catalogue (Add), check the settings arrived, export from Lightroom as the README says",
+   "flag": null,
+   "set": 3,
+   "sensor": "APS-C",
+   "exif": {
+    "IFD0:Make": "Canon",
+    "IFD0:Model": "Canon EOS REBEL T3",
+    "IFD0:Orientation": 1,
+    "ExifIFD:FocalLength": 18,
+    "ExifIFD:FocalPlaneXResolution": 4720.441989,
+    "ExifIFD:FocalPlaneYResolution": 4786.554622,
+    "ExifIFD:FocalPlaneResolutionUnit": 2,
+    "ExifIFD:LensModel": "EF-S18-55mm f/3.5-5.6 III",
+    "Canon:LensModel": "EF-S18-55mm f/3.5-5.6 III",
+    "Canon:LensType": 53,
+    "IFD0:Copyright": "",
+    "IFD0:Artist": "",
+    "ExifIFD:FocalLengthIn35mmFormat": null
+   },
+   "download": {
+    "url": "https://raw.pixls.us/getfile.php/3920/nice/Canon%20-%20EOS%20Rebel%20T3%20-%20RAW%20%283%3A2%29.CR2",
+    "licence": "CC0 1.0 (Creative Commons 0 - Public Domain), as listed on raw.pixls.us",
+    "sha256": "8106f288e22ca0510b2ebe36e58833afbf847db92e9e1ec6f651605bac0beb24",
+    "bytes": 15816830
+   }
+  },
+  {
+   "name": "canon_350d_160__neutral",
+   "kind": "photo",
+   "source": "sources/canon_350d_160__neutral.CR2",
+   "sidecar": "sources/canon_350d_160__neutral.xmp",
+   "width": 3456,
+   "height": 2304,
+   "lightroom_orientation": "AB",
+   "focal": [
+    160.0,
+    null
+   ],
+   "settings": {},
+   "lightroom": null,
+   "greycard": null,
+   "pending": "import into the test catalogue (Add), check the settings arrived, export from Lightroom as the README says",
+   "flag": null,
+   "set": 3,
+   "sensor": "APS-C",
+   "exif": {
+    "IFD0:Make": "Canon",
+    "IFD0:Model": "Canon EOS 350D DIGITAL",
+    "IFD0:Orientation": 1,
+    "ExifIFD:FocalLength": 160,
+    "ExifIFD:FocalPlaneXResolution": 3954.23341,
+    "ExifIFD:FocalPlaneYResolution": 3958.762887,
+    "ExifIFD:FocalPlaneResolutionUnit": 2,
+    "Canon:FocalPlaneXSize": 23.0378,
+    "Canon:FocalPlaneYSize": 15.367,
+    "Canon:LensType": 65535,
+    "ExifIFD:FocalLengthIn35mmFormat": null
+   },
+   "download": {
+    "url": "https://raw.pixls.us/getfile.php/758/nice/Canon%20-%20EOS%20350D%20-%20RAW%20%283%3A2%29.CR2",
+    "licence": "CC0 1.0 (Creative Commons 0 - Public Domain), as listed on raw.pixls.us",
+    "sha256": "8cbb84e04d93b005fe082da9c954122a612b5281af00aa088d767850f343fd38",
+    "bytes": 10586467
+   }
+  },
+  {
+   "name": "canon_350d_160__Vp040",
+   "kind": "photo",
+   "source": "sources/canon_350d_160__Vp040.CR2",
+   "sidecar": "sources/canon_350d_160__Vp040.xmp",
+   "width": 3456,
+   "height": 2304,
+   "lightroom_orientation": "AB",
+   "focal": [
+    160.0,
+    null
+   ],
+   "settings": {
+    "PerspectiveVertical": 40
+   },
+   "lightroom": null,
+   "greycard": null,
+   "pending": "import into the test catalogue (Add), check the settings arrived, export from Lightroom as the README says",
+   "flag": null,
+   "set": 3,
+   "sensor": "APS-C",
+   "exif": {
+    "IFD0:Make": "Canon",
+    "IFD0:Model": "Canon EOS 350D DIGITAL",
+    "IFD0:Orientation": 1,
+    "ExifIFD:FocalLength": 160,
+    "ExifIFD:FocalPlaneXResolution": 3954.23341,
+    "ExifIFD:FocalPlaneYResolution": 3958.762887,
+    "ExifIFD:FocalPlaneResolutionUnit": 2,
+    "Canon:FocalPlaneXSize": 23.0378,
+    "Canon:FocalPlaneYSize": 15.367,
+    "Canon:LensType": 65535,
+    "ExifIFD:FocalLengthIn35mmFormat": null
+   },
+   "download": {
+    "url": "https://raw.pixls.us/getfile.php/758/nice/Canon%20-%20EOS%20350D%20-%20RAW%20%283%3A2%29.CR2",
+    "licence": "CC0 1.0 (Creative Commons 0 - Public Domain), as listed on raw.pixls.us",
+    "sha256": "8cbb84e04d93b005fe082da9c954122a612b5281af00aa088d767850f343fd38",
+    "bytes": 10586467
+   }
+  },
+  {
+   "name": "canon_350d_160__Vp080",
+   "kind": "photo",
+   "source": "sources/canon_350d_160__Vp080.CR2",
+   "sidecar": "sources/canon_350d_160__Vp080.xmp",
+   "width": 3456,
+   "height": 2304,
+   "lightroom_orientation": "AB",
+   "focal": [
+    160.0,
+    null
+   ],
+   "settings": {
+    "PerspectiveVertical": 80
+   },
+   "lightroom": null,
+   "greycard": null,
+   "pending": "import into the test catalogue (Add), check the settings arrived, export from Lightroom as the README says",
+   "flag": null,
+   "set": 3,
+   "sensor": "APS-C",
+   "exif": {
+    "IFD0:Make": "Canon",
+    "IFD0:Model": "Canon EOS 350D DIGITAL",
+    "IFD0:Orientation": 1,
+    "ExifIFD:FocalLength": 160,
+    "ExifIFD:FocalPlaneXResolution": 3954.23341,
+    "ExifIFD:FocalPlaneYResolution": 3958.762887,
+    "ExifIFD:FocalPlaneResolutionUnit": 2,
+    "Canon:FocalPlaneXSize": 23.0378,
+    "Canon:FocalPlaneYSize": 15.367,
+    "Canon:LensType": 65535,
+    "ExifIFD:FocalLengthIn35mmFormat": null
+   },
+   "download": {
+    "url": "https://raw.pixls.us/getfile.php/758/nice/Canon%20-%20EOS%20350D%20-%20RAW%20%283%3A2%29.CR2",
+    "licence": "CC0 1.0 (Creative Commons 0 - Public Domain), as listed on raw.pixls.us",
+    "sha256": "8cbb84e04d93b005fe082da9c954122a612b5281af00aa088d767850f343fd38",
+    "bytes": 10586467
+   }
+  },
+  {
+   "name": "canon_350d_160__Hp060",
+   "kind": "photo",
+   "source": "sources/canon_350d_160__Hp060.CR2",
+   "sidecar": "sources/canon_350d_160__Hp060.xmp",
+   "width": 3456,
+   "height": 2304,
+   "lightroom_orientation": "AB",
+   "focal": [
+    160.0,
+    null
+   ],
+   "settings": {
+    "PerspectiveHorizontal": 60
+   },
+   "lightroom": null,
+   "greycard": null,
+   "pending": "import into the test catalogue (Add), check the settings arrived, export from Lightroom as the README says",
+   "flag": null,
+   "set": 3,
+   "sensor": "APS-C",
+   "exif": {
+    "IFD0:Make": "Canon",
+    "IFD0:Model": "Canon EOS 350D DIGITAL",
+    "IFD0:Orientation": 1,
+    "ExifIFD:FocalLength": 160,
+    "ExifIFD:FocalPlaneXResolution": 3954.23341,
+    "ExifIFD:FocalPlaneYResolution": 3958.762887,
+    "ExifIFD:FocalPlaneResolutionUnit": 2,
+    "Canon:FocalPlaneXSize": 23.0378,
+    "Canon:FocalPlaneYSize": 15.367,
+    "Canon:LensType": 65535,
+    "ExifIFD:FocalLengthIn35mmFormat": null
+   },
+   "download": {
+    "url": "https://raw.pixls.us/getfile.php/758/nice/Canon%20-%20EOS%20350D%20-%20RAW%20%283%3A2%29.CR2",
+    "licence": "CC0 1.0 (Creative Commons 0 - Public Domain), as listed on raw.pixls.us",
+    "sha256": "8cbb84e04d93b005fe082da9c954122a612b5281af00aa088d767850f343fd38",
+    "bytes": 10586467
+   }
+  },
+  {
+   "name": "canon_5d2_028__neutral",
+   "kind": "photo",
+   "source": "sources/canon_5d2_028__neutral.CR2",
+   "sidecar": "sources/canon_5d2_028__neutral.xmp",
+   "width": 5616,
+   "height": 3744,
+   "lightroom_orientation": "AB",
+   "focal": [
+    28.0,
+    null
+   ],
+   "settings": {},
+   "lightroom": null,
+   "greycard": null,
+   "pending": "import into the test catalogue (Add), check the settings arrived, export from Lightroom as the README says",
+   "flag": null,
+   "set": 3,
+   "sensor": "full frame",
+   "exif": {
+    "IFD0:Make": "Canon",
+    "IFD0:Model": "Canon EOS 5D Mark II",
+    "IFD0:Orientation": 1,
+    "ExifIFD:FocalLength": 28,
+    "ExifIFD:FocalPlaneXResolution": 3849.211789,
+    "ExifIFD:FocalPlaneYResolution": 3908.141962,
+    "ExifIFD:FocalPlaneResolutionUnit": 2,
+    "Canon:LensModel": "28-70mm",
+    "Canon:LensType": 169,
+    "IFD0:Copyright": "",
+    "IFD0:Artist": "",
+    "ExifIFD:FocalLengthIn35mmFormat": null
+   },
+   "download": {
+    "url": "https://raw.pixls.us/getfile.php/1593/nice/Canon%20-%20EOS%205D%20Mark%20II%20-%20RAW%20%283%3A2%29.cr2",
+    "licence": "CC0 1.0 (Creative Commons 0 - Public Domain), as listed on raw.pixls.us",
+    "sha256": "12b3ad6aed9fbcd19ba3bfffcd0769aa5a041d610205eee840bf4b2c420dffae",
+    "bytes": 27110065
+   }
+  },
+  {
+   "name": "canon_5d2_028__Vp040",
+   "kind": "photo",
+   "source": "sources/canon_5d2_028__Vp040.CR2",
+   "sidecar": "sources/canon_5d2_028__Vp040.xmp",
+   "width": 5616,
+   "height": 3744,
+   "lightroom_orientation": "AB",
+   "focal": [
+    28.0,
+    null
+   ],
+   "settings": {
+    "PerspectiveVertical": 40
+   },
+   "lightroom": null,
+   "greycard": null,
+   "pending": "import into the test catalogue (Add), check the settings arrived, export from Lightroom as the README says",
+   "flag": null,
+   "set": 3,
+   "sensor": "full frame",
+   "exif": {
+    "IFD0:Make": "Canon",
+    "IFD0:Model": "Canon EOS 5D Mark II",
+    "IFD0:Orientation": 1,
+    "ExifIFD:FocalLength": 28,
+    "ExifIFD:FocalPlaneXResolution": 3849.211789,
+    "ExifIFD:FocalPlaneYResolution": 3908.141962,
+    "ExifIFD:FocalPlaneResolutionUnit": 2,
+    "Canon:LensModel": "28-70mm",
+    "Canon:LensType": 169,
+    "IFD0:Copyright": "",
+    "IFD0:Artist": "",
+    "ExifIFD:FocalLengthIn35mmFormat": null
+   },
+   "download": {
+    "url": "https://raw.pixls.us/getfile.php/1593/nice/Canon%20-%20EOS%205D%20Mark%20II%20-%20RAW%20%283%3A2%29.cr2",
+    "licence": "CC0 1.0 (Creative Commons 0 - Public Domain), as listed on raw.pixls.us",
+    "sha256": "12b3ad6aed9fbcd19ba3bfffcd0769aa5a041d610205eee840bf4b2c420dffae",
+    "bytes": 27110065
+   }
+  },
+  {
+   "name": "canon_5d2_028__Vp080",
+   "kind": "photo",
+   "source": "sources/canon_5d2_028__Vp080.CR2",
+   "sidecar": "sources/canon_5d2_028__Vp080.xmp",
+   "width": 5616,
+   "height": 3744,
+   "lightroom_orientation": "AB",
+   "focal": [
+    28.0,
+    null
+   ],
+   "settings": {
+    "PerspectiveVertical": 80
+   },
+   "lightroom": null,
+   "greycard": null,
+   "pending": "import into the test catalogue (Add), check the settings arrived, export from Lightroom as the README says",
+   "flag": null,
+   "set": 3,
+   "sensor": "full frame",
+   "exif": {
+    "IFD0:Make": "Canon",
+    "IFD0:Model": "Canon EOS 5D Mark II",
+    "IFD0:Orientation": 1,
+    "ExifIFD:FocalLength": 28,
+    "ExifIFD:FocalPlaneXResolution": 3849.211789,
+    "ExifIFD:FocalPlaneYResolution": 3908.141962,
+    "ExifIFD:FocalPlaneResolutionUnit": 2,
+    "Canon:LensModel": "28-70mm",
+    "Canon:LensType": 169,
+    "IFD0:Copyright": "",
+    "IFD0:Artist": "",
+    "ExifIFD:FocalLengthIn35mmFormat": null
+   },
+   "download": {
+    "url": "https://raw.pixls.us/getfile.php/1593/nice/Canon%20-%20EOS%205D%20Mark%20II%20-%20RAW%20%283%3A2%29.cr2",
+    "licence": "CC0 1.0 (Creative Commons 0 - Public Domain), as listed on raw.pixls.us",
+    "sha256": "12b3ad6aed9fbcd19ba3bfffcd0769aa5a041d610205eee840bf4b2c420dffae",
+    "bytes": 27110065
+   }
+  },
+  {
+   "name": "canon_5d2_028__Hp060",
+   "kind": "photo",
+   "source": "sources/canon_5d2_028__Hp060.CR2",
+   "sidecar": "sources/canon_5d2_028__Hp060.xmp",
+   "width": 5616,
+   "height": 3744,
+   "lightroom_orientation": "AB",
+   "focal": [
+    28.0,
+    null
+   ],
+   "settings": {
+    "PerspectiveHorizontal": 60
+   },
+   "lightroom": null,
+   "greycard": null,
+   "pending": "import into the test catalogue (Add), check the settings arrived, export from Lightroom as the README says",
+   "flag": null,
+   "set": 3,
+   "sensor": "full frame",
+   "exif": {
+    "IFD0:Make": "Canon",
+    "IFD0:Model": "Canon EOS 5D Mark II",
+    "IFD0:Orientation": 1,
+    "ExifIFD:FocalLength": 28,
+    "ExifIFD:FocalPlaneXResolution": 3849.211789,
+    "ExifIFD:FocalPlaneYResolution": 3908.141962,
+    "ExifIFD:FocalPlaneResolutionUnit": 2,
+    "Canon:LensModel": "28-70mm",
+    "Canon:LensType": 169,
+    "IFD0:Copyright": "",
+    "IFD0:Artist": "",
+    "ExifIFD:FocalLengthIn35mmFormat": null
+   },
+   "download": {
+    "url": "https://raw.pixls.us/getfile.php/1593/nice/Canon%20-%20EOS%205D%20Mark%20II%20-%20RAW%20%283%3A2%29.cr2",
+    "licence": "CC0 1.0 (Creative Commons 0 - Public Domain), as listed on raw.pixls.us",
+    "sha256": "12b3ad6aed9fbcd19ba3bfffcd0769aa5a041d610205eee840bf4b2c420dffae",
+    "bytes": 27110065
+   }
+  },
+  {
+   "name": "canon_r_085__neutral",
+   "kind": "photo",
+   "source": "sources/canon_r_085__neutral.CR3",
+   "sidecar": "sources/canon_r_085__neutral.xmp",
+   "width": 6720,
+   "height": 4480,
+   "lightroom_orientation": "AB",
+   "focal": [
+    85.0,
+    null
+   ],
+   "settings": {},
+   "lightroom": null,
+   "greycard": null,
+   "pending": "import into the test catalogue (Add), check the settings arrived, export from Lightroom as the README says",
+   "flag": null,
+   "set": 3,
+   "sensor": "full frame",
+   "exif": {
+    "IFD0:Make": "Canon",
+    "IFD0:Model": "Canon EOS R",
+    "IFD0:Orientation": 1,
+    "ExifIFD:FocalLength": 85,
+    "ExifIFD:FocalPlaneXResolution": 4621.73315,
+    "ExifIFD:FocalPlaneYResolution": 4671.532847,
+    "ExifIFD:FocalPlaneResolutionUnit": 2,
+    "ExifIFD:LensModel": "RF85mm F2 MACRO IS STM",
+    "Canon:LensModel": "RF85mm F2 MACRO IS STM",
+    "Canon:LensType": 61182,
+    "IFD0:Copyright": "CC0",
+    "IFD0:Artist": "Alex Esseling",
+    "ExifIFD:FocalLengthIn35mmFormat": null
+   },
+   "download": {
+    "url": "https://raw.pixls.us/getfile.php/4543/nice/Canon%20-%20EOS%20R%20-%203%3A2.CR3",
+    "licence": "CC0 1.0 (Creative Commons 0 - Public Domain), as listed on raw.pixls.us",
+    "sha256": "1b3efe0664a28a0decb53e225cbfecdbc0dd27d85abdc4683fc2a4add5129b4d",
+    "bytes": 16351073
+   }
+  },
+  {
+   "name": "canon_r_085__Vp040",
+   "kind": "photo",
+   "source": "sources/canon_r_085__Vp040.CR3",
+   "sidecar": "sources/canon_r_085__Vp040.xmp",
+   "width": 6720,
+   "height": 4480,
+   "lightroom_orientation": "AB",
+   "focal": [
+    85.0,
+    null
+   ],
+   "settings": {
+    "PerspectiveVertical": 40
+   },
+   "lightroom": null,
+   "greycard": null,
+   "pending": "import into the test catalogue (Add), check the settings arrived, export from Lightroom as the README says",
+   "flag": null,
+   "set": 3,
+   "sensor": "full frame",
+   "exif": {
+    "IFD0:Make": "Canon",
+    "IFD0:Model": "Canon EOS R",
+    "IFD0:Orientation": 1,
+    "ExifIFD:FocalLength": 85,
+    "ExifIFD:FocalPlaneXResolution": 4621.73315,
+    "ExifIFD:FocalPlaneYResolution": 4671.532847,
+    "ExifIFD:FocalPlaneResolutionUnit": 2,
+    "ExifIFD:LensModel": "RF85mm F2 MACRO IS STM",
+    "Canon:LensModel": "RF85mm F2 MACRO IS STM",
+    "Canon:LensType": 61182,
+    "IFD0:Copyright": "CC0",
+    "IFD0:Artist": "Alex Esseling",
+    "ExifIFD:FocalLengthIn35mmFormat": null
+   },
+   "download": {
+    "url": "https://raw.pixls.us/getfile.php/4543/nice/Canon%20-%20EOS%20R%20-%203%3A2.CR3",
+    "licence": "CC0 1.0 (Creative Commons 0 - Public Domain), as listed on raw.pixls.us",
+    "sha256": "1b3efe0664a28a0decb53e225cbfecdbc0dd27d85abdc4683fc2a4add5129b4d",
+    "bytes": 16351073
+   }
+  },
+  {
+   "name": "canon_r_085__Vp080",
+   "kind": "photo",
+   "source": "sources/canon_r_085__Vp080.CR3",
+   "sidecar": "sources/canon_r_085__Vp080.xmp",
+   "width": 6720,
+   "height": 4480,
+   "lightroom_orientation": "AB",
+   "focal": [
+    85.0,
+    null
+   ],
+   "settings": {
+    "PerspectiveVertical": 80
+   },
+   "lightroom": null,
+   "greycard": null,
+   "pending": "import into the test catalogue (Add), check the settings arrived, export from Lightroom as the README says",
+   "flag": null,
+   "set": 3,
+   "sensor": "full frame",
+   "exif": {
+    "IFD0:Make": "Canon",
+    "IFD0:Model": "Canon EOS R",
+    "IFD0:Orientation": 1,
+    "ExifIFD:FocalLength": 85,
+    "ExifIFD:FocalPlaneXResolution": 4621.73315,
+    "ExifIFD:FocalPlaneYResolution": 4671.532847,
+    "ExifIFD:FocalPlaneResolutionUnit": 2,
+    "ExifIFD:LensModel": "RF85mm F2 MACRO IS STM",
+    "Canon:LensModel": "RF85mm F2 MACRO IS STM",
+    "Canon:LensType": 61182,
+    "IFD0:Copyright": "CC0",
+    "IFD0:Artist": "Alex Esseling",
+    "ExifIFD:FocalLengthIn35mmFormat": null
+   },
+   "download": {
+    "url": "https://raw.pixls.us/getfile.php/4543/nice/Canon%20-%20EOS%20R%20-%203%3A2.CR3",
+    "licence": "CC0 1.0 (Creative Commons 0 - Public Domain), as listed on raw.pixls.us",
+    "sha256": "1b3efe0664a28a0decb53e225cbfecdbc0dd27d85abdc4683fc2a4add5129b4d",
+    "bytes": 16351073
+   }
+  },
+  {
+   "name": "canon_r_085__Hp060",
+   "kind": "photo",
+   "source": "sources/canon_r_085__Hp060.CR3",
+   "sidecar": "sources/canon_r_085__Hp060.xmp",
+   "width": 6720,
+   "height": 4480,
+   "lightroom_orientation": "AB",
+   "focal": [
+    85.0,
+    null
+   ],
+   "settings": {
+    "PerspectiveHorizontal": 60
+   },
+   "lightroom": null,
+   "greycard": null,
+   "pending": "import into the test catalogue (Add), check the settings arrived, export from Lightroom as the README says",
+   "flag": null,
+   "set": 3,
+   "sensor": "full frame",
+   "exif": {
+    "IFD0:Make": "Canon",
+    "IFD0:Model": "Canon EOS R",
+    "IFD0:Orientation": 1,
+    "ExifIFD:FocalLength": 85,
+    "ExifIFD:FocalPlaneXResolution": 4621.73315,
+    "ExifIFD:FocalPlaneYResolution": 4671.532847,
+    "ExifIFD:FocalPlaneResolutionUnit": 2,
+    "ExifIFD:LensModel": "RF85mm F2 MACRO IS STM",
+    "Canon:LensModel": "RF85mm F2 MACRO IS STM",
+    "Canon:LensType": 61182,
+    "IFD0:Copyright": "CC0",
+    "IFD0:Artist": "Alex Esseling",
+    "ExifIFD:FocalLengthIn35mmFormat": null
+   },
+   "download": {
+    "url": "https://raw.pixls.us/getfile.php/4543/nice/Canon%20-%20EOS%20R%20-%203%3A2.CR3",
+    "licence": "CC0 1.0 (Creative Commons 0 - Public Domain), as listed on raw.pixls.us",
+    "sha256": "1b3efe0664a28a0decb53e225cbfecdbc0dd27d85abdc4683fc2a4add5129b4d",
+    "bytes": 16351073
+   }
+  },
+  {
+   "name": "fuji_016__neutral",
+   "kind": "photo",
+   "source": "sources/fuji_016__neutral.RAF",
+   "sidecar": "sources/fuji_016__neutral.xmp",
+   "width": 7728,
+   "height": 5152,
+   "lightroom_orientation": "AB",
+   "focal": [
+    16.0,
+    24
+   ],
+   "settings": {},
+   "lightroom": null,
+   "greycard": null,
+   "pending": "import into the test catalogue (Add), check the settings arrived, export from Lightroom as the README says",
+   "flag": null,
+   "set": 3,
+   "sensor": "APS-C",
+   "exif": {
+    "IFD0:Make": "FUJIFILM",
+    "IFD0:Model": "X-E5",
+    "IFD0:Orientation": 1,
+    "ExifIFD:FocalLength": 16,
+    "ExifIFD:FocalLengthIn35mmFormat": 24,
+    "ExifIFD:FocalPlaneXResolution": 1879,
+    "ExifIFD:FocalPlaneYResolution": 1879,
+    "ExifIFD:FocalPlaneResolutionUnit": 3,
+    "ExifIFD:LensModel": "XF16-55mmF2.8 R LM WR"
+   },
+   "original": "DSCF7307.RAF",
+   "stripped": "SerialNumber, LensSerialNumber, InternalSerialNumber, Artist, Copyright removed by exiftool; the serials' copies in the RAF's own metadata block overwritten with '0's; raw data unchanged"
+  },
+  {
+   "name": "fuji_016__Vp040",
+   "kind": "photo",
+   "source": "sources/fuji_016__Vp040.RAF",
+   "sidecar": "sources/fuji_016__Vp040.xmp",
+   "width": 7728,
+   "height": 5152,
+   "lightroom_orientation": "AB",
+   "focal": [
+    16.0,
+    24
+   ],
+   "settings": {
+    "PerspectiveVertical": 40
+   },
+   "lightroom": null,
+   "greycard": null,
+   "pending": "import into the test catalogue (Add), check the settings arrived, export from Lightroom as the README says",
+   "flag": null,
+   "set": 3,
+   "sensor": "APS-C",
+   "exif": {
+    "IFD0:Make": "FUJIFILM",
+    "IFD0:Model": "X-E5",
+    "IFD0:Orientation": 1,
+    "ExifIFD:FocalLength": 16,
+    "ExifIFD:FocalLengthIn35mmFormat": 24,
+    "ExifIFD:FocalPlaneXResolution": 1879,
+    "ExifIFD:FocalPlaneYResolution": 1879,
+    "ExifIFD:FocalPlaneResolutionUnit": 3,
+    "ExifIFD:LensModel": "XF16-55mmF2.8 R LM WR"
+   },
+   "original": "DSCF7307.RAF",
+   "stripped": "SerialNumber, LensSerialNumber, InternalSerialNumber, Artist, Copyright removed by exiftool; the serials' copies in the RAF's own metadata block overwritten with '0's; raw data unchanged"
+  },
+  {
+   "name": "fuji_016__Vp080",
+   "kind": "photo",
+   "source": "sources/fuji_016__Vp080.RAF",
+   "sidecar": "sources/fuji_016__Vp080.xmp",
+   "width": 7728,
+   "height": 5152,
+   "lightroom_orientation": "AB",
+   "focal": [
+    16.0,
+    24
+   ],
+   "settings": {
+    "PerspectiveVertical": 80
+   },
+   "lightroom": null,
+   "greycard": null,
+   "pending": "import into the test catalogue (Add), check the settings arrived, export from Lightroom as the README says",
+   "flag": null,
+   "set": 3,
+   "sensor": "APS-C",
+   "exif": {
+    "IFD0:Make": "FUJIFILM",
+    "IFD0:Model": "X-E5",
+    "IFD0:Orientation": 1,
+    "ExifIFD:FocalLength": 16,
+    "ExifIFD:FocalLengthIn35mmFormat": 24,
+    "ExifIFD:FocalPlaneXResolution": 1879,
+    "ExifIFD:FocalPlaneYResolution": 1879,
+    "ExifIFD:FocalPlaneResolutionUnit": 3,
+    "ExifIFD:LensModel": "XF16-55mmF2.8 R LM WR"
+   },
+   "original": "DSCF7307.RAF",
+   "stripped": "SerialNumber, LensSerialNumber, InternalSerialNumber, Artist, Copyright removed by exiftool; the serials' copies in the RAF's own metadata block overwritten with '0's; raw data unchanged"
+  },
+  {
+   "name": "fuji_016__Hp060",
+   "kind": "photo",
+   "source": "sources/fuji_016__Hp060.RAF",
+   "sidecar": "sources/fuji_016__Hp060.xmp",
+   "width": 7728,
+   "height": 5152,
+   "lightroom_orientation": "AB",
+   "focal": [
+    16.0,
+    24
+   ],
+   "settings": {
+    "PerspectiveHorizontal": 60
+   },
+   "lightroom": null,
+   "greycard": null,
+   "pending": "import into the test catalogue (Add), check the settings arrived, export from Lightroom as the README says",
+   "flag": null,
+   "set": 3,
+   "sensor": "APS-C",
+   "exif": {
+    "IFD0:Make": "FUJIFILM",
+    "IFD0:Model": "X-E5",
+    "IFD0:Orientation": 1,
+    "ExifIFD:FocalLength": 16,
+    "ExifIFD:FocalLengthIn35mmFormat": 24,
+    "ExifIFD:FocalPlaneXResolution": 1879,
+    "ExifIFD:FocalPlaneYResolution": 1879,
+    "ExifIFD:FocalPlaneResolutionUnit": 3,
+    "ExifIFD:LensModel": "XF16-55mmF2.8 R LM WR"
+   },
+   "original": "DSCF7307.RAF",
+   "stripped": "SerialNumber, LensSerialNumber, InternalSerialNumber, Artist, Copyright removed by exiftool; the serials' copies in the RAF's own metadata block overwritten with '0's; raw data unchanged"
+  },
+  {
+   "name": "fuji_037__neutral",
+   "kind": "photo",
+   "source": "sources/fuji_037__neutral.RAF",
+   "sidecar": "sources/fuji_037__neutral.xmp",
+   "width": 7728,
+   "height": 5152,
+   "lightroom_orientation": "AB",
+   "focal": [
+    36.5,
+    55
+   ],
+   "settings": {},
+   "lightroom": null,
+   "greycard": null,
+   "pending": "import into the test catalogue (Add), check the settings arrived, export from Lightroom as the README says",
+   "flag": null,
+   "set": 3,
+   "sensor": "APS-C",
+   "exif": {
+    "IFD0:Make": "FUJIFILM",
+    "IFD0:Model": "X-E5",
+    "IFD0:Orientation": 1,
+    "ExifIFD:FocalLength": 36.5,
+    "ExifIFD:FocalLengthIn35mmFormat": 55,
+    "ExifIFD:FocalPlaneXResolution": 1879,
+    "ExifIFD:FocalPlaneYResolution": 1879,
+    "ExifIFD:FocalPlaneResolutionUnit": 3,
+    "ExifIFD:LensModel": "XF16-55mmF2.8 R LM WR"
+   },
+   "original": "DSCF7308.RAF",
+   "stripped": "SerialNumber, LensSerialNumber, InternalSerialNumber, Artist, Copyright removed by exiftool; the serials' copies in the RAF's own metadata block overwritten with '0's; raw data unchanged"
+  },
+  {
+   "name": "fuji_037__Vp040",
+   "kind": "photo",
+   "source": "sources/fuji_037__Vp040.RAF",
+   "sidecar": "sources/fuji_037__Vp040.xmp",
+   "width": 7728,
+   "height": 5152,
+   "lightroom_orientation": "AB",
+   "focal": [
+    36.5,
+    55
+   ],
+   "settings": {
+    "PerspectiveVertical": 40
+   },
+   "lightroom": null,
+   "greycard": null,
+   "pending": "import into the test catalogue (Add), check the settings arrived, export from Lightroom as the README says",
+   "flag": null,
+   "set": 3,
+   "sensor": "APS-C",
+   "exif": {
+    "IFD0:Make": "FUJIFILM",
+    "IFD0:Model": "X-E5",
+    "IFD0:Orientation": 1,
+    "ExifIFD:FocalLength": 36.5,
+    "ExifIFD:FocalLengthIn35mmFormat": 55,
+    "ExifIFD:FocalPlaneXResolution": 1879,
+    "ExifIFD:FocalPlaneYResolution": 1879,
+    "ExifIFD:FocalPlaneResolutionUnit": 3,
+    "ExifIFD:LensModel": "XF16-55mmF2.8 R LM WR"
+   },
+   "original": "DSCF7308.RAF",
+   "stripped": "SerialNumber, LensSerialNumber, InternalSerialNumber, Artist, Copyright removed by exiftool; the serials' copies in the RAF's own metadata block overwritten with '0's; raw data unchanged"
+  },
+  {
+   "name": "fuji_037__Vp080",
+   "kind": "photo",
+   "source": "sources/fuji_037__Vp080.RAF",
+   "sidecar": "sources/fuji_037__Vp080.xmp",
+   "width": 7728,
+   "height": 5152,
+   "lightroom_orientation": "AB",
+   "focal": [
+    36.5,
+    55
+   ],
+   "settings": {
+    "PerspectiveVertical": 80
+   },
+   "lightroom": null,
+   "greycard": null,
+   "pending": "import into the test catalogue (Add), check the settings arrived, export from Lightroom as the README says",
+   "flag": null,
+   "set": 3,
+   "sensor": "APS-C",
+   "exif": {
+    "IFD0:Make": "FUJIFILM",
+    "IFD0:Model": "X-E5",
+    "IFD0:Orientation": 1,
+    "ExifIFD:FocalLength": 36.5,
+    "ExifIFD:FocalLengthIn35mmFormat": 55,
+    "ExifIFD:FocalPlaneXResolution": 1879,
+    "ExifIFD:FocalPlaneYResolution": 1879,
+    "ExifIFD:FocalPlaneResolutionUnit": 3,
+    "ExifIFD:LensModel": "XF16-55mmF2.8 R LM WR"
+   },
+   "original": "DSCF7308.RAF",
+   "stripped": "SerialNumber, LensSerialNumber, InternalSerialNumber, Artist, Copyright removed by exiftool; the serials' copies in the RAF's own metadata block overwritten with '0's; raw data unchanged"
+  },
+  {
+   "name": "fuji_037__Hp060",
+   "kind": "photo",
+   "source": "sources/fuji_037__Hp060.RAF",
+   "sidecar": "sources/fuji_037__Hp060.xmp",
+   "width": 7728,
+   "height": 5152,
+   "lightroom_orientation": "AB",
+   "focal": [
+    36.5,
+    55
+   ],
+   "settings": {
+    "PerspectiveHorizontal": 60
+   },
+   "lightroom": null,
+   "greycard": null,
+   "pending": "import into the test catalogue (Add), check the settings arrived, export from Lightroom as the README says",
+   "flag": null,
+   "set": 3,
+   "sensor": "APS-C",
+   "exif": {
+    "IFD0:Make": "FUJIFILM",
+    "IFD0:Model": "X-E5",
+    "IFD0:Orientation": 1,
+    "ExifIFD:FocalLength": 36.5,
+    "ExifIFD:FocalLengthIn35mmFormat": 55,
+    "ExifIFD:FocalPlaneXResolution": 1879,
+    "ExifIFD:FocalPlaneYResolution": 1879,
+    "ExifIFD:FocalPlaneResolutionUnit": 3,
+    "ExifIFD:LensModel": "XF16-55mmF2.8 R LM WR"
+   },
+   "original": "DSCF7308.RAF",
+   "stripped": "SerialNumber, LensSerialNumber, InternalSerialNumber, Artist, Copyright removed by exiftool; the serials' copies in the RAF's own metadata block overwritten with '0's; raw data unchanged"
+  },
+  {
+   "name": "fuji_055__neutral",
+   "kind": "photo",
+   "source": "sources/fuji_055__neutral.RAF",
+   "sidecar": "sources/fuji_055__neutral.xmp",
+   "width": 7728,
+   "height": 5152,
+   "lightroom_orientation": "AB",
+   "focal": [
+    55.0,
+    83
+   ],
+   "settings": {},
+   "lightroom": null,
+   "greycard": null,
+   "pending": "import into the test catalogue (Add), check the settings arrived, export from Lightroom as the README says",
+   "flag": null,
+   "set": 3,
+   "sensor": "APS-C",
+   "exif": {
+    "IFD0:Make": "FUJIFILM",
+    "IFD0:Model": "X-E5",
+    "IFD0:Orientation": 1,
+    "ExifIFD:FocalLength": 55,
+    "ExifIFD:FocalLengthIn35mmFormat": 83,
+    "ExifIFD:FocalPlaneXResolution": 1879,
+    "ExifIFD:FocalPlaneYResolution": 1879,
+    "ExifIFD:FocalPlaneResolutionUnit": 3,
+    "ExifIFD:LensModel": "XF16-55mmF2.8 R LM WR"
+   },
+   "original": "DSCF7309.RAF",
+   "stripped": "SerialNumber, LensSerialNumber, InternalSerialNumber, Artist, Copyright removed by exiftool; the serials' copies in the RAF's own metadata block overwritten with '0's; raw data unchanged"
+  },
+  {
+   "name": "fuji_055__Vp040",
+   "kind": "photo",
+   "source": "sources/fuji_055__Vp040.RAF",
+   "sidecar": "sources/fuji_055__Vp040.xmp",
+   "width": 7728,
+   "height": 5152,
+   "lightroom_orientation": "AB",
+   "focal": [
+    55.0,
+    83
+   ],
+   "settings": {
+    "PerspectiveVertical": 40
+   },
+   "lightroom": null,
+   "greycard": null,
+   "pending": "import into the test catalogue (Add), check the settings arrived, export from Lightroom as the README says",
+   "flag": null,
+   "set": 3,
+   "sensor": "APS-C",
+   "exif": {
+    "IFD0:Make": "FUJIFILM",
+    "IFD0:Model": "X-E5",
+    "IFD0:Orientation": 1,
+    "ExifIFD:FocalLength": 55,
+    "ExifIFD:FocalLengthIn35mmFormat": 83,
+    "ExifIFD:FocalPlaneXResolution": 1879,
+    "ExifIFD:FocalPlaneYResolution": 1879,
+    "ExifIFD:FocalPlaneResolutionUnit": 3,
+    "ExifIFD:LensModel": "XF16-55mmF2.8 R LM WR"
+   },
+   "original": "DSCF7309.RAF",
+   "stripped": "SerialNumber, LensSerialNumber, InternalSerialNumber, Artist, Copyright removed by exiftool; the serials' copies in the RAF's own metadata block overwritten with '0's; raw data unchanged"
+  },
+  {
+   "name": "fuji_055__Vp080",
+   "kind": "photo",
+   "source": "sources/fuji_055__Vp080.RAF",
+   "sidecar": "sources/fuji_055__Vp080.xmp",
+   "width": 7728,
+   "height": 5152,
+   "lightroom_orientation": "AB",
+   "focal": [
+    55.0,
+    83
+   ],
+   "settings": {
+    "PerspectiveVertical": 80
+   },
+   "lightroom": null,
+   "greycard": null,
+   "pending": "import into the test catalogue (Add), check the settings arrived, export from Lightroom as the README says",
+   "flag": null,
+   "set": 3,
+   "sensor": "APS-C",
+   "exif": {
+    "IFD0:Make": "FUJIFILM",
+    "IFD0:Model": "X-E5",
+    "IFD0:Orientation": 1,
+    "ExifIFD:FocalLength": 55,
+    "ExifIFD:FocalLengthIn35mmFormat": 83,
+    "ExifIFD:FocalPlaneXResolution": 1879,
+    "ExifIFD:FocalPlaneYResolution": 1879,
+    "ExifIFD:FocalPlaneResolutionUnit": 3,
+    "ExifIFD:LensModel": "XF16-55mmF2.8 R LM WR"
+   },
+   "original": "DSCF7309.RAF",
+   "stripped": "SerialNumber, LensSerialNumber, InternalSerialNumber, Artist, Copyright removed by exiftool; the serials' copies in the RAF's own metadata block overwritten with '0's; raw data unchanged"
+  },
+  {
+   "name": "fuji_055__Hp060",
+   "kind": "photo",
+   "source": "sources/fuji_055__Hp060.RAF",
+   "sidecar": "sources/fuji_055__Hp060.xmp",
+   "width": 7728,
+   "height": 5152,
+   "lightroom_orientation": "AB",
+   "focal": [
+    55.0,
+    83
+   ],
+   "settings": {
+    "PerspectiveHorizontal": 60
+   },
+   "lightroom": null,
+   "greycard": null,
+   "pending": "import into the test catalogue (Add), check the settings arrived, export from Lightroom as the README says",
+   "flag": null,
+   "set": 3,
+   "sensor": "APS-C",
+   "exif": {
+    "IFD0:Make": "FUJIFILM",
+    "IFD0:Model": "X-E5",
+    "IFD0:Orientation": 1,
+    "ExifIFD:FocalLength": 55,
+    "ExifIFD:FocalLengthIn35mmFormat": 83,
+    "ExifIFD:FocalPlaneXResolution": 1879,
+    "ExifIFD:FocalPlaneYResolution": 1879,
+    "ExifIFD:FocalPlaneResolutionUnit": 3,
+    "ExifIFD:LensModel": "XF16-55mmF2.8 R LM WR"
+   },
+   "original": "DSCF7309.RAF",
+   "stripped": "SerialNumber, LensSerialNumber, InternalSerialNumber, Artist, Copyright removed by exiftool; the serials' copies in the RAF's own metadata block overwritten with '0's; raw data unchanged"
   }
  ]
 }

@@ -14,3 +14,6 @@ sources/*.gcd
 # local only
 tools/
 .private-needles
+
+# 16-bit TIFF exports, for measuring; too big to keep
+exports/*.tif
